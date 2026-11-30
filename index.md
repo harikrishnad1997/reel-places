@@ -15,7 +15,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 - [Northeast Region — 93 places](#northeast)
 - [Southeast Region — 203 places](#southeast)
 - [Midwest Region — 170 places](#midwest)
-- [Southwest Region — 181 places](#southwest)
+- [Southwest Region — 189 places](#southwest)
 - [Mountain West Region — 112 places](#mountain-west)
 - [West Region — 179 places](#west)
 - [Pacific Northwest Region — 99 places](#pacific-northwest)
@@ -28,7 +28,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 ## How to use this list
 
-- 🧭 Organized **Region → State → Park or City → Activity → Trail or Site** — e.g. Southwest → Utah → Zion National Park → Sunrise → Canyon Overlook. Counts: Northeast 93 · Southeast 203 · Midwest 170 · Southwest 181 · Mountain West 112 · West 179 · Pacific Northwest 99 · Alaska 44 · Hawaii 18 · U.S. Territories 4 · **Total 1103**
+- 🧭 Organized **Region → State → Park or City → Activity → Trail or Site** — e.g. Southwest → Utah → Zion National Park → Sunrise → Canyon Overlook. Counts: Northeast 93 · Southeast 203 · Midwest 170 · Southwest 189 · Mountain West 112 · West 179 · Pacific Northwest 99 · Alaska 44 · Hawaii 18 · U.S. Territories 4 · **Total 1111**
 - 🔽 Each state is a dropdown — tap it to expand its places.
 - 📍 Every place name links to its Google Maps location. Each entry also shows what the reel recommended it for and links to that reel.
 - 🎬 **Source reel** links go back to the original Instagram reel, so you can re-watch why it was saved — tap the **🎬 Sources** dropdown under any place to see them.
@@ -7588,7 +7588,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 ## Southwest Region {#southwest}
 
-**181 places · Arizona, Colorado, Nevada, New Mexico, Texas, Utah**
+**189 places · Arizona, Colorado, Nevada, New Mexico, Texas, Utah**
 
 <details><summary><b>Arizona</b> — 55 places</summary>
 <h4>Canyon de Chelly National Monument</h4>
@@ -9376,7 +9376,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>Texas</b> — 20 places</summary>
+<details><summary><b>Texas</b> — 28 places</summary>
 <h4>Ann &amp; Roy Butler Hike-and-Bike Trail</h4>
 <h5>Sunset</h5>
 <ul>
@@ -9574,6 +9574,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DfseAkVCdgn/">The Ultimate List of Underrated US National Parks</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgF6Qahltgu/">US National Park Road Trips You Need To Do Before You Die</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgLOfLEk3sc/">The darkest places you can legally camp in America</a> by @earthpulse111</li>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
 </ul>
 </details>
 </li>
@@ -9607,10 +9608,72 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Caddo Lake State Park</h4>
+<h5>Lake</h5>
+<ul>
+<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Caddo+Lake+State+Park+Texas">Caddo Lake</a></b> — Caddo Lake State Park, Karnack
+<ul>
+<li><b>Best for:</b> Lake / Paddling · Cypress swamp — A maze of bayous and sloughs under ancient bald cypress draped in Spanish moss — paddle 50+ miles of marked water trails through one of the South&#x27;s most otherworldly swamps.</li>
+<li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/caddo-lake-state-park-pine-ridge-and-caddo-forest-loop">Trail page</a></li>
+<li>The largest natural lake in Texas, on the Texas–Louisiana border. The visitor access is Caddo Lake State Park (484 acres on Big Cypress Bayou, opened 1934): 245 Park Rd 2, Karnack, 15 miles northeast of Marshall. Paddle 50+ miles of marked water trails, fish for 70+ species, hike 2.5 miles of piney-woods trails; canoe rentals on site. $4 adult entry; alligators present; the swamp produces a synchronized firefly display in June. Coordinate is the TPWD-published park HQ point (32.680233, -94.176361); the lake itself extends east toward the Louisiana line. AllTrails Caddo Lake State Park Pine Ridge and Caddo Forest Loop, 1.2 mi, 137 ft, easy, 4.6 stars (716 reviews) — the park&#x27;s #1 and longest trail.</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Caprock Canyons State Park &amp; Trailway</h4>
+<h5>State park</h5>
+<ul>
+<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Caprock+Canyons+State+Park+Texas">Caprock Canyons State Park</a></b> — Caprock Canyons State Park &amp; Trailway, Quitaque
+<ul>
+<li><b>Best for:</b> State park / Hiking · Red-rock canyons and bison — Red-rock canyons on the edge of the Llano Estacado with free-roaming bison, prairie dog towns, 90+ miles of trails and the 64-mile Trailway through the bat-filled Clarity Tunnel.</li>
+<li>About 15,300 acres in Briscoe County, roughly 100 miles southeast of Amarillo; 3.5 miles north of SH 86 in Quitaque on FM 1065. Home to the official Texas State Bison Herd, which roams free, plus prairie dog towns. The Haynes Ridge Overlook Trail (2.3 mi, very challenging, 600-ft ascent) is the park&#x27;s most popular hike, climbing to its highest ground; the 64-mile Caprock Canyons Trailway (abandoned rail line) runs through the Clarity Tunnel, a Mexican free-tailed bat colony. $5 adult entry (13+). Some of the darkest skies in Texas. Coordinate is the Wikipedia/USGS GNIS park point (34.44361, -101.05222); TPWD HQ/visitor center at 34.410296, -101.053264.</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Chalk Bluff River Resort and Park</h4>
+<h5>River beach</h5>
+<ul>
+<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Chalk+Bluff+Park+Uvalde+Texas">Chalk Bluff Park</a></b> — Chalk Bluff River Resort and Park, Uvalde
+<ul>
+<li><b>Best for:</b> River beach / Swimming · Nueces River swimming holes — A crystal-clear stretch of the spring-fed Nueces River under white limestone bluffs — swimming holes, kayaking and riverside camping about 15 miles north of Uvalde.</li>
+<li>Privately owned park and resort at 1108 Chalk Bluff Rd, about 15 miles north of Uvalde on Hwy 55, with about 2 miles of frontage on the spring-fed Nueces River. White limestone bluffs up to about 300 ft rise over clear swimming holes; day passes about $15 ($20 on holiday weekends) buy river access, and the park also has RV/tent sites and cabins. Swimming, kayaking, and gemstone mining. Coordinate is the campgroundviews.com GPS (29.3629, -99.9837; the resort&#x27;s own listing 29.362983, -99.983982 agrees).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Enchanted Rock State Natural Area</h4>
+<h5>Hike</h5>
+<ul>
+<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Enchanted+Rock+State+Natural+Area+Texas">Enchanted Rock</a></b> — Enchanted Rock State Natural Area, Fredericksburg
+<ul>
+<li><b>Best for:</b> Hike / Summit · Pink granite dome — A billion-year-old pink granite dome rising 425 feet over the Hill Country — climb the Summit Trail for 360° views, then stay for some of Texas&#x27;s darkest skies.</li>
+<li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/enchanted-rock-summit-trail">Trail page</a></li>
+<li>Massive pink granite exfoliation dome — one of the largest batholiths in the United States — rising 425 ft above ground to a summit of 1,825 ft and covering 640 acres. The 1,644-acre natural area sits on the Gillespie/Llano county line, 17 miles north of Fredericksburg on RR 965. Summit Trail 1.3 mi, 423 ft gain, moderate, no shade — bring water. $8 adult day pass; reservations REQUIRED Friday–Sunday and on holidays (sell out 1–2 weeks ahead). International Dark Sky Park; no dogs on trails. Coordinate is the Wikipedia point for the dome itself (30.5065789, -98.8189305); park arrival/entrance at 30.49611, -98.82. AllTrails Enchanted Rock Summit Trail, 1.3 mi, 423 ft, moderate, 4.8 stars (3,795 reviews).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Guadalupe Mountains National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Hall+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Hall+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hike — Ranked #5, a narrow, steep-walled canyon with layered rock formations and boulder scrambling.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/devils-hall">Trail page</a></li>
@@ -9626,7 +9689,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Devils+Hall+Trail+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Devils+Hall+Trail+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hiking / Narrow limestone hall at the head of Pine Springs Canyon — Part 2 of Kelley &amp; Carl&#x27;s epic-hikes series: the Devil&#x27;s Hall Trail in Guadalupe Mountains — 3.8 miles round trip with 603 feet of gain, the back half bouldering up the Pine Springs Canyon wash to a narrow limestone hall with 50-foot walls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/devils-hall">Trail page</a></li>
@@ -9651,7 +9714,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=McKittrick+Canyon+Trail+Guadalupe+Mountains+National+Park+TX">McKittrick Canyon Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=McKittrick+Canyon+Trail+Guadalupe+Mountains+National+Park+TX">McKittrick Canyon Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hiking / Desert canyon famous for fall color — A must-see on the Guadalupe Mountains stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the McKittrick Canyon Trail, called the most beautiful spot in Texas, where maples turn red and gold each fall inside a desert canyon.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/mckittrick-canyon-trail">Trail page</a></li>
@@ -9674,7 +9737,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Salt+Basin+Dunes+Guadalupe+Mountains+National+Park+TX">Salt Basin Dunes</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=Salt+Basin+Dunes+Guadalupe+Mountains+National+Park+TX">Salt Basin Dunes</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hiking / Remote gypsum dunes on the park&#x27;s west side — Kelley &amp; Carl&#x27;s Guadalupe Mountains tip on their New Mexico &amp; Texas road trip: drive out to the remote western region of the park to watch sunset at the Salt Basin Dunes, a small white gypsum dune field few visitors ever see.</li>
 <li>Pin is the Salt Basin Dunes trailhead.</li>
@@ -9695,7 +9758,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>National park</h5>
 <ul>
-<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Mountains+National+Park+Guadalupe+Mountains+National+Park+TX">Guadalupe Mountains National Park</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Mountains+National+Park+Guadalupe+Mountains+National+Park+TX">Guadalupe Mountains National Park</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> National park / Highest peak in Texas and Permian reef geology — On Kelley &amp; Carl&#x27;s ultimate underrated-parks list — their favorite experiences here are the Guadalupe Peak Trail and Devils Hall Trail (the peak has its own pin). Their Southwest awards call Guadalupe Mountains &#x27;Most Peaceful&#x27;.</li>
 <li>Pin is the NPS-published Pine Springs Visitor Center point.</li>
@@ -9716,13 +9779,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DfseAkVCdgn/">The Ultimate List of Underrated US National Parks</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgF6Qahltgu/">US National Park Road Trips You Need To Do Before You Die</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgBsnmvPFI3/">We bet you’ve never heard of this park</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=El+Capitan+Guadalupe+Mountains+National+Park+TX">El Capitan</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=El+Capitan+Guadalupe+Mountains+National+Park+TX">El Capitan</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Overlook / The park&#x27;s signature limestone cliff — A must-see on the Guadalupe Mountains stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the El Capitan viewpoints, taking in the sheer cliff that serves as the park&#x27;s landmark from the highway.</li>
 </ul>
@@ -9742,7 +9806,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>View</h5>
 <ul>
-<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Peak+Guadalupe+Mountains+National+Park+TX">Guadalupe Peak</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Peak+Guadalupe+Mountains+National+Park+TX">Guadalupe Peak</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> View — Ranked #5 for views, shown with its summit marker and sweeping desert mountain vistas.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/guadalupe-peak-texas-highpoint-trail">Trail page</a></li>
@@ -9770,10 +9834,72 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Longhorn Cavern State Park</h4>
+<h5>Cave</h5>
+<ul>
+<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Longhorn+Cavern+State+Park+Texas">Longhorn Cavern State Park</a></b> — Longhorn Cavern State Park, Burnet
+<ul>
+<li><b>Best for:</b> Cave / Guided tour · Underground cavern — A guided walk 130 feet down into a constant 68°F cavern — crystal formations, a dog-shaped rock, and a past life as a 1920s speakeasy and dance hall.</li>
+<li>645-acre park in Burnet County at 6211 Park Rd 4 S, about 6 miles west and 6 miles south of Burnet off US-281. National Natural Landmark (1971). The cave was formed by an underground river; guided Walking Tour about 1.25 miles / 90 minutes and a Wild Cave Tour descend about 130 ft into a constant 68°F cavern. History includes Native American use, Civil War gunpowder, outlaw hideouts, a 1920s speakeasy and dance hall, and a Cold War fallout shelter. Admission about $29; tours hourly (weekdays from 11 AM, weekends from 10 AM); gemstone mining, cafe and gift shop on site; closed Dec 24–25. Coordinate is the TPWD-published HQ point (30.684441, -98.35097; Wikipedia 30.68472, -98.35083 agrees).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Monahans Sandhills State Park</h4>
+<h5>Dunes</h5>
+<ul>
+<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Monahans+Sandhills+State+Park+Texas">Monahans Sandhills State Park</a></b> — Monahans Sandhills State Park, Monahans
+<ul>
+<li><b>Best for:</b> Dunes / Sandboarding · Sahara-like sand dunes — A 3,840-acre field of active Sahara-like dunes in West Texas — climb the tallest dune, rent a sand disc and slide down, camp at the dune&#x27;s edge.</li>
+<li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/monahans-sand-dunes-loop">Trail page</a></li>
+<li>3,840 acres in Ward and Winkler counties, opened 1957, off I-20 exit 86 to Park Rd 41. Active dunes up to 70–85 ft high; sandboarding and sand surfing on rented sand discs (rentals at HQ 8:30 AM–4:30 PM daily). There are no marked trails on the dunes — visitors are free to roam. $4 adult entry, kids 12 and under free; gate open 7 AM–10 PM; reservations recommended, the park often reaches capacity. Visitor center and museum on site. Coordinate is the TPWD-published HQ point (31.618795, -102.812112; the Wikipedia park point 31.6475, -102.82306 is the park center). AllTrails Monahans Sand Dunes Loop, 1.3 mi, 82 ft, moderate, 4.7 stars (94 reviews) — the ranger-recommended route through the dunes.</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Palo Duro Canyon State Park</h4>
+<h5>State park</h5>
+<ul>
+<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Palo+Duro+Canyon+State+Park+Texas">Palo Duro Canyon State Park</a></b> — Palo Duro Canyon State Park, Canyon
+<ul>
+<li><b>Best for:</b> State park / Hiking · The Grand Canyon of Texas — The second-largest canyon in the US — a 120-mile red-rock gorge called the Grand Canyon of Texas, hiked best on the Lighthouse Trail to the park&#x27;s iconic 300-ft rock formation.</li>
+<li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/the-lighthouse-trail">Trail page</a></li>
+<li>27,173 acres in Randall and Armstrong counties, about 12 miles east of Canyon on SH 217, roughly 30 minutes from Amarillo; opened 1934. The second-largest canyon in the United States. The Lighthouse Trail (2.8 mi one-way, 5.6–6.1 mi round trip, moderate) leads to the 300-ft Lighthouse formation, ending in a short steep scramble. $8 adult entry (13+). Heat rule: the trail closes 11 AM–5 PM on National Weather Service heat-advisory days; carry about 1 quart of water per person per mile. Cabins, camping, scenic drive, and the summer outdoor musical TEXAS at the amphitheater. Coordinate is the TPWD-published HQ point (34.984709, -101.701867; Wikipedia 34.98472, -101.70194 agrees). AllTrails The Lighthouse Trail, 6.1 mi, 465 ft, moderate, 4.8 stars (5,848 reviews).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>South Padre Island</h4>
+<h5>Beach</h5>
+<ul>
+<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=South+Padre+Island+Texas">South Padre Island</a></b> — South Padre Island, South Padre Island
+<ul>
+<li><b>Best for:</b> Beach / Island town · Gulf beaches — Texas&#x27;s southernmost beach town on a Gulf barrier island — wide sandy beaches, clear turquoise water, dolphin watches, kiteboarding and fishing at the tip of the state.</li>
+<li>Resort town (pop. about 2,700) on a barrier island at the southern tip of Texas, Cameron County. Town limits run about 6 miles from Isla Blanca Park in the south to north of Wharf St; the only mainland access is the Queen Isabella Causeway from Port Isabel, about 25 miles from Brownsville. Clear turquoise Gulf water, wide beaches, dolphin watches, kiteboarding, deep-sea fishing, birding on Laguna Madre, and the Schlitterbahn waterpark. Coordinate is the Wikipedia town point (26.11194, -97.16972).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DfVK9O4P_re/">12 places in Texas that are actually worth the drive</a> by @thisworldofadventure</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>White Rock Lake Perimeter Road</h4>
 <h5>Night</h5>
 <ul>
-<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=White+Rock+Lake+Perimeter+Road+Dallas">White Rock Lake Perimeter Road</a></b> — White Rock Lake Perimeter Road, Dallas
+<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=White+Rock+Lake+Perimeter+Road+Dallas">White Rock Lake Perimeter Road</a></b> — White Rock Lake Perimeter Road, Dallas
 <ul>
 <li><b>Best for:</b> Night / Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the White Rock Lake perimeter road for a free downtown Dallas skyline view across the water at night.</li>
 <li>AMBIGUITY FLAG — the slide says only &quot;Perimeter Road&quot;. This pin uses the published east-side skyline vantage on White Rock Lake&#x27;s 9-mile perimeter road near 8300 Garland Rd, Dallas, TX 75218, looking west across the lake at downtown (Winfrey Point on the west side is the other named pull-off). A separate photography article&#x27;s &quot;Perimeter Road&quot; dirt hilltop path near I-30/Cocker Hill could not be pinned to a published point and was not used. Free; lake park, paved perimeter trail. Coordinates: OpenTravelGuide &quot;White Rock Lake Skyline&quot; (32.8302, -96.7295).</li>
@@ -9791,7 +9917,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Arches National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Delicate+Arch+Arches+National+Park+UT">Delicate Arch</a></b> — Arches National Park, Moab
+<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Delicate+Arch+Arches+National+Park+UT">Delicate Arch</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike — Ranked #3, the iconic freestanding red sandstone arch shown against a blue sky with distant snow-capped mountains.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/delicate-arch-trail">Trail page</a></li>
@@ -9820,7 +9946,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Garden+Arches+National+Park+UT">Devil&#x27;s Garden</a></b> — Arches National Park, Moab
+<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Garden+Arches+National+Park+UT">Devil&#x27;s Garden</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike — Ranked #1 unique hike, showcasing large natural arches including Landscape Arch and red rock formations.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/devils-garden-loop-trail-with-7-arches">Trail page</a></li>
@@ -9833,7 +9959,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Windows+Section+and+Turret+Arch+Arches+National+Park+UT">Windows Section and Turret Arch</a></b> — Arches National Park, Moab
+<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Windows+Section+and+Turret+Arch+Arches+National+Park+UT">Windows Section and Turret Arch</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike / The densest cluster of big arches in Arches — North Window, South Window and Turret Arch — Rated 7/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes (as the &#x27;Windows &amp; Turret Arch Trail&#x27;): a short loop past the park&#x27;s biggest arches, all within a few hundred yards of the parking lot.</li>
 <li>Pin is the OSM Turret Arch point in the Windows Section of Arches National Park.</li>
@@ -9859,7 +9985,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Stargazing</h5>
 <ul>
-<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Arches+National+Park+UT">Arches National Park</a></b> — Arches National Park, Moab
+<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Arches+National+Park+UT">Arches National Park</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Stargazing — Ranked #4 in Adventure Family Vlog&#x27;s &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — picked as one of America&#x27;s most incredible dark-sky destinations for stargazing and Milky Way photography. The post notes all five of Utah&#x27;s Mighty 5 national parks are designated Dark Sky Parks.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -9887,7 +10013,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bears Ears National Monument</h4>
 <h5>Petroglyphs</h5>
 <ul>
-<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Newspaper Rock, Bears Ears National Monument, Monticello, Utah">Newspaper Rock</a></b> — Bears Ears National Monument, Monticello
+<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Newspaper Rock, Bears Ears National Monument, Monticello, Utah">Newspaper Rock</a></b> — Bears Ears National Monument, Monticello
 <ul>
 <li><b>Best for:</b> Petroglyphs / One of the largest petroglyph panels in the US — &#x27;I just CAN&#x27;T get over these petroglyphs!&#x27; Christian films the Newspaper Rock panel — a desert-varnish Wingate sandstone face in Indian Creek Canyon (Bears Ears) covered with 650+ carvings: human figures, deer, bighorn sheep, birds, footprints, handprints and spirals, etched over roughly 2,000 years by Archaic, Basketmaker, Fremont and Pueblo peoples. It&#x27;s a short walk from the paved pullout on UT-211; you view the panel from behind a railing. &#x27;History is so fascinating to me — I just want to learn more and more.&#x27;</li>
 <li>Coordinates: Wikipedia (Newspaper Rock State Historic Monument); visitutah&#x27;s published GPS (37.988325, -109.518501) agrees. The reel&#x27;s tagged location points at Bears Ears National Monument generally; the panel itself is the state historic monument on UT-211, 28 mi NW of Monticello.</li>
@@ -9902,7 +10028,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bentonite Hills (Cow Dung Road, near the Mars Desert Research Station)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Bentonite+Hills+UT">Bentonite Hills</a></b> — Bentonite Hills (Cow Dung Road, near the Mars Desert Research Station), Hanksville
+<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Bentonite+Hills+UT">Bentonite Hills</a></b> — Bentonite Hills (Cow Dung Road, near the Mars Desert Research Station), Hanksville
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #4 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: rainbow-colored hills that look like Mars, in the badlands west of Hanksville.</li>
 <li>Two Bentonite Hills areas exist: the official ones inside Capitol Reef (Cathedral Valley) and the photographed BLM hills on Cow Dung Road near the Mars Desert Research Station outside Hanksville. Both source reels point to the Hanksville/MDRS hills (the &#x27;none in a national park&#x27; list rules out the park site), so the pin uses the Cow Dung Road coordinates given by several independent guides (~38.4123, -110.7859).</li>
@@ -9925,7 +10051,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bonneville Salt Flats</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Bonneville+Salt+Flats+UT">Bonneville Salt Flats</a></b> — Bonneville Salt Flats, Wendover
+<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Bonneville+Salt+Flats+UT">Bonneville Salt Flats</a></b> — Bonneville Salt Flats, Wendover
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #8 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: endless white salt stretching to the horizon.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -9940,7 +10066,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bryce Canyon National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Fairyland+Loop+Bryce+Canyon+National+Park+UT">Fairyland Loop</a></b> — Bryce Canyon National Park, Bryce
+<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=Fairyland+Loop+Bryce+Canyon+National+Park+UT">Fairyland Loop</a></b> — Bryce Canyon National Park, Bryce
 <ul>
 <li><b>Best for:</b> Hike — Ranked #4 unique hike, featuring orange-red hoodoos, snow on the trail and views through natural rock windows.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/fairyland-loop-trail">Trail page</a></li>
@@ -9955,7 +10081,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Mossy+Cave+Bryce+Canyon+National+Park+UT">Mossy Cave</a></b> — Bryce Canyon National Park, Tropic
+<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=Mossy+Cave+Bryce+Canyon+National+Park+UT">Mossy Cave</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Hike / Short walk to a grotto and waterfall on the park&#x27;s east side — Rated 5/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: Mossy Cave is the short, family-friendly walk off UT-12 to a mossy grotto and the Water Canyon waterfall — the lowest-rated of their Utah picks, but the easiest stop in Bryce.</li>
 <li>Pin is the OSM Mossy Cave trailhead point off UT-12.</li>
@@ -9979,7 +10105,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Navajo+Loop+and+Queens+Garden+Trail+Bryce+Canyon+National+Park+UT">Navajo Loop and Queen&#x27;s Garden Trail</a></b> — Bryce Canyon National Park, Tropic
+<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=Navajo+Loop+and+Queens+Garden+Trail+Bryce+Canyon+National+Park+UT">Navajo Loop and Queen&#x27;s Garden Trail</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Hike / The classic Bryce amphitheater loop through Wall Street and the Queen&#x27;s Garden — Rated a perfect 10/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes — the best hike in Bryce Canyon. Their photography post pairs it with sunrise at Inspiration Point: watch the hoodoos glow, then hike the loop immediately after.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/navajo-loop-and-queens-garden-trail">Trail page</a></li>
@@ -10024,7 +10150,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo+Loop+Bryce+Canyon+National+Park+UT">Peekaboo Loop</a></b> — Bryce Canyon National Park, Tropic
+<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo+Loop+Bryce+Canyon+National+Park+UT">Peekaboo Loop</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Hiking / Bryce&#x27;s hoodoo backcountry loop — On Kelley &amp; Carl&#x27;s otherworldly-parks list for Bryce Canyon: the Peekaboo Loop, a 5.5-mile roller-coaster through the densest hoodoo country in the park — the Wall of Windows and the Three Wise Men — from Bryce Point.</li>
 <li>Coordinates are the Visit Utah Bryce Point trailhead GPS.</li>
@@ -10039,7 +10165,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Natural Bridge, Bryce Canyon National Park, Tropic, Utah">Natural Bridge</a></b> — Bryce Canyon National Park, Tropic
+<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Natural Bridge, Bryce Canyon National Park, Tropic, Utah">Natural Bridge</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Overlook / Natural arch viewpoint on the scenic drive — A scenic-drive stop in their perfect Bryce Canyon day: the viewpoint over the park&#x27;s great natural arch, framed in pink Claron limestone.</li>
 <li>Coordinates: USGS GNIS arch point.</li>
@@ -10052,7 +10178,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Point, Bryce Canyon National Park, Tropic, Utah">Rainbow Point</a></b> — Bryce Canyon National Park, Tropic
+<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Point, Bryce Canyon National Park, Tropic, Utah">Rainbow Point</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Overlook / Highest viewpoint in Bryce Canyon (9,115 ft) — The turnaround of their perfect Bryce Canyon day: at 9,115 feet the highest viewpoint in the park, at the end of the 18-mile scenic drive, with views across the Grand Staircase.</li>
 <li>Coordinates: published parking-lot GPS for Rainbow Point.</li>
@@ -10068,7 +10194,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunrise</h5>
 <ul>
-<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Sunrise+Point+Bryce+Canyon+National+Park+UT">Sunrise Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
+<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Sunrise+Point+Bryce+Canyon+National+Park+UT">Sunrise Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
 <ul>
 <li><b>Best for:</b> Sunrise — Ranked #1 for sunrise in the reel, its top pick. Snow-dusted hoodoos bathed in intense golden-orange morning light.</li>
 <li>Rim overlook at the north end of the Bryce Amphitheater, start of the Queens Garden Trail.</li>
@@ -10091,7 +10217,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunset</h5>
 <ul>
-<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Sunset Point, Bryce Canyon National Park, Bryce Canyon City, Utah">Sunset Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
+<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Sunset Point, Bryce Canyon National Park, Bryce Canyon City, Utah">Sunset Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
 <ul>
 <li><b>Best for:</b> Sunset / Rim viewpoint and Navajo Loop trailhead — Named in their ultimate Southwest road trip: Bryce&#x27;s sunset-facing rim viewpoint, and the trailhead for the Navajo Loop down into the amphitheater.</li>
 <li>Coordinates: published Bryce Canyon guide GPS for the viewpoint.</li>
@@ -10108,7 +10234,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Top national park</h5>
 <ul>
-<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=Bryce+Canyon+National+Park+UT">Bryce Canyon National Park</a></b> — Bryce Canyon National Park, Tropic
+<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Bryce+Canyon+National+Park+UT">Bryce Canyon National Park</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Top national park — Ranked #19, featuring orange hoodoos at sunset and snow-dusted formations.</li>
 </ul>
@@ -10147,7 +10273,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=Inspiration+Point+Bryce+Canyon+National+Park+UT">Inspiration Point</a></b> — Bryce Canyon National Park, Tropic
+<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Inspiration+Point+Bryce+Canyon+National+Park+UT">Inspiration Point</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Viewpoint / Three-tier rim overlook over the Silent City hoodoos — First on Kelley &amp; Carl&#x27;s &#x27;high reward with little effort&#x27; overlooks list: &#x27;Probably our all time favorite national park sunrise ever. Seeing the glowing hoodoos here was pure magic!&#x27; Their photography post repeats the play: sunrise at Inspiration Point, then immediately hike the Navajo Loop.</li>
 <li>Pin is the OSM Inspiration Point parking/overlook point on the Bryce rim.</li>
@@ -10181,7 +10307,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cannonville</h4>
 <h5>Stargazing stay</h5>
 <ul>
-<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=Clear Sky Resorts Bryce Canyon, Cannonville, Cannonville, Utah">Clear Sky Resorts Bryce Canyon</a></b> — Cannonville, Cannonville
+<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=Clear Sky Resorts Bryce Canyon, Cannonville, Cannonville, Utah">Clear Sky Resorts Bryce Canyon</a></b> — Cannonville, Cannonville
 <ul>
 <li><b>Best for:</b> Stargazing stay / Glass Sky Domes for watching the Milky Way from bed — Where Kasey &amp; Jason stayed for their Bryce Milky Way date night: a resort of glass Sky Domes in a private canyon on Scenic Byway 12, about 20 minutes from Bryce Canyon National Park — after the 3am shoot they kept watching the stars from bed.</li>
 <li>Coordinates: published resort listings agree on 37.563644, -112.034334 (855 UT-12, Cannonville, UT 84718).</li>
@@ -10196,7 +10322,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Canyonlands National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=Joint+Trail+Canyonlands+National+Park+UT">Joint Trail</a></b> — Canyonlands National Park, Needles District
+<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=Joint+Trail+Canyonlands+National+Park+UT">Joint Trail</a></b> — Canyonlands National Park, Needles District
 <ul>
 <li><b>Best for:</b> Hike — Ranked #2 unique hike, with hikers squeezing through extremely narrow slot canyons between tall sandstone walls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/joint-trail">Trail page</a></li>
@@ -10209,7 +10335,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Mesa+Arch+Canyonlands+National+Park+UT">Mesa Arch</a></b> — Canyonlands National Park, Moab
+<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Mesa+Arch+Canyonlands+National+Park+UT">Mesa Arch</a></b> — Canyonlands National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike / Cliff-edge arch famous for sunrise glowing through its span — Rated 6/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: the short Mesa Arch trail in the Island in the Sky district — the arch frames the La Sal Mountains and glows orange from underneath at sunrise.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/mesa-arch">Trail page</a></li>
@@ -10234,7 +10360,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Solitude</h5>
 <ul>
-<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Needles+District+Canyonlands+National+Park+UT">Needles District</a></b> — Canyonlands National Park, Needles District
+<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=Needles+District+Canyonlands+National+Park+UT">Needles District</a></b> — Canyonlands National Park, Needles District
 <ul>
 <li><b>Best for:</b> Solitude — Ranked #2 for solitude, specifically the Needles District, praised for its red rock formations, narrow canyons and beautiful night skies.</li>
 </ul>
@@ -10247,7 +10373,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Underrated park</h5>
 <ul>
-<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Canyonlands+National+Park+Canyonlands+National+Park+UT">Canyonlands National Park</a></b> — Canyonlands National Park, Moab
+<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Canyonlands+National+Park+Canyonlands+National+Park+UT">Canyonlands National Park</a></b> — Canyonlands National Park, Moab
 <ul>
 <li><b>Best for:</b> Underrated park — His #4 underrated park: vast red-rock desert vistas, layered canyons, and a person walking through narrow slot canyons.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point in the Needles district.</li>
@@ -10271,7 +10397,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Grand+View+Point+Canyonlands+National+Park+UT">Grand View Point</a></b> — Canyonlands National Park, Moab
+<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Grand+View+Point+Canyonlands+National+Park+UT">Grand View Point</a></b> — Canyonlands National Park, Moab
 <ul>
 <li><b>Best for:</b> Viewpoint / The Island in the Sky&#x27;s grand finale — One of Kelley &amp; Carl&#x27;s best no-hike views in the Southwest: Grand View Point, the southern tip of Canyonlands&#x27; Island in the Sky mesa, where a short rim walk opens a panorama over the White Rim, Monument Basin and the Needles 2,000 feet below.</li>
 <li>Coordinates from the NPS Grand View Point Overlook place record.</li>
@@ -10291,7 +10417,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Canyonlands National Park (Island in the Sky)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Green+River+Overlook+Canyonlands+National+Park+(Island+in+the+Sky)+UT">Green River Overlook</a></b> — Canyonlands National Park (Island in the Sky), Moab
+<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Green+River+Overlook+Canyonlands+National+Park+(Island+in+the+Sky)+UT">Green River Overlook</a></b> — Canyonlands National Park (Island in the Sky), Moab
 <ul>
 <li><b>Best for:</b> Viewpoint / The Green River winding through its goosenecks, from the Island in the Sky rim — A Canyonlands must-see on Kelley &amp; Carl&#x27;s ultimate Utah road trip: the Green River Overlook, where the Green River bends through white-rimmed goosenecks far below the Island in the Sky mesa — especially dramatic at sunset.</li>
 <li>Coordinates from the USGS GNIS record via TopoQuest.</li>
@@ -10310,7 +10436,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Capitol Reef National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Cassidy+Arch+Capitol+Reef+National+Park+UT">Cassidy Arch</a></b> — Capitol Reef National Park, Fruita
+<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Cassidy+Arch+Capitol+Reef+National+Park+UT">Cassidy Arch</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Hike — Ranked #1, a large natural red-rock arch spanning a deep canyon, shown with a lone figure standing on top of it.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/cassidy-arch-trail">Trail page</a></li>
@@ -10343,7 +10469,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Wash+Trail+Capitol+Reef+National+Park+UT">Grand Wash Trail</a></b> — Capitol Reef National Park, Fruita
+<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Wash+Trail+Capitol+Reef+National+Park+UT">Grand Wash Trail</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Hike / Canyon-floor walk through the Narrows of the Grand Wash — Rated 6/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: walk the flat canyon floor of the Grand Wash beneath towering Navajo sandstone — the AllTrails route linked here starts at this northeast (UT-24) trailhead; the wash also connects to the Cassidy Arch trailhead on the Scenic Drive side.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/grand-wash-trail-via-northeast-trailhead">Trail page</a></li>
@@ -10374,7 +10500,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=Hickman+Bridge+Trail+Capitol+Reef+National+Park+UT">Hickman Bridge Trail</a></b> — Capitol Reef National Park, Fruita
+<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Hickman+Bridge+Trail+Capitol+Reef+National+Park+UT">Hickman Bridge Trail</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Hike / Desert trail to a 133-foot natural bridge — Rated 7/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: the Hickman Bridge Trail climbs from the Fremont River to a huge natural bridge — Capitol Reef&#x27;s signature short hike.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/hickman-bridge-trail">Trail page</a></li>
@@ -10409,7 +10535,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Panorama+Point+Capitol+Reef+National+Park+UT">Panorama Point</a></b> — Capitol Reef National Park, Fruita
+<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Panorama+Point+Capitol+Reef+National+Park+UT">Panorama Point</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Overlook / Waterpocket Fold viewpoint — A must-see on the Capitol Reef stop of Kelley &amp; Carl&#x27;s ultimate Southwest road trip — Panorama Point, the roadside overlook west of Fruita near the Goosenecks and Sunset Point.</li>
 </ul>
@@ -10424,7 +10550,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Valley+Capitol+Reef+National+Park+UT">Cathedral Valley</a></b> — Capitol Reef National Park, Fruita
+<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Valley+Capitol+Reef+National+Park+UT">Cathedral Valley</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Scenic drive / Remote backcountry loop of monoliths and bentonite hills (4WD) — Kelley &amp; Carl&#x27;s photography-magic pick for Capitol Reef: explore Cathedral Valley — a remote valley of towering monoliths (Temple of the Sun and Moon) reached by a high-clearance 4WD loop. River ford and rough roads; check conditions at the visitor center.</li>
 <li>Pin is the OSM Cathedral Valley locality point in Capitol Reef&#x27;s remote north district.</li>
@@ -10440,7 +10566,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Solitude</h5>
 <ul>
-<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Capitol+Reef+National+Park+UT">Capitol Reef National Park</a></b> — Capitol Reef National Park, Fruita
+<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Capitol+Reef+National+Park+UT">Capitol Reef National Park</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Solitude — Ranked #5 for solitude, with red rock and slot canyons and overlooks where he notes you might not see another person on longer trails.</li>
 </ul>
@@ -10467,7 +10593,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Temple+of+the+Sun+and+Moon+Capitol+Reef+National+Park+UT">Temple of the Sun and Moon</a></b> — Capitol Reef National Park, Fruita
+<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=Temple+of+the+Sun+and+Moon+Capitol+Reef+National+Park+UT">Temple of the Sun and Moon</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Viewpoint / Cathedral Valley&#x27;s twin monoliths — One of Kelley &amp; Carl&#x27;s favorite Capitol Reef spots: the Temples of the Sun and Moon, two freestanding Entrada sandstone monoliths rising from the Cathedral Valley floor — best at sunrise, reached by the Cathedral Valley loop drive.</li>
 <li>Coordinates are the Wikipedia point for the Temple of the Sun summit; the Temple of the Moon stands just south of it.</li>
@@ -10488,7 +10614,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dead Horse Point State Park</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
+<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #9 on @_wanderedsouls&#x27; Southwest winter road-trip route — shown overlooking vast canyons at twilight, next door to Canyonlands.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10513,7 +10639,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>State Park</h5>
 <ul>
-<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+Moab+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
+<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+Moab+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
 <ul>
 <li><b>Best for:</b> State Park / 2,000-ft Colorado River overlook — Dead Horse Point State Park — a 2,000-ft Colorado River overlook from a 5,900-ft mesa, with a gooseneck view and Canyonlands National Park beyond.</li>
 <li>5,362 acres on a 5,900-ft mesa; overlook of the Colorado River gooseneck and Canyonlands National Park. East Rim (2 mi) + West Rim (3.5 mi) trails, ~7 mi of rim trails. $20/vehicle entry (national park passes not accepted). Kayenta + Wingate campgrounds. About 32 mi from Moab via US-191 + UT-313.</li>
@@ -10528,7 +10654,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dry Fork Slot Canyons (Grand Staircase-Escalante)</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo Gulch, Escalante, Utah">Peekaboo Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
+<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo Gulch, Escalante, Utah">Peekaboo Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
 <ul>
 <li><b>Best for:</b> Hike / Slot canyon scramble — 15-ft slickrock climb — The first half of the Peekaboo + Spooky loop: a beautiful, playful slot canyon entered by a 15-foot scramble up slickrock with limited footholds — not beginner-friendly, and they turned back without a rope. Best done up Peekaboo first, then down Spooky. Download an offline map; never enter in rain — flash floods are a serious danger.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/peek-a-boo-and-spooky-slot-canyons">Trail page</a></li>
@@ -10543,7 +10669,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Slot canyon</h5>
 <ul>
-<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Spooky+Gulch+Escalante+UT">Spooky Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
+<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Spooky+Gulch+Escalante+UT">Spooky Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
 <ul>
 <li><b>Best for:</b> Slot canyon — Jackie&#x27;s verdict: &#x27;TOTALLY worth it.&#x27; Spooky Gulch is the ultra-narrow Dry Fork slot canyon — the trailhead even has a metal frame you must fit through to enter. Inside: twisty sandstone walls, fun downclimbs, a sketchy up-climb to a section she calls &#x27;INTO THE ARCHES&#x27;, and squeezes so tight she had to take her backpack off and turn sideways.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/peek-a-boo-and-spooky-slot-canyons">Trail page</a></li>
@@ -10560,7 +10686,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Factory Butte (Hanksville)</h4>
 <h5>Stargazing</h5>
 <ul>
-<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Factory+Butte+UT">Factory Butte</a></b> — Factory Butte (Hanksville), Hanksville
+<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Factory+Butte+UT">Factory Butte</a></b> — Factory Butte (Hanksville), Hanksville
 <ul>
 <li><b>Best for:</b> Stargazing — One of the 5 bonus destinations in Adventure Family Vlog&#x27;s dark-sky carousel &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — an extra dark-sky pick beyond its ranked top 10, for stargazing and Milky Way photography.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -10584,7 +10710,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Factory Butte / Skyline Rim</h4>
 <h5>Overlook</h5>
 <ul>
-<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=Moonscape+Overlook+Factory+Butte+/+Skyline+Rim+UT">Moonscape Overlook</a></b> — Factory Butte / Skyline Rim, Hanksville
+<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=Moonscape+Overlook+Factory+Butte+/+Skyline+Rim+UT">Moonscape Overlook</a></b> — Factory Butte / Skyline Rim, Hanksville
 <ul>
 <li><b>Best for:</b> Overlook / Lunar badlands viewpoint (dirt road, high clearance) — A must-see on the Hanksville stop of Kelley &amp; Carl&#x27;s ultimate Southwest road trip — the Moonscape Overlook (also called Skyline View), a cliff-edge view over the gray Blue Valley badlands by Factory Butte. The stop needs dirt-road driving; they flag high-clearance 4WD for the Hanksville area.</li>
 <li>GPS coordinates as published in Moonscape Overlook visitor guides (38.4522, -110.8381); OpenStreetMap has no feature for it.</li>
@@ -10609,7 +10735,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Forrest Gump Point (US-163)</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Forrest+Gump+Point+UT">Forrest Gump Point</a></b> — Forrest Gump Point (US-163), Mexican Hat
+<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=Forrest+Gump+Point+UT">Forrest Gump Point</a></b> — Forrest Gump Point (US-163), Mexican Hat
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #10 on @_wanderedsouls&#x27; Southwest winter road-trip route — the iconic long, straight highway shot toward the Monument Valley buttes, made famous by Forrest Gump.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10628,7 +10754,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Goblin Valley State Park</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=Goblin+Valley+State+Park+UT">Goblin Valley State Park</a></b> — Goblin Valley State Park, Green River
+<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Goblin+Valley+State+Park+UT">Goblin Valley State Park</a></b> — Goblin Valley State Park, Green River
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #6 on @_wanderedsouls&#x27; Southwest winter road-trip route (Nevada → Utah → Arizona, 13 stops) — a valley of hoodoo &#x27;goblins&#x27; between Hanksville and Arches.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10644,7 +10770,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Grand Staircase-Escalante National Monument</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Cosmic Ashtray, Grand Staircase-Escalante National Monument, Utah">Cosmic Ashtray</a></b> — Grand Staircase-Escalante National Monument, Escalante
+<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Cosmic Ashtray, Grand Staircase-Escalante National Monument, Utah">Cosmic Ashtray</a></b> — Grand Staircase-Escalante National Monument, Escalante
 <ul>
 <li><b>Best for:</b> Hike / Giant natural sandstone amphitheater with orange sand — A hidden hiking destination in Grand Staircase-Escalante: a natural sandstone amphitheater over 100 feet across, filled with bright orange sand and a huge central boulder, showcasing some of the oldest rock on earth — far bigger in person than it looks in photos. Two unmarked cross-country routes reach it: the south trail (~4 mi round trip, high-clearance 4x4 to the trailhead) or the north trail (~9 mi round trip). No trail markers and no cell service, so download a map first and check road conditions at the Escalante Interagency Visitors Center.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/cosmic-ashtray-trail-2">Trail page</a></li>
@@ -10659,7 +10785,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Staircase-Escalante+National+Monument+UT">Grand Staircase-Escalante National Monument</a></b> — Grand Staircase-Escalante National Monument, Escalante
+<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Staircase-Escalante+National+Monument+UT">Grand Staircase-Escalante National Monument</a></b> — Grand Staircase-Escalante National Monument, Escalante
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #1 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: endless slot canyons, waterfalls and otherworldly landscapes across a vast monument.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10675,7 +10801,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Great Salt Lake (North Arm)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Spiral+Jetty+UT">Great Salt Lake — Pink Water</a></b> — Great Salt Lake (North Arm), Corinne
+<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=Spiral+Jetty+UT">Great Salt Lake — Pink Water</a></b> — Great Salt Lake (North Arm), Corinne
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #6 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: the surreal pink-hued salt water of the lake&#x27;s north arm — you have to see it to believe it. Pin at the Spiral Jetty, the classic pink-water viewpoint.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10690,7 +10816,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Hanksville</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Hanksville+UT">Hanksville</a></b> — Hanksville, Hanksville
+<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=Hanksville+UT">Hanksville</a></b> — Hanksville, Hanksville
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #5 on @_wanderedsouls&#x27; Southwest winter road-trip route — the barren, otherworldly desert country around Hanksville is a stop in its own right between Capitol Reef and Goblin Valley.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10709,7 +10835,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Hell Hole Canyon</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Kayenta+Falls+Ivins+UT">Kayenta Falls</a></b> — Hell Hole Canyon, Ivins
+<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Kayenta+Falls+Ivins+UT">Kayenta Falls</a></b> — Hell Hole Canyon, Ivins
 <ul>
 <li><b>Best for:</b> Waterfall — One of Southern Utah&#x27;s rarest sights, per Mikey Loveridge: the 1,000-foot red-rock cliffs of Hell Hole Canyon near Ivins run bone dry most days, but after heavy rain three ephemeral waterfalls — Kayenta Falls — pour straight down the cliff faces in a vertical flash flood. He photographed the canyon completely dry on Nov 1, 2026, and in full flow the next day after the rain kept coming.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/hellhole-trail">Trail page</a></li>
@@ -10725,7 +10851,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Highway 128 — Colorado River Scenic Byway</h4>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=Highway+128+Moab+UT">Highway 128 (Upper Colorado River Scenic Byway)</a></b> — Highway 128 — Colorado River Scenic Byway, Moab
+<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Highway+128+Moab+UT">Highway 128 (Upper Colorado River Scenic Byway)</a></b> — Highway 128 — Colorado River Scenic Byway, Moab
 <ul>
 <li><b>Best for:</b> Scenic drive — Nate&#x27;s bucket-list drive: Utah&#x27;s Highway 128, the Upper Colorado River Scenic Byway out of Moab — the road runs right along the Colorado River between towering orange cliffs. His timing tip from the caption: start about an hour and a half before official sunset.</li>
 <li>Pin sits at Fisher Towers, the best-known landmark along the SR-128 corridor (OpenStreetMap).</li>
@@ -10740,7 +10866,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Kanab Sand Caves</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=Kanab+Sand+Caves+UT">Kanab Sand Caves (Moqui Caverns)</a></b> — Kanab Sand Caves, Kanab
+<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Kanab+Sand+Caves+UT">Kanab Sand Caves (Moqui Caverns)</a></b> — Kanab Sand Caves, Kanab
 <ul>
 <li><b>Best for:</b> Hike — Giselle&#x27;s Zion alternative #1: caves carved into Navajo sandstone in the 1970s to harvest sand for glassmaking — now a free, photogenic scramble right off Highway 89, about 1.2 miles round trip with parking by the highway. Her caution: the scramble up can get a little scary; don&#x27;t be afraid to turn back.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/sand-caves--2">Trail page</a></li>
@@ -10756,7 +10882,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Kanarra Falls (Kanarra Creek Canyon)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Kanarra+Falls+UT">Kanarra Falls</a></b> — Kanarra Falls (Kanarra Creek Canyon), Kanarraville
+<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Kanarra+Falls+UT">Kanarra Falls</a></b> — Kanarra Falls (Kanarra Creek Canyon), Kanarraville
 <ul>
 <li><b>Best for:</b> Waterfall — Giselle&#x27;s Zion alternative #4 — her favorite of the five: a permitted slot-canyon waterfall hike, about 3.8 miles out and back with creek crossings the whole way and a ladder climb in the canyon. Permits sell out 1–2 weeks ahead in summer, so book early — and rent the waders unless you want numb feet for an hour afterwards.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/kanarra-falls">Trail page</a></li>
@@ -10772,7 +10898,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Long Dong Silver (Hanksville)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Long+Dong+Silver+UT">Long Dong Silver</a></b> — Long Dong Silver (Hanksville), Hanksville
+<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Long+Dong+Silver+UT">Long Dong Silver</a></b> — Long Dong Silver (Hanksville), Hanksville
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #2 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: a bizarre rock spire that looks like another planet, rising from the desert near Hanksville.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10788,7 +10914,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Manti-La Sal National Forest</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Maple+Canyon+Loop+Trail+Utah">Maple Canyon Loop Trail</a></b> — Manti-La Sal National Forest, Moroni
+<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=Maple+Canyon+Loop+Trail+Utah">Maple Canyon Loop Trail</a></b> — Manti-La Sal National Forest, Moroni
 <ul>
 <li><b>Best for:</b> Hike / Fall colors · Conglomerate cliffs, arch, ladder and cave — A hiker&#x27;s playground in Central Utah — a 2.9-mile loop through towering cobble-conglomerate cliffs with rock pinnacles, a massive cave, a natural arch, a wooden ladder and stairs, and views upon views, best in fall when the maples turn.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/maple-canyon-loop-trail--3">Trail page</a></li>
@@ -10804,7 +10930,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Marlboro Point</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Point+Moab+UT">Marlboro Point</a></b> — Marlboro Point, Moab
+<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Point+Moab+UT">Marlboro Point</a></b> — Marlboro Point, Moab
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #9 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: a hidden desert overlook with incredible canyon views, out in the Moab backcountry between Canyonlands and Dead Horse Point.</li>
 <li>Coordinates from the Marlboro Point place record (Grand County, UT); reached by dirt roads off UT-313, high-clearance 4x4 for the last stretch.</li>
@@ -10819,7 +10945,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Monument Valley Navajo Tribal Park</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=Monument+Valley+Navajo+Tribal+Park+UT">Monument Valley</a></b> — Monument Valley Navajo Tribal Park, Oljato-Monument Valley
+<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Monument+Valley+Navajo+Tribal+Park+UT">Monument Valley</a></b> — Monument Valley Navajo Tribal Park, Oljato-Monument Valley
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #11 on @_wanderedsouls&#x27; Southwest winter road-trip route — the classic buttes, filmed from the road through the valley.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10839,7 +10965,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Natural Bridges National Monument</h4>
 <h5>Stargazing</h5>
 <ul>
-<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Natural+Bridges+National+Monument+UT">Natural Bridges National Monument</a></b> — Natural Bridges National Monument, Blanding
+<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Natural+Bridges+National+Monument+UT">Natural Bridges National Monument</a></b> — Natural Bridges National Monument, Blanding
 <ul>
 <li><b>Best for:</b> Stargazing — Ranked #7 in Adventure Family Vlog&#x27;s &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — picked as one of America&#x27;s most incredible dark-sky destinations for stargazing and Milky Way photography.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -10855,7 +10981,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Potash Road (SR-279, Moab)</h4>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Road+Moab+UT">Potash Road</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Road+Moab+UT">Potash Road</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Scenic drive — Ranked #5 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: a jaw-dropping scenic drive along the Colorado River near Moab.</li>
 <li>Pin marks the Potash Road dinosaur tracks &amp; petroglyphs stop on SR-279 (a documented roadside stop on the drive); coordinates from the place record for that stop. The road itself runs ~17 miles along the Colorado River from US-191.</li>
@@ -10871,7 +10997,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Red Hollow Slot Canyon</h4>
 <h5>Slot canyon</h5>
 <ul>
-<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Red+Hollow+Slot+Canyon+Orderville+UT">Red Slot Canyon (Red Hollow)</a></b> — Red Hollow Slot Canyon, Orderville
+<li><b>176. <a href="https://www.google.com/maps/search/?api=1&query=Red+Hollow+Slot+Canyon+Orderville+UT">Red Slot Canyon (Red Hollow)</a></b> — Red Hollow Slot Canyon, Orderville
 <ul>
 <li><b>Best for:</b> Slot canyon — Giselle&#x27;s Zion alternative #2: a 1.2-mile round-trip slot canyon with glowing orange and pink walls. Park at the water facility at the end of Red Hollow Drive — and note the sandy road is popular with off-roaders, so it can be soft going.</li>
 <li>The reel calls it &#x27;Red Slot Canyon in Kanab&#x27; but its own access detail — park at the water facility at the end of Red Hollow Drive — identifies it as Red Hollow Slot Canyon near Orderville. Pin is the trailhead by the water tank; coordinates from two independent trail guides (37.2709, -112.6273), not OpenStreetMap.</li>
@@ -10886,7 +11012,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Toquerville Falls (La Verkin Creek)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Toquerville+Falls+UT">Toquerville Falls</a></b> — Toquerville Falls (La Verkin Creek), Toquerville
+<li><b>177. <a href="https://www.google.com/maps/search/?api=1&query=Toquerville+Falls+UT">Toquerville Falls</a></b> — Toquerville Falls (La Verkin Creek), Toquerville
 <ul>
 <li><b>Best for:</b> Waterfall — Giselle&#x27;s Zion alternative #3: no hiking required if you have a 4x4 (don&#x27;t attempt it in a normal car) — a 5.3-mile dirt road, about 45 minutes, to falls that pour over two pour-offs on La Verkin Creek: a cascade section and a clean 20-foot drop into a pool. Free BLM land, and the swimming is incredible in summer.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/toquerville-falls">Trail page</a></li>
@@ -10902,7 +11028,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Utah Highway 261</h4>
 <h5>Scenic drive · Cliffside switchbacks, desert views</h5>
 <ul>
-<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Moki+Dugway+Utah+Highway+261">Moki Dugway</a></b> — Utah Highway 261, Mexican Hat
+<li><b>178. <a href="https://www.google.com/maps/search/?api=1&query=Moki+Dugway+Utah+Highway+261">Moki Dugway</a></b> — Utah Highway 261, Mexican Hat
 <ul>
 <li><b>Best for:</b> Scenic drive · Cliffside switchbacks, desert views — One of Utah&#x27;s most terrifying yet breathtaking roads — 3 miles of steep, unpaved switchbacks carved into the cliff face of Cedar Mesa, climbing ~1,200 feet at grades up to 11%, with dramatic drop-offs, limited guardrails, and incredible views of Valley of the Gods and Monument Valley. Free to drive.</li>
 <li>A 3-mile unpaved stretch of Utah Highway 261 in San Juan County, southeastern Utah, climbing the cliff face of Cedar Mesa in tight switchbacks at up to 11% grade, with ~1,200 ft of elevation change. Built in the 1950s by miners to haul uranium ore; now part of the Trail of the Ancients scenic byway, connecting US-163 (near Mexican Hat, ~24 mi south) with UT-95 at the top of Cedar Mesa. Not recommended for large RVs or vehicles towing trailers; drive slowly, check road conditions before visiting, and avoid it in severe weather. From the road there are sweeping views of Valley of the Gods below and Monument Valley in the distance; Muley Point overlook is a left turn at the top of the Dugway, about 5 miles on. Also spelled Mokee / Moqui Dugway. Coordinate is the published aroundus.com point for the switchback road (37.2755, -109.94004); USGS GNIS via TopoQuest lists the Moki Dugway locale at 37.27444, -109.93998, within ~10 m.</li>
@@ -10917,7 +11043,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Water Canyon (Hildale)</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=Water+Canyon+Hildale+UT">Water Canyon</a></b> — Water Canyon (Hildale), Hildale
+<li><b>179. <a href="https://www.google.com/maps/search/?api=1&query=Water+Canyon+Hildale+UT">Water Canyon</a></b> — Water Canyon (Hildale), Hildale
 <ul>
 <li><b>Best for:</b> Hike — Giselle&#x27;s Zion alternative #5: a 4.25-mile out-and-back hike (about 500 ft of gain) that ends up looking like a mini version of Zion&#x27;s Subway — and a pretty easy one. This is the one she says legit looks like the Subway.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/water-canyon-amp-squirrel-creek-loop">Trail page</a></li>
@@ -10933,7 +11059,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Zion National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Angels+Landing+Zion+National+Park+UT">Angels Landing</a></b> — Zion National Park, Springdale
+<li><b>180. <a href="https://www.google.com/maps/search/?api=1&query=Angels+Landing+Zion+National+Park+UT">Angels Landing</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Hike — Caption names Angels Landing in Zion National Park (caption spells it &#x27;Angel&#x27;s Landing&#x27;). No media narrative was stored for this post, so this is based on the caption and tagged location only.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/angels-landing-trail">Trail page</a></li>
@@ -10984,7 +11110,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Parus+Trail+Zion+National+Park+UT">Pa&#x27;rus Trail</a></b> — Zion National Park, Springdale
+<li><b>181. <a href="https://www.google.com/maps/search/?api=1&query=Parus+Trail+Zion+National+Park+UT">Pa&#x27;rus Trail</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Hike / Paved, dog-friendly riverside walk along the Virgin River — Rated 5/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes — Zion&#x27;s easy paved trail from the visitor center up the Virgin River to Canyon Junction. Low score, but it&#x27;s the park&#x27;s only dog-friendly trail and fully accessible.</li>
 <li>Pin is the NPS place-record point for the Pa&#x27;rus Trail at its south (visitor center / South Campground) end.</li>
@@ -10997,7 +11123,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Scout+Lookout+Zion+National+Park+UT">Scout Lookout</a></b> — Zion National Park, Springdale
+<li><b>182. <a href="https://www.google.com/maps/search/?api=1&query=Scout+Lookout+Zion+National+Park+UT">Scout Lookout</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Hike / West Rim Trail viewpoint — the Angels Landing approach without the chains — Rated 7/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: Scout Lookout is the West Rim Trail&#x27;s big viewpoint at the top of Walter&#x27;s Wiggles — as far as you can go toward Angels Landing without the permit-only chains section.</li>
 <li>Pin is the OSM Scout Lookout viewpoint point on the West Rim Trail.</li>
@@ -11012,7 +11138,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Subway+Trail+Zion+National+Park+UT">Subway Trail</a></b> — Zion National Park, Zion National Park
+<li><b>183. <a href="https://www.google.com/maps/search/?api=1&query=Subway+Trail+Zion+National+Park+UT">Subway Trail</a></b> — Zion National Park, Zion National Park
 <ul>
 <li><b>Best for:</b> Hike — His #4 hike: the Subway Trail in Zion National Park, described as requiring a permit and featuring a unique cave-like canyon with waterfalls and stream crossings.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/the-subway-trail">Trail page</a></li>
@@ -11025,7 +11151,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>176. <a href="https://www.google.com/maps/search/?api=1&query=The+Narrows+Zion+National+Park+UT">The Narrows</a></b> — Zion National Park, Zion Canyon
+<li><b>184. <a href="https://www.google.com/maps/search/?api=1&query=The+Narrows+Zion+National+Park+UT">The Narrows</a></b> — Zion National Park, Zion Canyon
 <ul>
 <li><b>Best for:</b> Hike — Ranked #4, a 10.5-mile round trip wading the Virgin River in cold water. He went in June during snowmelt and used a dry bib wetsuit.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/zion-narrows-trail-to-imlay-temple-and-big-spring">Trail page</a></li>
@@ -11058,7 +11184,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>177. <a href="https://www.google.com/maps/search/?api=1&query=Zion-Mount+Carmel+Highway+Zion+National+Park+UT">Zion-Mount Carmel Highway</a></b> — Zion National Park, Springdale
+<li><b>185. <a href="https://www.google.com/maps/search/?api=1&query=Zion-Mount+Carmel+Highway+Zion+National+Park+UT">Zion-Mount Carmel Highway</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Scenic drive / Historic highway and mile-long tunnel — Kelley &amp; Carl&#x27;s Zion stop on the ultimate Southwest road trip includes driving the Zion-Mount Carmel Highway — the switchbacks and 1.1-mile tunnel through the park&#x27;s east side.</li>
 <li>Pin is at the Zion-Mount Carmel Tunnel.</li>
@@ -11070,7 +11196,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>178. <a href="https://www.google.com/maps/search/?api=1&query=Zion–Mount Carmel Tunnel, Zion National Park, Springdale, Utah">Zion–Mount Carmel Tunnel</a></b> — Zion National Park, Springdale
+<li><b>186. <a href="https://www.google.com/maps/search/?api=1&query=Zion–Mount Carmel Tunnel, Zion National Park, Springdale, Utah">Zion–Mount Carmel Tunnel</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Scenic drive / 1.1-mile 1930 tunnel on the Zion–Mount Carmel Highway — Their &#x27;11/10 national park entrance&#x27;: entering Zion through the less-crowded East Entrance, the drive through the 1.1-mile 1930 tunnel bursts out into the red cliffs of Zion Canyon. Also featured in part 1 of their bucket-list USA roads series.</li>
 <li>Coordinates: National Parks Atlas (tunnel point).</li>
@@ -11088,7 +11214,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunrise</h5>
 <ul>
-<li><b>179. <a href="https://www.google.com/maps/search/?api=1&query=Canyon+Overlook+Trail+Zion+National+Park+UT">Canyon Overlook</a></b> — Zion National Park, Springdale
+<li><b>187. <a href="https://www.google.com/maps/search/?api=1&query=Canyon+Overlook+Trail+Zion+National+Park+UT">Canyon Overlook</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Sunrise — Ranked #3 for sunrise in the reel. Massive red rock cliffs glow bright orange as the sun hits Zion Canyon.</li>
 <li>End of the 1-mile Canyon Overlook Trail, just east of the Zion-Mount Carmel Tunnel.</li>
@@ -11111,7 +11237,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Top national park</h5>
 <ul>
-<li><b>180. <a href="https://www.google.com/maps/search/?api=1&query=Zion+National+Park+Zion+National+Park+UT">Zion National Park</a></b> — Zion National Park, Springdale
+<li><b>188. <a href="https://www.google.com/maps/search/?api=1&query=Zion+National+Park+Zion+National+Park+UT">Zion National Park</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Top national park — His #7 national park: Zion, shown with narrow slot canyons and hikers wading through water.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point.</li>
@@ -11140,7 +11266,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>View</h5>
 <ul>
-<li><b>181. <a href="https://www.google.com/maps/search/?api=1&query=Zion+Canyon+Zion+National+Park+UT">Zion Canyon</a></b> — Zion National Park, Springdale
+<li><b>189. <a href="https://www.google.com/maps/search/?api=1&query=Zion+Canyon+Zion+National+Park+UT">Zion Canyon</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> View — A static scenic shot of Zion Canyon: the Virgin River (name inferred from the location) flowing between massive orange-and-white striated cliffs in warm early-morning or late-afternoon light, posted as a calm, meditative nature scene.</li>
 </ul>
@@ -21349,6 +21475,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
   - What the reel recommends: Jenna calls the Ledges Trail the #1 hike in Ohio — her year-round favorite in Cuyahoga Valley National Park: a loop past massive layered sandstone ledges and moss-covered boulders, with an overlook and a sunset finish. The pin already existed from the @kelleyandcarlsadventures guide, so this reel is a second source on it; no mileage is restated (the pin keeps its NPS 2.2-mile figure).
 - **[The only trail you need when visiting Pinnacles National Park](https://www.instagram.com/p/DgGWiR4ElNA/)** — @rojanearnsxp · 2 places · Theme: Pinnacles National Park — High Peaks and Balconies Cave Loop
   - What the reel recommends: Sam's pick for the one trail at Pinnacles National Park: the High Peaks and Balconies Cave Loop, 8.6 miles with 1,831 ft of gain — rock formations, caves and bats, and if you're lucky, the critically endangered California condor. Both component trails were already pinned, so the post attaches as a source on both; no new pin for the loop itself, and no source on the park pin.
+- **[12 places in Texas that are actually worth the drive](https://www.instagram.com/reel/DfVK9O4P_re/)** — @thisworldofadventure · 12 places · Theme: 12 places in Texas worth the drive
+  - What the reel recommends: Twelve Texas places actually worth the drive: river tubing in New Braunfels and the Davis Mountains (summary only), plus Guadalupe Mountains NP, Chalk Bluff Park's Nueces River beach, Monahans Sandhills' dunes, Caprock Canyons' bison canyons, Caddo Lake's cypress swamp, Big Bend NP at sunset, Palo Duro Canyon, Longhorn Cavern, Enchanted Rock's granite dome, and South Padre Island's Gulf beaches.
 
 ## How this page is updated {#how-this-page-is-updated}
 
