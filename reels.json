@@ -22155,6 +22155,30 @@
    "places_count": 2,
    "recommendation_summary": "Amory’s pick for the best hike within an hour of Las Vegas: the Fire Wave, White Domes and Seven Wonders Loop in Valley of Fire State Park, about 3 mi through narrow slot canyons and wavy layered sandstone — ‘like they’re from Mars’. New pin for the loop; attached to the park pin.",
    "duplicate_place": false
+  },
+  {
+   "url": "https://www.instagram.com/reel/De64vt-vm6P/",
+   "title": "Ten places every Californian should see at least once in their lifetime!",
+   "creator": "@californian.views",
+   "creator_name": "Robert Thurman",
+   "theme": "California bucket list — 10 must-see places",
+   "posted": "2026-10-25",
+   "added": "2026-12-01",
+   "place_ids": [
+    "avenue-of-giants-ca",
+    "point-reyes-ca",
+    "sunset-cliffs-ca",
+    "vernal-falls-ca",
+    "shark-fin-cove-ca",
+    "middle-mccloud-falls-ca",
+    "lassen-volcanic-national-park-ca",
+    "castle-crags-state-park-ca",
+    "sonora-pass-ca",
+    "phantom-falls-ca"
+   ],
+   "places_count": 10,
+   "duplicate_place": false,
+   "recommendation_summary": "Ten places every Californian should see once: Avenue of the Giants, Point Reyes (the footage shows the beach waterfall Alamere Falls), Sunset Cliffs, Vernal Falls, Shark Fin Cove, McCloud Falls (the wide multi-tiered Middle Falls), Lassen Volcanic National Park (the footage shows the Bumpass Hell geothermal boardwalk area), Castle Crags State Park, Sonora Pass, and Phantom Falls."
   }
  ]
 }

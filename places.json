@@ -8745,6 +8745,15 @@
      "source_reel": "https://www.instagram.com/reel/DGHXVDmt9HW/",
      "source_reel_theme": "Beach scenery",
      "source_title": "Beach scenery — Shark Fin Cove"
+    },
+    {
+     "best_for": "Cove / View · Shark-fin rock in a secluded cove",
+     "recommendation": "Stop 5: Shark Fin Cove — a secluded sandy cove with the distinctive shark-fin rock and yellow wildflowers.",
+     "source_creator": "@californian.views",
+     "source_rank": null,
+     "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+     "source_reel_theme": "California bucket list — 10 must-see places",
+     "source_title": "Ten places every Californian should see at least once in their lifetime!"
     }
    ],
    "best_for": "Beach / Coastal view",
@@ -9978,6 +9987,15 @@
      "source_reel": "https://www.instagram.com/p/DgJSQ57G7_d/",
      "source_reel_theme": "Ranking the states with the best waterfalls in the USA",
      "source_title": "Ranking the states with the best waterfalls in the USA"
+    },
+    {
+     "best_for": "Waterfall / Hike · Mist Trail waterfall with rainbow",
+     "recommendation": "Stop 4: Vernal Falls, the massive Mist Trail waterfall viewed with a rainbow in the spray.",
+     "source_creator": "@californian.views",
+     "source_rank": null,
+     "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+     "source_reel_theme": "California bucket list — 10 must-see places",
+     "source_title": "Ten places every Californian should see at least once in their lifetime!"
     }
    ],
    "best_for": "Waterfall",
@@ -26275,6 +26293,15 @@
      "source_reel": "https://www.instagram.com/reel/DgS4xFMBS7R/",
      "source_reel_theme": "2 seconds of magic in all 64 national parks",
      "source_title": "Did you count?"
+    },
+    {
+     "best_for": "National park / Geothermal · Steaming vents and boardwalks",
+     "recommendation": "Stop 7: Lassen Volcanic National Park — the footage shows the Bumpass Hell geothermal area with steaming vents and boardwalks.",
+     "source_creator": "@californian.views",
+     "source_rank": null,
+     "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+     "source_reel_theme": "California bucket list — 10 must-see places",
+     "source_title": "Ten places every Californian should see at least once in their lifetime!"
     }
    ],
    "note": "Pin is the Kohm Yah-mah-nee Visitor Center point at the park's southwest entrance."
@@ -32618,6 +32645,15 @@
      "source_reel": "https://www.instagram.com/reel/DgVvxdvJkSb/",
      "source_reel_theme": "California road trip stops",
      "source_title": "Save for your future California road trip"
+    },
+    {
+     "best_for": "Coast / Waterfall · Beach waterfall at Point Reyes",
+     "recommendation": "Stop 2: Point Reyes — the footage shows Alamere Falls, the beach waterfall flowing directly onto the sand.",
+     "source_creator": "@californian.views",
+     "source_rank": null,
+     "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+     "source_reel_theme": "California bucket list — 10 must-see places",
+     "source_title": "Ten places every Californian should see at least once in their lifetime!"
     }
    ],
    "note": "Pin is the OSM Point Reyes National Seashore point near the peninsula's center; the lighthouse and Chimney Rock sit at its western tip."
@@ -39280,6 +39316,15 @@
      "source_reel": "https://www.instagram.com/reel/Df8wis3hU6_/",
      "source_reel_theme": "California places that will alter your brain chemistry — Part 3",
      "source_title": "Places in California that will alter your brain chemistry — Part 3"
+    },
+    {
+     "best_for": "Redwoods / Scenic drive · Giant redwoods",
+     "recommendation": "Stop 1 on their 10 must-see California places: a walk among the giant redwoods of the Avenue of the Giants.",
+     "source_creator": "@californian.views",
+     "source_rank": null,
+     "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+     "source_reel_theme": "California bucket list — 10 must-see places",
+     "source_title": "Ten places every Californian should see at least once in their lifetime!"
     }
    ]
   },
@@ -51589,7 +51634,17 @@
    "source_rank": 2,
    "source_reel_theme": "McCloud Waterfalls Trail",
    "alltrails_url": "https://www.alltrails.com/trail/us/california/mccloud-waterfalls-trail--2",
-   "additional_sources": [],
+   "additional_sources": [
+    {
+     "best_for": "Waterfall / Hike · Wide multi-tiered falls",
+     "recommendation": "Stop 6: McCloud Falls — the wide multi-tiered Middle Falls, the one people photograph.",
+     "source_creator": "@californian.views",
+     "source_rank": null,
+     "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+     "source_reel_theme": "California bucket list — 10 must-see places",
+     "source_title": "Ten places every Californian should see at least once in their lifetime!"
+    }
+   ],
    "note": "Coordinates: Middle Falls swimming hole at the base of the falls per annestravels.net GPS list; the overlook above is 41.243801, -122.008801."
   },
   {
@@ -57331,6 +57386,102 @@
    "source_reel_theme": "2 seconds of magic in all 64 national parks",
    "additional_sources": [],
    "note": "Coordinates: the tower’s own place record, 401 Hot Springs Mountain Dr (34.517254, -93.046042)."
+  },
+  {
+   "id": "sunset-cliffs-ca",
+   "name": "Sunset Cliffs",
+   "site": "Sunset Cliffs Natural Park",
+   "city": "San Diego",
+   "state": "California",
+   "state_code": "CA",
+   "country": "United States",
+   "region": "West",
+   "region_id": "west",
+   "lat": 32.72973,
+   "lng": -117.25256,
+   "google_maps_query": "Sunset+Cliffs+San+Diego",
+   "best_for": "View / Sunset · Sea caves and coastal cliffs",
+   "recommendation": "San Diego's sunset cliffs — a 68-acre coastal park of carved sandstone bluffs, arches and sea caves on Point Loma, with a cliffside trail and some of the best sunset views in Southern California.",
+   "note": "68-acre city park on the western edge of Point Loma, San Diego, dedicated in 1983, stretching along the Pacific from Adair Street to Ladera Street. Intricately carved coastal bluffs, arches and sea caves; California gray whales can be seen migrating past the cliffs. Sunset viewing is best at the Ladera Street area, Luscomb Point (end of Hill Street) and the Osprey Street area; the Sunset Cliffs Trail runs along the bluffs. Free admission. The cliffside trails are undeveloped and can be dangerous — stay behind fences and off closed sections, and check tides before exploring sea caves or tide pools. Coordinate is the Wikipedia point for Sunset Cliffs (32.72973, -117.25256; sandiego.gov exact location 32.73212, -117.256514 agrees within ~400 m). AllTrails Sunset Cliffs Trail, 2.1 mi, 65 ft, easy, 4.7 stars (2,441 reviews).",
+   "alltrails_url": "https://www.alltrails.com/trail/us/california/sunset-cliffs-trail",
+   "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+   "source_title": "Ten places every Californian should see at least once in their lifetime!",
+   "source_creator": "@californian.views",
+   "source_rank": null,
+   "source_reel_theme": "California bucket list — 10 must-see places",
+   "additional_sources": []
+  },
+  {
+   "id": "castle-crags-state-park-ca",
+   "name": "Castle Crags State Park",
+   "site": "Castle Crags State Park",
+   "city": "Castella",
+   "state": "California",
+   "state_code": "CA",
+   "country": "United States",
+   "region": "West",
+   "region_id": "west",
+   "lat": 41.17556,
+   "lng": -122.33944,
+   "google_maps_query": "Castle+Crags+State+Park",
+   "best_for": "Hike / View · Granite spires",
+   "recommendation": "A state park of towering 6,000-foot granite spires just off I-5 — the signature Crags Trail climbs through forest to the base of Castle Dome for one of Northern California's best viewpoints.",
+   "note": "State park just west of I-5 between Castella and Dunsmuir, 6 miles south of Dunsmuir and 48 miles north of Redding (exit 724), entrance at 20022 Castle Creek Rd, Castella. The granite crags rise to over 6,500 ft; the park has 28 miles of trails, 76 campsites, and Sacramento River access; $8 day-use parking. The signature hike is the Crags Trail to Castle Dome: 5.6 miles round trip, ~2,150 ft gain, hard, from the Vista Point trailhead — steep and rocky in the last mile to the base of Castle Dome (the trail does not reach the dome's summit; that needs a technical scramble). No dogs on trails. Coordinate is the Wikipedia point for Castle Crags State Park (41.17556, -122.33944; USGS GNIS park point 41.17099, -122.35168 within ~1.3 km). AllTrails Crags Trail to Castle Dome, 5.6 mi, hard, 4.8 stars (2,938 reviews) — the park's signature trail.",
+   "alltrails_url": "https://www.alltrails.com/trail/us/california/crags-trail-to-castle-dome",
+   "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+   "source_title": "Ten places every Californian should see at least once in their lifetime!",
+   "source_creator": "@californian.views",
+   "source_rank": null,
+   "source_reel_theme": "California bucket list — 10 must-see places",
+   "additional_sources": []
+  },
+  {
+   "id": "sonora-pass-ca",
+   "name": "Sonora Pass",
+   "site": "State Route 108",
+   "city": "Sonora",
+   "state": "California",
+   "state_code": "CA",
+   "country": "United States",
+   "region": "West",
+   "region_id": "west",
+   "lat": 38.32778,
+   "lng": -119.63583,
+   "google_maps_query": "Sonora+Pass+California",
+   "best_for": "Scenic drive / View · Sierra pass, fall aspen",
+   "recommendation": "California's second-highest paved pass at 9,624 feet — State Route 108 over the Sierra crest between Sonora and Bridgeport, with steep grades, big views, and brilliant yellow aspen in fall.",
+   "note": "Mountain pass in the Sierra Nevada at 9,624 ft (2,933 m), the second-highest paved pass in California after Tioga Pass (9,945 ft). State Route 108 traverses the pass between Sonora in the Gold Country (west) and Bridgeport on the eastern slope via US-395; the Pacific Crest Trail also crosses here. The road is closed in winter, generally November through May, due to snow. Fall aspen color lines the road on both approaches; the east side has the steeper grades. Coordinate is the Wikipedia point for Sonora Pass (38.32778, -119.63583).",
+   "alltrails_url": null,
+   "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+   "source_title": "Ten places every Californian should see at least once in their lifetime!",
+   "source_creator": "@californian.views",
+   "source_rank": null,
+   "source_reel_theme": "California bucket list — 10 must-see places",
+   "additional_sources": []
+  },
+  {
+   "id": "phantom-falls-ca",
+   "name": "Phantom Falls",
+   "site": "North Table Mountain Ecological Reserve",
+   "city": "Oroville",
+   "state": "California",
+   "state_code": "CA",
+   "country": "United States",
+   "region": "West",
+   "region_id": "west",
+   "lat": 39.61041,
+   "lng": -121.56063,
+   "google_maps_query": "Phantom+Falls+Oroville",
+   "best_for": "Hike / Waterfall · Seasonal falls and wildflowers",
+   "recommendation": "A 166-foot seasonal waterfall in a basalt canyon on North Table Mountain — it flows only from the first fall storms into spring, vanishing in the dry season, and the hike crosses wildflower-covered volcanic tableland with grazing cattle.",
+   "note": "166-foot seasonal waterfall (also called Coal Canyon Falls) at Coal Canyon in the North Table Mountain Ecological Reserve, near Oroville in Butte County. It runs only during the rainy months, late autumn to early spring, and disappears in the dry season — hence the name. The Phantom Falls Trail is a 3.9-mile out-and-back from the Cherokee Rd parking lot (39.595923, -121.541736; reserve address 2488 Cherokee Rd, Oroville) through open volcanic tableland; the hike also visits five other waterfalls (including Ravine Falls), with wildflowers best late February–April. A CDFW Lands Pass is required to park (buy online at wildlife.ca.gov); expect mud, creek crossings, grazing cattle, no shade and no facilities — bring water and download offline maps. Coordinate is the Wikipedia point for Phantom Falls (39.61041, -121.56063). AllTrails Phantom Falls Trail, 3.9 mi, 531 ft, moderate, 4.6 stars (4,614 reviews).",
+   "alltrails_url": "https://www.alltrails.com/trail/us/california/phantom-falls-trail",
+   "source_reel": "https://www.instagram.com/reel/De64vt-vm6P/",
+   "source_title": "Ten places every Californian should see at least once in their lifetime!",
+   "source_creator": "@californian.views",
+   "source_rank": null,
+   "source_reel_theme": "California bucket list — 10 must-see places",
+   "additional_sources": []
   }
  ],
  "updated": "2026-11-30",
