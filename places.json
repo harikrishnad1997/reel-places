@@ -57593,6 +57593,29 @@
    "source_creator": "@discover_california_",
    "source_reel_theme": "7 California hikes worth a PTO day",
    "additional_sources": []
+  },
+  {
+   "id": "golden-gate-fortune-cookie-factory-ca",
+   "name": "Golden Gate Fortune Cookie Factory",
+   "site": "Golden Gate Fortune Cookie Factory",
+   "city": "San Francisco",
+   "state": "California",
+   "state_code": "CA",
+   "country": "United States",
+   "region": "West",
+   "region_id": "west",
+   "lat": 37.795601,
+   "lng": -122.407375,
+   "google_maps_query": "Golden+Gate+Fortune+Cookie+Factory+56+Ross+Alley+San+Francisco",
+   "best_for": "Historic Factory / Watch fortune cookies made by hand",
+   "recommendation": "The best souvenir from San Francisco, per @saltandshaikh \u2014 a $3.50 fortune-cookie-shaped magnet from the Golden Gate Fortune Cookie Factory, where workers have hand-folded fortune cookies on hot iron presses since 1962.",
+   "note": "Working fortune cookie factory at 56 Ross Alley in Chinatown, between Jackson and Washington Streets (Ross Alley is Chinatown's oldest alley, one block west of Grant Avenue). Opened August 5, 1962; family-run, hand-folding cookies on the same hot-iron presses ever since \u2014 batter cooked on a hot iron press, cookies removed while hot, fortunes folded in by hand, finished cookies placed in yellow takeout boxes. Free to enter and watch the process; up to ~10,000 cookies a day per visitor guides (the reel says 'over 1,000 cookies that day'). Write your own fortune and have a worker insert it into a fresh cookie; bags of cookies run ~$1\u20132, and the $3.50 fortune-cookie-shaped magnet is the reel's souvenir pick. Photos inside cost a small additional fee per one guide \u2014 verify before visiting. Hours listed as daily 9 AM\u20136 PM \u2014 verify before visiting. Coordinate is the published Roadtrippers listing point (37.795601, -122.407375). KEEP call (borderline, flagged for Hari): the pin is a working factory operating since 1962 and a Chinatown institution listed as an attraction, and the reel is about visiting to watch the process and get a custom fortune \u2014 not a meal; same keep logic as Gifford Homestead and Polebridge Mercantile. AllTrails: NULL \u2014 not a hike.",
+   "source_reel": "https://www.instagram.com/reel/DeRItJqo0VD/",
+   "source_title": "the BEST souvenir from San Francisco",
+   "source_creator": "@saltandshaikh",
+   "source_rank": null,
+   "source_reel_theme": "Best souvenir from San Francisco \u2014 Golden Gate Fortune Cookie Factory",
+   "additional_sources": []
   }
  ]
 }
