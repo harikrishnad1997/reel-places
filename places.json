@@ -57616,6 +57616,29 @@
    "source_rank": null,
    "source_reel_theme": "Best souvenir from San Francisco \u2014 Golden Gate Fortune Cookie Factory",
    "additional_sources": []
+  },
+  {
+   "id": "brookfield-zoo-il",
+   "name": "Brookfield Zoo",
+   "site": "Brookfield Zoo (Brookfield Zoo Chicago)",
+   "city": "Brookfield",
+   "state": "Illinois",
+   "state_code": "IL",
+   "country": "United States",
+   "region": "Midwest",
+   "region_id": "midwest",
+   "lat": 41.83542,
+   "lng": -87.83333,
+   "google_maps_query": "Brookfield+Zoo+8400+31st+St+Brookfield",
+   "best_for": "Zoo / Holiday Magic lights festival",
+   "recommendation": "Chicagoland's largest holiday lights festival, per @jennynjhon \u2014 Holiday Magic at Brookfield Zoo: light tunnels, a giant illuminated lion, and a heated geodesic dome with hot cider and marshmallows by the fire pit.",
+   "note": "Brookfield Zoo (Brookfield Zoo Chicago) at 8400 31st St, Brookfield, IL 60513 (geocoder point 41.83542, -87.83333, matched to 8484 31st St). The reel's recommendation is the zoo's seasonal Holiday Magic lights festival \u2014 check dates on the zoo's website before visiting (the caption itself says 'check their website for exact dates'). The tour: a red light tunnel, a 'WELCOME TO HOLIDAY MAGIC' arch shaped like a tree, a giant illuminated lion, a purple-lit Christmas tree, a colorful swirl projection wall, a heated geodesic dome decorated with fairy lights (bookable for parties), the zoo's carousel on animal figures, underwater dolphin viewing, and an outdoor fire pit for roasting marshmallows with hot cider (her pick over cocoa). The dome's food \u2014 Potato Latkes, Bratwurst, Flammkuchen (her favorite), Chicken and Waffle Taco, desserts \u2014 is noted only, not the recommendation. The narrator notes the animals are part of the experience too. Venue pin with the seasonal activity in the note (Griffin Museum of Science and Industry / Christmas Around the World precedent). AllTrails: NULL \u2014 zoo, not a hike.",
+   "source_reel": "https://www.instagram.com/reel/Df-EO2DBLRe/",
+   "source_title": "the largest holiday lights festival in Chicagoland",
+   "source_creator": "@jennynjhon",
+   "source_rank": null,
+   "source_reel_theme": "Holiday Magic at Brookfield Zoo \u2014 Chicagoland's largest holiday lights festival",
+   "additional_sources": []
   }
  ]
 }
