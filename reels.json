@@ -22809,6 +22809,45 @@
    "places_count": 1,
    "duplicate_place": false,
    "recommendation_summary": "The best photo spot in Yosemite: the winding-road view of Half Dome from a pullout on Glacier Point Road at sunrise \u2014 pre-dawn drive, sun on Half Dome ~5:41 AM, Alpenglow app for sunrise times."
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgxyotbxn9w/",
+   "title": "Apostle Islands Mainland Sea Caves",
+   "creator": "@themidwestguide",
+   "creator_name": "The Midwest Guide",
+   "theme": "Apostle Islands Mainland Sea Caves from Meyers Beach",
+   "posted": "2026-12-10",
+   "added": "2026-12-10",
+   "place_ids": [
+    "apostle-islands-ice-caves-wi"
+   ],
+   "places_count": 1,
+   "recommendation_summary": "Meyers Beach sea caves: Lakeshore Trail ~2.5 mi through the woods to the sea cave overlooks, ~5 mi RT \u2014 the summer form of the mainland caves that become the ice caves in winter.",
+   "duplicate_place": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgeHUtIhCdB/",
+   "title": "7 iconic hikes in Death Valley",
+   "creator": "@gwynandami",
+   "creator_name": "Gwyn and Ami Manser",
+   "theme": "7 iconic hikes in Death Valley",
+   "posted": "2026-12-02",
+   "added": "2026-12-10",
+   "place_ids": [
+    "mosaic-canyon-ca",
+    "badwater-basin-ca",
+    "devils-golf-course-ca",
+    "mesquite-flat-sand-dunes-ca",
+    "ubehebe-crater-ca",
+    "artists-palette-ca",
+    "golden-canyon-trail-ca",
+    "gower-gulch-ca",
+    "zabriskie-point-death-valley-ca",
+    "death-valley-national-park-ca"
+   ],
+   "places_count": 10,
+   "recommendation_summary": "7 iconic Death Valley hikes: Mosaic Canyon (her favorite), Badwater Basin, Devil's Golf Course, Mesquite Flat Sand Dunes at sunset, Ubehebe Crater, Artist's Palette at sunrise, and the Golden Canyon\u2013Gower Gulch\u2013Zabriskie Point loop.",
+   "duplicate_place": false
   }
  ]
 }
