@@ -13,10 +13,10 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 - [Map — all places, color-coded by region](#map)
 - [Northeast Region — 93 places](#northeast)
-- [Southeast Region — 206 places](#southeast)
-- [Midwest Region — 175 places](#midwest)
-- [Southwest Region — 200 places](#southwest)
-- [Mountain West Region — 127 places](#mountain-west)
+- [Southeast Region — 224 places](#southeast)
+- [Midwest Region — 176 places](#midwest)
+- [Southwest Region — 202 places](#southwest)
+- [Mountain West Region — 129 places](#mountain-west)
 - [West Region — 216 places](#west)
 - [Pacific Northwest Region — 103 places](#pacific-northwest)
 - [Alaska Region — 50 places](#alaska)
@@ -28,7 +28,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 ## How to use this list
 
-- 🧭 Organized **Region → State → Park or City → Activity → Trail or Site** — e.g. Southwest → Utah → Zion National Park → Sunrise → Canyon Overlook. Counts: Northeast 93 · Southeast 206 · Midwest 175 · Southwest 200 · Mountain West 127 · West 216 · Pacific Northwest 103 · Alaska 50 · Hawaii 19 · U.S. Territories 4 · **Total 1193**
+- 🧭 Organized **Region → State → Park or City → Activity → Trail or Site** — e.g. Southwest → Utah → Zion National Park → Sunrise → Canyon Overlook. Counts: Northeast 93 · Southeast 224 · Midwest 176 · Southwest 202 · Mountain West 129 · West 216 · Pacific Northwest 103 · Alaska 50 · Hawaii 19 · U.S. Territories 4 · **Total 1216**
 - 🔽 Each state is a dropdown — tap it to expand its places.
 - 📍 Every place name links to its Google Maps location. Each entry also shows what the reel recommended it for and links to that reel.
 - 🎬 **Source reel** links go back to the original Instagram reel, so you can re-watch why it was saved — tap the **🎬 Sources** dropdown under any place to see them.
@@ -121,6 +121,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/reel/DeRqnZahkTx/">Top 5 National Park Adrenaline Hikes</a> by @amorywild (#1 in that reel)</li>
 <li><a href="https://www.instagram.com/reel/DfaOC7PRf92/">Have you done this hike?? Precipice Trail, Acadia</a> by @daveandjoce</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -250,6 +251,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -1538,7 +1540,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 ## Southeast Region {#southeast}
 
-**206 places · Alabama, Arkansas, District of Columbia, Florida, Georgia, Kentucky, Maryland, North Carolina, South Carolina, Tennessee, Virginia, West Virginia**
+**224 places · Alabama, Arkansas, District of Columbia, Florida, Georgia, Kentucky, Maryland, North Carolina, South Carolina, Tennessee, Virginia, West Virginia**
 
 <details><summary><b>Alabama</b> — 8 places</summary>
 <h4>Cathedral Caverns State Park</h4>
@@ -1665,7 +1667,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>Arkansas</b> — 9 places</summary>
+<details><summary><b>Arkansas</b> — 10 places</summary>
 <h4>Buffalo National River (Ponca Wilderness)</h4>
 <h5>Hike · Narrow ledge trail on a 550-ft bluff over the Buffalo River</h5>
 <ul>
@@ -1697,9 +1699,23 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </li>
 </ul>
 <h4>Hot Springs National Park</h4>
+<h5>Ranking</h5>
+<ul>
+<li><b>11. <a href="https://www.google.com/maps/search/?api=1&query=Hot Springs National Park, Hot Springs National Park, Hot Springs, Arkansas">Hot Springs National Park</a></b> — Hot Springs National Park, Hot Springs
+<ul>
+<li><b>Best for:</b> Ranking / #62 of 64 — Ranked #62 of 64 in Amory&#x27;s ranking of all US national parks: Hot Springs, pin at Bathhouse Row.</li>
+<li>Coordinates: published GPS point for Bathhouse Row/Fordyce Bathhouse area (34.513718, -93.05346); NPS park centroid is 34.52917, -93.029972.</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild (#62 in that reel)</li>
+</ul>
+</details>
+</li>
+</ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>11. <a href="https://www.google.com/maps/search/?api=1&query=Hot Springs Mountain Tower, Hot Springs National Park, Hot Springs, Arkansas">Hot Springs Mountain Tower</a></b> — Hot Springs National Park, Hot Springs
+<li><b>12. <a href="https://www.google.com/maps/search/?api=1&query=Hot Springs Mountain Tower, Hot Springs National Park, Hot Springs, Arkansas">Hot Springs Mountain Tower</a></b> — Hot Springs National Park, Hot Springs
 <ul>
 <li><b>Best for:</b> Viewpoint / 216-ft tower, 360° Ouachita views — The Hot Springs clip in Amory’s ‘2 seconds of magic in all 64 national parks’ montage: the Hot Springs Mountain Tower, the 216-ft observation tower atop Hot Springs Mountain with an open-air deck 1,256 ft above sea level and 360-degree views over the park, the Ouachita Mountains and downtown Hot Springs.</li>
 <li>Coordinates: the tower’s own place record, 401 Hot Springs Mountain Dr (34.517254, -93.046042).</li>
@@ -1707,6 +1723,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -1714,7 +1731,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Lake Dardanelle State Park</h4>
 <h5>Kayak</h5>
 <ul>
-<li><b>12. <a href="https://www.google.com/maps/search/?api=1&query=Lake+Dardanelle+State+Park+AR">Lake Dardanelle State Park</a></b> — Lake Dardanelle State Park, Russellville
+<li><b>13. <a href="https://www.google.com/maps/search/?api=1&query=Lake+Dardanelle+State+Park+AR">Lake Dardanelle State Park</a></b> — Lake Dardanelle State Park, Russellville
 <ul>
 <li><b>Best for:</b> Kayak / Paddling on the lake — Rent kayaks with Whenever Watersports and spend some time paddling around the lake while taking in the scenery.</li>
 <li>34,300-acre Lake Dardanelle on the Arkansas River; park has two sites (Russellville + Dardanelle); visitor center with native-aquatic exhibits.</li>
@@ -1729,7 +1746,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mount Magazine State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>13. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Magazine+State+Park+AR">Mount Magazine State Park</a></b> — Mount Magazine State Park, Paris
+<li><b>14. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Magazine+State+Park+AR">Mount Magazine State Park</a></b> — Mount Magazine State Park, Paris
 <ul>
 <li><b>Best for:</b> Hike / Signal Hill, Arkansas&#x27;s highest point — Hike to Signal Hill, the highest point in Arkansas — sign the logbook at the summit before taking in the mountain views.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/arkansas/signal-hill-trail">Trail page</a></li>
@@ -1745,7 +1762,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mount Nebo State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>14. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Nebo+State+Park+AR">Mount Nebo State Park</a></b> — Mount Nebo State Park, Dardanelle
+<li><b>15. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Nebo+State+Park+AR">Mount Nebo State Park</a></b> — Mount Nebo State Park, Dardanelle
 <ul>
 <li><b>Best for:</b> Hike / Rim Trail and sunset/sunrise points — Watch sunset at Sunset Point, catch sunrise at Sunrise Point, hike the Rim Trail, and visit the historic Cornwell House.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/arkansas/mount-nebo-rim-trail">Trail page</a></li>
@@ -1761,7 +1778,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Parthenon</h4>
 <h5>Stay</h5>
 <ul>
-<li><b>15. <a href="https://www.google.com/maps/search/?api=1&query=Beckham+Creek+Cave+Lodge+Parthenon+AR">Beckham Creek Cave Lodge</a></b> — Parthenon, Parthenon
+<li><b>16. <a href="https://www.google.com/maps/search/?api=1&query=Beckham+Creek+Cave+Lodge+Parthenon+AR">Beckham Creek Cave Lodge</a></b> — Parthenon, Parthenon
 <ul>
 <li><b>Best for:</b> Stay / Unique stay · Sleep inside a living cave in the Ozarks — Would you stay the night in this cave? Buried in the Ozark Mountains, Beckham Creek Cave Lodge (@beckhamcave) in Parthenon, Arkansas was once a private Cold War fallout shelter and has since been converted into one of the most beautiful and unique homes in the world. The 5,800 sq ft cave has 4 bedrooms, each with its own bathroom, and comfortably sleeps up to 12 guests — for less than $300 a person per night with a group. It was featured on Netflix&#x27;s “World&#x27;s Most Amazing Vacation Rentals,” and they offer cave tours you can take without staying the night.</li>
 <li>Pin is the lodge&#x27;s published point (1110 NC 8641, Parthenon, AR 72666) — the business listing, the Newton County Chamber&#x27;s map embed, and showcaves.com all agree within ~150 ft.</li>
@@ -1776,7 +1793,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Petit Jean State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>16. <a href="https://www.google.com/maps/search/?api=1&query=Petit+Jean+State+Park+AR">Petit Jean State Park</a></b> — Petit Jean State Park, Morrilton
+<li><b>17. <a href="https://www.google.com/maps/search/?api=1&query=Petit+Jean+State+Park+AR">Petit Jean State Park</a></b> — Petit Jean State Park, Morrilton
 <ul>
 <li><b>Best for:</b> Hike / Via ferrata and Arkansas River overlooks — Experience the via ferrata with Frontier Climbing Company, hike the scenic trails, catch sunrise over the Arkansas River, and explore the beautiful overlooks.</li>
 <li>Arkansas&#x27;s first state park (est. 1923), 3,471 acres atop Petit Jean Mountain; Mather Lodge (CCC-built 1934, on the National Register) is the reel&#x27;s stay pick.</li>
@@ -1791,7 +1808,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Pinnacle Mountain State Park</h4>
 <h5>Mountain Biking</h5>
 <ul>
-<li><b>17. <a href="https://www.google.com/maps/search/?api=1&query=Pinnacle+Mountain+State+Park+AR">Pinnacle Mountain State Park</a></b> — Pinnacle Mountain State Park, Roland
+<li><b>18. <a href="https://www.google.com/maps/search/?api=1&query=Pinnacle+Mountain+State+Park+AR">Pinnacle Mountain State Park</a></b> — Pinnacle Mountain State Park, Roland
 <ul>
 <li><b>Best for:</b> Mountain Biking / E-bike the Jack Fork Trail — Rent e-mountain bikes from Rock Town River Outfitters and ride the Jack Fork Trail — a fun introduction to mountain biking for beginners.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/arkansas/jackfork-mountain-bike-trail">Trail page</a></li>
@@ -1810,7 +1827,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Tidal Basin</h4>
 <h5>Cherry blossoms</h5>
 <ul>
-<li><b>18. <a href="https://www.google.com/maps/search/?api=1&query=Tidal Basin, Tidal Basin, Washington, District of Columbia">Tidal Basin</a></b> — Tidal Basin, Washington
+<li><b>19. <a href="https://www.google.com/maps/search/?api=1&query=Tidal Basin, Tidal Basin, Washington, District of Columbia">Tidal Basin</a></b> — Tidal Basin, Washington
 <ul>
 <li><b>Best for:</b> Cherry blossoms / Peak-bloom viewing around the basin — Their cherry-blossom planning guide: peak bloom around the Tidal Basin was expected March 23–26, 2024 per the National Park Service, with the full bloom period lasting up to 14 days. From their own peak-bloom Sunday visit the year before: go as early in the morning as possible and on a weekday — they arrived shortly after sunrise and it was manageable for 1–2 hours, but by 9–10 am &#x27;everywhere was packed&#x27;; parking near the basin is very limited, so arrive super early or take public transportation. The video frames the Washington Monument through the blossoms across the water.</li>
 <li>Coordinates: Wikipedia.</li>
@@ -1826,11 +1843,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>Florida</b> — 21 places</summary>
+<details><summary><b>Florida</b> — 27 places</summary>
 <h4>Biscayne National Park</h4>
 <h5>Island</h5>
 <ul>
-<li><b>19. <a href="https://www.google.com/maps/search/?api=1&query=Boca+Chita+Key+Biscayne+National+Park+FL">Boca Chita Key</a></b> — Biscayne National Park, Miami
+<li><b>20. <a href="https://www.google.com/maps/search/?api=1&query=Boca+Chita+Key+Biscayne+National+Park+FL">Boca Chita Key</a></b> — Biscayne National Park, Miami
 <ul>
 <li><b>Best for:</b> Island / Historic key with the park&#x27;s iconic lighthouse — Boca Chita Key, with its iconic 1930s lighthouse, is the Biscayne highlight of Kelley &amp; Carl&#x27;s Florida parks road trip — reached by boat tour from Miami, in the park they pair with a snorkel tour of the largest coral reef tract in the US.</li>
 <li>Coordinates from Wikipedia (Boca Chita Key Historic District).</li>
@@ -1840,13 +1857,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DUEEUB4Ccnd/">Florida&#x27;s 3 national parks — one epic road trip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DUBZnt_DWey/">Biscayne National Park mini guide — the park that&#x27;s 95% water</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DTx810YEdjy/">Two national parks less than an hour from Miami</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Winter visit</h5>
 <ul>
-<li><b>20. <a href="https://www.google.com/maps/search/?api=1&query=Biscayne+National+Park+FL">Biscayne National Park</a></b> — Biscayne National Park, Miami
+<li><b>21. <a href="https://www.google.com/maps/search/?api=1&query=Biscayne+National+Park+FL">Biscayne National Park</a></b> — Biscayne National Park, Miami
 <ul>
 <li><b>Best for:</b> Winter visit — Listed jointly at #5 for winter with Everglades, shown with paddleboarding in sunny mangrove waters and the Biscayne lighthouse at dusk.</li>
 </ul>
@@ -1869,6 +1887,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -1876,7 +1896,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Blowing Rocks Preserve</h4>
 <h5>Preserve</h5>
 <ul>
-<li><b>21. <a href="https://www.google.com/maps/search/?api=1&query=Blowing+Rocks+Preserve+Hobe+Sound+Florida">Blowing Rocks Preserve</a></b> — Blowing Rocks Preserve, Hobe Sound
+<li><b>22. <a href="https://www.google.com/maps/search/?api=1&query=Blowing+Rocks+Preserve+Hobe+Sound+Florida">Blowing Rocks Preserve</a></b> — Blowing Rocks Preserve, Hobe Sound
 <ul>
 <li><b>Best for:</b> Preserve / Coastal walk · Waves bursting through limestone — Watch waves shoot through cracks in the rocky Anastasia limestone shoreline — best at high tide, when the spray can reach 50 feet.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/florida/blowing-rocks-nature-preserve">Trail page</a></li>
@@ -1892,7 +1912,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Caspersen Beach Park</h4>
 <h5>Beach</h5>
 <ul>
-<li><b>22. <a href="https://www.google.com/maps/search/?api=1&query=Caspersen+Beach+Venice+Florida">Caspersen Beach</a></b> — Caspersen Beach Park, Venice
+<li><b>23. <a href="https://www.google.com/maps/search/?api=1&query=Caspersen+Beach+Venice+Florida">Caspersen Beach</a></b> — Caspersen Beach Park, Venice
 <ul>
 <li><b>Best for:</b> Beach / Fossil hunting · Shark teeth along the shore — Hunt for fossilized shark teeth along the shore — Venice is known as the Shark Tooth Capital of the World.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/florida/caspersen-beach">Trail page</a></li>
@@ -1905,10 +1925,26 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Castillo de San Marcos National Monument</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>24. <a href="https://www.google.com/maps/search/?api=1&query=Castillo de San Marcos National Monument, Castillo de San Marcos National Monument, St. Augustine, Florida">Castillo de San Marcos National Monument</a></b> — Castillo de San Marcos National Monument, St. Augustine
+<ul>
+<li><b>Best for:</b> Road trip / St. Augustine must-see — A St. Augustine must-see: Castillo de San Marcos, the Spanish stone fort on the bayfront.</li>
+<li>Coordinates: USGS GNIS via TopoQuest table, Castillo de San Marcos (29.89786, -81.31217, NAD83).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhgBgIpPr4m/">The oldest city is in Florida?!</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Corkscrew Swamp Sanctuary</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>23. <a href="https://www.google.com/maps/search/?api=1&query=Corkscrew+Boardwalk+Corkscrew+Swamp+Sanctuary+FL">Corkscrew Boardwalk</a></b> — Corkscrew Swamp Sanctuary, Naples
+<li><b>25. <a href="https://www.google.com/maps/search/?api=1&query=Corkscrew+Boardwalk+Corkscrew+Swamp+Sanctuary+FL">Corkscrew Boardwalk</a></b> — Corkscrew Swamp Sanctuary, Naples
 <ul>
 <li><b>Best for:</b> Hike / Giant trees · Boardwalk through ancient bald cypress (admission required) — Ranked #9 of the carousel&#x27;s 10 hikes among giant trees: walk 2.25 miles through wetlands and ancient bald cypress at Corkscrew Swamp Sanctuary, Florida. Admission required.</li>
 <li>Pin is the OSM Corkscrew Swamp Sanctuary point; the boardwalk loops from the sanctuary visitor center.</li>
@@ -1923,7 +1959,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Devil&#x27;s Den Spring (private)</h4>
 <h5>Swimming</h5>
 <ul>
-<li><b>24. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Den+Spring+Williston+Florida">Devil&#x27;s Den Prehistoric Spring</a></b> — Devil&#x27;s Den Spring (private), Williston
+<li><b>26. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Den+Spring+Williston+Florida">Devil&#x27;s Den Prehistoric Spring</a></b> — Devil&#x27;s Den Spring (private), Williston
 <ul>
 <li><b>Best for:</b> Swimming / Snorkel &amp; dive · Underground spring inside a dry cave — Episode 1 of Jete&#x27;s American Bucket List: Devil&#x27;s Den in Williston, Florida (5390 NE 180th Ave) — you can swim inside the earth. It&#x27;s an underground spring in a dry cave, over 100 feet across, reached only by descending a staircase into the sinkhole; it got its name because people once saw &#x27;smoke&#x27; (winter steam) rising from the hole and thought it was where the devil lives. The water is 72°F year-round and you can snorkel or scuba dive — the reel&#x27;s headline price was $30. Animal fossils from millions of years ago (Pleistocene finds, now at the UF Museum of Natural History) have been found down there.</li>
 <li>Coordinates are the published Devil&#x27;s Den Cave point (Wikipedia); the business&#x27;s own listing puts it at the same spot (±0.001°). The Dyrt&#x27;s printed coordinates (29.439, -82.530) are wrong and were rejected.</li>
@@ -1939,7 +1975,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dry Tortugas National Park</h4>
 <h5>Historic site</h5>
 <ul>
-<li><b>25. <a href="https://www.google.com/maps/search/?api=1&query=Fort+Jefferson+Dry+Tortugas+National+Park+FL">Fort Jefferson</a></b> — Dry Tortugas National Park, Monroe
+<li><b>27. <a href="https://www.google.com/maps/search/?api=1&query=Fort+Jefferson+Dry+Tortugas+National+Park+FL">Fort Jefferson</a></b> — Dry Tortugas National Park, Monroe
 <ul>
 <li><b>Best for:</b> Historic site / A sea fortress 70 miles from Key West — On Kelley &amp; Carl&#x27;s 16 bucket-list hikes list for Dry Tortugas: Fort Jefferson, the giant hexagonal brick fortress on Garden Key — the largest brick masonry structure in the Americas, reached by ferry or seaplane from Key West and ringed by snorkeling water.</li>
 </ul>
@@ -1958,13 +1994,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DJZnJddx2SJ/">Bucket list hikes, part 4 (no permits or lottery)</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgBJ_cjh2Fw/">My Top 5 Unique National Park Experiences</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgX8Er0vGIc/">Prettiest water we’ve seen in a national park</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Winter visit</h5>
 <ul>
-<li><b>26. <a href="https://www.google.com/maps/search/?api=1&query=Dry+Tortugas+National+Park+FL">Dry Tortugas National Park</a></b> — Dry Tortugas National Park, Monroe
+<li><b>28. <a href="https://www.google.com/maps/search/?api=1&query=Dry+Tortugas+National+Park+FL">Dry Tortugas National Park</a></b> — Dry Tortugas National Park, Monroe
 <ul>
 <li><b>Best for:</b> Winter visit — Ranked #2 for winter, highlighting Fort Jefferson, underwater fish schools, turquoise coves and nesting frigatebirds.</li>
 </ul>
@@ -1991,6 +2028,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhGY3xfhgev/">What&#x27;s your favorite place for turquoise water?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -1998,7 +2038,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Everglades National Park</h4>
 <h5>Hiking</h5>
 <ul>
-<li><b>27. <a href="https://www.google.com/maps/search/?api=1&query=Anhinga+Trail+Everglades+National+Park+FL">Anhinga Trail</a></b> — Everglades National Park, Homestead
+<li><b>29. <a href="https://www.google.com/maps/search/?api=1&query=Anhinga+Trail+Everglades+National+Park+FL">Anhinga Trail</a></b> — Everglades National Park, Homestead
 <ul>
 <li><b>Best for:</b> Hiking / Boardwalk over a slough packed with alligators, herons and anhingas — One of Kelley &amp; Carl&#x27;s favorite Everglades hikes on their Florida parks road trip: the Anhinga Trail at Royal Palm, a short boardwalk-and-pavement loop over a freshwater slough where alligators, turtles, herons and anhingas are almost guaranteed.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/florida/anhinga-trail">Trail page</a></li>
@@ -2018,7 +2058,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>28. <a href="https://www.google.com/maps/search/?api=1&query=Mahogany+Hammock+Trail+Everglades+National+Park+FL">Mahogany Hammock Trail</a></b> — Everglades National Park, Homestead
+<li><b>30. <a href="https://www.google.com/maps/search/?api=1&query=Mahogany+Hammock+Trail+Everglades+National+Park+FL">Mahogany Hammock Trail</a></b> — Everglades National Park, Homestead
 <ul>
 <li><b>Best for:</b> Hiking / Boardwalk through a tropical hardwood hammock — One of Kelley &amp; Carl&#x27;s favorite Everglades trails on their Florida parks road trip: the Mahogany Hammock boardwalk, a short loop through a dense tropical hardwood hammock — home to the largest living mahogany tree in the US.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/florida/mahogany-hammock-trail">Trail page</a></li>
@@ -2037,7 +2077,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>29. <a href="https://www.google.com/maps/search/?api=1&query=Pa-Hay-Okee+Overlook+Everglades+National+Park+FL">Pa-Hay-Okee Overlook</a></b> — Everglades National Park, Homestead
+<li><b>31. <a href="https://www.google.com/maps/search/?api=1&query=Pa-Hay-Okee+Overlook+Everglades+National+Park+FL">Pa-Hay-Okee Overlook</a></b> — Everglades National Park, Homestead
 <ul>
 <li><b>Best for:</b> Viewpoint / Boardwalk and tower over the river of grass — One of Kelley &amp; Carl&#x27;s favorite Everglades stops on their Florida parks road trip: the Pa-Hay-Okee Overlook, where a short boardwalk climbs to a lookout tower over an endless sawgrass prairie — the river of grass.</li>
 <li>Coordinates from the GeoNames record for the Pa-Hay-Okee Lookout Tower.</li>
@@ -2055,7 +2095,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Wildlife</h5>
 <ul>
-<li><b>30. <a href="https://www.google.com/maps/search/?api=1&query=Shark+Valley+Everglades+National+Park+FL">Shark Valley</a></b> — Everglades National Park, Miami area
+<li><b>32. <a href="https://www.google.com/maps/search/?api=1&query=Shark+Valley+Everglades+National+Park+FL">Shark Valley</a></b> — Everglades National Park, Miami area
 <ul>
 <li><b>Best for:</b> Wildlife / Must-see spot — The reel recommends Shark Valley as a can&#x27;t-miss Everglades destination about 15 miles from Miami, with a 15-mile loop road best explored by bike or on foot, wildlife including alligators and wading birds, and a spiral observation tower over the sawgrass prairie.</li>
 </ul>
@@ -2078,7 +2118,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Winter visit</h5>
 <ul>
-<li><b>31. <a href="https://www.google.com/maps/search/?api=1&query=Everglades+National+Park+FL">Everglades National Park</a></b> — Everglades National Park, Homestead
+<li><b>33. <a href="https://www.google.com/maps/search/?api=1&query=Everglades+National+Park+FL">Everglades National Park</a></b> — Everglades National Park, Homestead
 <ul>
 <li><b>Best for:</b> Winter visit — Listed jointly at #5 for winter with Biscayne, shown with alligators, a boardwalk tower and sunny wildlife viewing.</li>
 </ul>
@@ -2102,6 +2142,40 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Fakahatchee Strand Preserve State Park</h4>
+<h5>Favorite shot</h5>
+<ul>
+<li><b>34. <a href="https://www.google.com/maps/search/?api=1&query=Fakahatchee Strand Preserve State Park, Fakahatchee Strand Preserve State Park, Copeland, Florida">Fakahatchee Strand Preserve State Park</a></b> — Fakahatchee Strand Preserve State Park, Copeland
+<ul>
+<li><b>Best for:</b> Favorite shot / Everglades — Amory&#x27;s favorite shot for the Everglades: Fakahatchee Strand Preserve State Park.</li>
+<li>Coordinates: Wikipedia, Fakahatchee Strand Preserve State Park (26.00000, -81.41694).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Flagler College</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>35. <a href="https://www.google.com/maps/search/?api=1&query=Flagler College, Flagler College, St. Augustine, Florida">Flagler College</a></b> — Flagler College, St. Augustine
+<ul>
+<li><b>Best for:</b> Road trip / St. Augustine must-see — A St. Augustine must-see: Flagler College, the former Ponce de Leon Hotel.</li>
+<li>Coordinates: USGS GNIS via TopoQuest table, Flagler College (29.89247, -81.31449).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhgBgIpPr4m/">The oldest city is in Florida?!</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
@@ -2109,7 +2183,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Fort Pickens Area</h4>
 <h5>National seashore</h5>
 <ul>
-<li><b>32. <a href="https://www.google.com/maps/search/?api=1&query=Fort+Pickens+Gulf+Islands+National+Seashore+Florida">Gulf Islands National Seashore</a></b> — Fort Pickens Area, Pensacola Beach
+<li><b>36. <a href="https://www.google.com/maps/search/?api=1&query=Fort+Pickens+Gulf+Islands+National+Seashore+Florida">Gulf Islands National Seashore</a></b> — Fort Pickens Area, Pensacola Beach
 <ul>
 <li><b>Best for:</b> National seashore / Beach · Turquoise water and white sand — Incredibly clear turquoise waters and long stretches of white sand on the Panhandle&#x27;s barrier islands.</li>
 <li>SCOPE: the seashore is multi-unit across Florida AND Mississippi — this pin covers the Florida District only (the Mississippi barrier islands, e.g. Ship Island, are NOT covered). Pin at the Fort Pickens Discovery Center (visitor center) at the west end of Santa Rosa Island, Pensacola Beach — the best-known Florida unit, with the 1830s brick fort, batteries, campground, fishing pier, and white-sand beaches. Coordinate is the NPS-published visitor-center point (30.329287, -87.292483; the fort itself is ~30.3269, -87.2902). Entrance fee applies ($25/vehicle for 7 days, or America the Beautiful pass); NPS ferry runs Pensacola → Fort Pickens in season (Mar–Oct 2026: $30 adult). Fort Pickens Road is low-lying and can close after storms — check conditions before driving out.</li>
@@ -2124,7 +2198,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Haulover Canal Kayak Launch</h4>
 <h5>Kayaking</h5>
 <ul>
-<li><b>33. <a href="https://www.google.com/maps/search/?api=1&query=Haulover+Canal+Kayak+Launch+Mims+Florida">Indian River Lagoon</a></b> — Haulover Canal Kayak Launch, Mims
+<li><b>37. <a href="https://www.google.com/maps/search/?api=1&query=Haulover+Canal+Kayak+Launch+Mims+Florida">Indian River Lagoon</a></b> — Haulover Canal Kayak Launch, Mims
 <ul>
 <li><b>Best for:</b> Kayaking / Bioluminescence · Night paddle through glowing waters — Kayak through glowing bioluminescent waters on summer nights — one of the best places in Florida for it.</li>
 <li>SCOPE: the lagoon is a ~156-mile estuary system (Indian River + Banana River + Mosquito Lagoon) — no single point covers it. This pin marks the Haulover Canal kayak launch (Haulover Rd SW, Mims), the bioluminescence-kayaking access the reel recommends: the canal links the Indian River Lagoon and Mosquito Lagoon inside Merritt Island National Wildlife Refuge, and the glow is strongest on summer nights (Florida Hikes; KayakGuru). Coordinate is the FWC boat-ramp inventory point for the launch (28.73078, -80.76123, via wateraccessfees.com; tour-operator GPS 28.73086, -80.7615 agrees). Go with a permitted tour operator at night — inside the refuge only Bairs Cove and Beacon 42 allow night launching, and a $10 daily refuge pass is needed to launch.</li>
@@ -2139,7 +2213,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Kelly Park</h4>
 <h5>Kayaking</h5>
 <ul>
-<li><b>34. <a href="https://www.google.com/maps/search/?api=1&query=Rock Springs, Kelly Park, Apopka, Florida">Rock Springs</a></b> — Kelly Park, Apopka
+<li><b>38. <a href="https://www.google.com/maps/search/?api=1&query=Rock Springs, Kelly Park, Apopka, Florida">Rock Springs</a></b> — Kelly Park, Apopka
 <ul>
 <li><b>Best for:</b> Kayaking / Clear-kayak tour on Rock Springs Run — Their Orlando-area hidden gem: a clear-kayak tour with Get Up And Go Kayaking on Rock Springs Run at Kelly Park — crystal-clear spring water in shades of green to blue, lush tropical vegetation and plenty of birds, less than an hour from Orlando and good year-round. &#x27;When people go to Orlando to only visit Disney World… but miss out on places like this.&#x27;</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/florida/kelly-park-rock-springs">Trail page</a></li>
@@ -2157,7 +2231,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Lighthouse Beach Park</h4>
 <h5>Beach</h5>
 <ul>
-<li><b>35. <a href="https://www.google.com/maps/search/?api=1&query=Lighthouse+Beach+Park+Sanibel+Florida">Sanibel Island</a></b> — Lighthouse Beach Park, Sanibel
+<li><b>39. <a href="https://www.google.com/maps/search/?api=1&query=Lighthouse+Beach+Park+Sanibel+Florida">Sanibel Island</a></b> — Lighthouse Beach Park, Sanibel
 <ul>
 <li><b>Best for:</b> Beach / Shelling · Gulf beaches famous for seashells — Beautiful Gulf beaches famous for their abundance of seashells — the reel&#x27;s pick for shelling on Florida&#x27;s southwest coast.</li>
 <li>Pin at Lighthouse Beach Park (110 Periwinkle Way), the island&#x27;s main public beach at its eastern tip, where the 1884 Sanibel Island Lighthouse stands. Coordinate is the published Sanibel Island Light point (Mapcarta, 26.45295, -82.01423; Florida DEP project doc gives 26.45228, -82.01625 for the same park). Sanibel is a 12-mile barrier island reached by the Sanibel Causeway ($6 toll) from Fort Myers. The fishing pier was closed as of Nov 12, 2026 (city listing, post–Hurricane Ian recovery); check the city&#x27;s page before going.</li>
@@ -2169,10 +2243,26 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Lightner Museum</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>40. <a href="https://www.google.com/maps/search/?api=1&query=Lightner Museum, Lightner Museum, St. Augustine, Florida">Lightner Museum</a></b> — Lightner Museum, St. Augustine
+<ul>
+<li><b>Best for:</b> Road trip / St. Augustine must-see — A St. Augustine must-see: the Lightner Museum, in the former Hotel Alcazar.</li>
+<li>Coordinates: USGS GNIS via TopoQuest table, Lightner Museum (29.89120, -81.31386).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhgBgIpPr4m/">The oldest city is in Florida?!</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Manatee Public Beach</h4>
 <h5>Beach · White, soft sand on Florida&#x27;s Gulf Coast</h5>
 <ul>
-<li><b>36. <a href="https://www.google.com/maps/search/?api=1&query=Manatee+Public+Beach+Holmes+Beach+Florida">Anna Maria Island</a></b> — Manatee Public Beach, Holmes Beach
+<li><b>41. <a href="https://www.google.com/maps/search/?api=1&query=Manatee+Public+Beach+Holmes+Beach+Florida">Anna Maria Island</a></b> — Manatee Public Beach, Holmes Beach
 <ul>
 <li><b>Best for:</b> Beach · White, soft sand on Florida&#x27;s Gulf Coast — Some of the whitest, softest sand you&#x27;ll find on Florida&#x27;s Gulf Coast.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/florida/anna-maria-island-beach-walk">Trail page</a></li>
@@ -2185,10 +2275,26 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Memorial Presbyterian Church</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>42. <a href="https://www.google.com/maps/search/?api=1&query=Memorial Presbyterian Church, Memorial Presbyterian Church, St. Augustine, Florida">Memorial Presbyterian Church</a></b> — Memorial Presbyterian Church, St. Augustine
+<ul>
+<li><b>Best for:</b> Road trip / St. Augustine must-see — A St. Augustine must-see: Memorial Presbyterian Church, built by Henry Flagler.</li>
+<li>Coordinates: Places exact location, Memorial Presbyterian Church, 32 Sevilla St, St. Augustine (29.893796, -81.31664).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhgBgIpPr4m/">The oldest city is in Florida?!</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Myakka River State Park</h4>
 <h5>State Park</h5>
 <ul>
-<li><b>37. <a href="https://www.google.com/maps/search/?api=1&query=Myakka+River+State+Park+Sarasota+FL">Myakka River State Park</a></b> — Myakka River State Park, Sarasota
+<li><b>43. <a href="https://www.google.com/maps/search/?api=1&query=Myakka+River+State+Park+Sarasota+FL">Myakka River State Park</a></b> — Myakka River State Park, Sarasota
 <ul>
 <li><b>Best for:</b> State Park / Old Florida wetlands and the Deep Hole alligators — One of the wildest places to explore in Florida: Myakka River State Park, home to incredible Old Florida scenery — vast wetlands, scenic trails, and plenty of wildlife. Its most fascinating spot is the Deep Hole, a natural sinkhole known for the large number of alligators that gather there.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/florida/deep-hole-trail">Trail page</a></li>
@@ -2201,10 +2307,25 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Plaza de la Constitución</h4>
+<h5>History</h5>
+<ul>
+<li><b>44. <a href="https://www.google.com/maps/search/?api=1&query=Plaza de la Constitución, Plaza de la Constitución, St. Augustine, Florida">Plaza de la Constitución</a></b> — Plaza de la Constitución, St. Augustine
+<ul>
+<li><b>Best for:</b> History / Oldest city square — Kelley &amp; Carl&#x27;s St. Augustine favorite: the Plaza de la Constitución in the historic center.</li>
+<li>Coordinates: Places exact location, Plaza de la Constitución, St. Augustine (29.892483, -81.312049).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhgBgIpPr4m/">The oldest city is in Florida?!</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Rainbow Springs State Park</h4>
 <h5>Spring swimming · Kayak a crystal-clear 72°F river</h5>
 <ul>
-<li><b>38. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow+Springs+State+Park+FL">Rainbow Springs State Park</a></b> — Rainbow Springs State Park, Dunnellon
+<li><b>45. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow+Springs+State+Park+FL">Rainbow Springs State Park</a></b> — Rainbow Springs State Park, Dunnellon
 <ul>
 <li><b>Best for:</b> Spring swimming · Kayak a crystal-clear 72°F river — One of the oldest and most beautiful spring-fed rivers in Florida: crystal-clear water at 72°F year-round, surrounded by lush greenery that feels like a tropical jungle. It&#x27;s Florida&#x27;s 4th-largest spring; the headspring area was a privately owned theme park in the 1930s. Kayak, paddleboard, swim in the designated area, or walk the garden trails to see waterfalls — real ones, in Florida. Open daily 8 AM to sunset, $2 entry (tubing and kayak rentals extra). Pro tip from the reel: come early morning or late afternoon to beat the crowds, and bring your own snorkel gear to spot fish and turtles.</li>
 </ul>
@@ -2219,7 +2340,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Rickenbacker Causeway</h4>
 <h5>Skyline view</h5>
 <ul>
-<li><b>39. <a href="https://www.google.com/maps/search/?api=1&query=Rickenbacker+Causeway+Miami">Rickenbacker Causeway</a></b> — Rickenbacker Causeway, Miami
+<li><b>46. <a href="https://www.google.com/maps/search/?api=1&query=Rickenbacker+Causeway+Miami">Rickenbacker Causeway</a></b> — Rickenbacker Causeway, Miami
 <ul>
 <li><b>Best for:</b> Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the causeway viewpoint across Biscayne Bay for a free downtown Miami skyline panorama.</li>
 <li>Pin marks the published &quot;Miami Skyline View&quot; point on the causeway (3401 Rickenbacker Cswy), a scenic-viewpoint listing with downtown/Brickell views. Do NOT stop on the roadway or bridge shoulders — use the bike/ped path and designated parking (North Hobie Beach area). $3 toll to cross the causeway; the viewpoint itself is free. Coordinates: &quot;Miami Skyline View&quot; place listing (25.746721, -80.178526).</li>
@@ -2233,11 +2354,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>Georgia</b> — 2 places</summary>
+<details><summary><b>Georgia</b> — 6 places</summary>
 <h4>Amicalola Falls State Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>40. <a href="https://www.google.com/maps/search/?api=1&query=Amicalola+Falls+GA">Amicalola Falls</a></b> — Amicalola Falls State Park, Dawsonville
+<li><b>47. <a href="https://www.google.com/maps/search/?api=1&query=Amicalola+Falls+GA">Amicalola Falls</a></b> — Amicalola Falls State Park, Dawsonville
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #3 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/georgia/amicalola-falls--2">Trail page</a></li>
@@ -2253,7 +2374,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Climax Street SE</h4>
 <h5>Skyline view</h5>
 <ul>
-<li><b>41. <a href="https://www.google.com/maps/search/?api=1&query=Climax+Street+SE+Atlanta">Climax Street SE</a></b> — Climax Street SE, Atlanta
+<li><b>48. <a href="https://www.google.com/maps/search/?api=1&query=Climax+Street+SE+Atlanta">Climax Street SE</a></b> — Climax Street SE, Atlanta
 <ul>
 <li><b>Best for:</b> Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the hilltop street in Chosewood Park for a free unimpeded downtown Atlanta skyline view straight north.</li>
 <li>Pin marks the hilltop near 328 Climax St SE, Atlanta, GA 30315 (Chosewood Park, south of Grant Park off Englewood Ave/Grant St). Public residential street — view from the street, park considerately, respect residents; there is no viewpoint facility here. The spot is the published successor to Grant Park&#x27;s demolished Fort Walker observation-tower view (Creative Loafing). Coordinates: Compass listing for 328 Climax St SE (33.721295, -84.377363).</li>
@@ -2265,13 +2386,74 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Forsyth Park</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>49. <a href="https://www.google.com/maps/search/?api=1&query=Forsyth Park, Forsyth Park, Savannah, Georgia">Forsyth Park</a></b> — Forsyth Park, Savannah
+<ul>
+<li><b>Best for:</b> Road trip / Savannah must-see — A Savannah must-see: Forsyth Park and its fountain.</li>
+<li>Coordinates: Places exact location, Forsyth Park, Savannah (32.067538, -81.0962).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Plant Riverside District</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>50. <a href="https://www.google.com/maps/search/?api=1&query=Plant Riverside District, Plant Riverside District, Savannah, Georgia">Plant Riverside District</a></b> — Plant Riverside District, Savannah
+<ul>
+<li><b>Best for:</b> Road trip / Savannah must-see — A Savannah must-see: the Plant Riverside District on the riverfront.</li>
+<li>Coordinates: Places exact location, Plant Riverside District, 400 W River St, Savannah (32.083875, -81.09652).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Savannah City Market</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>51. <a href="https://www.google.com/maps/search/?api=1&query=Savannah City Market, Savannah City Market, Savannah, Georgia">Savannah City Market</a></b> — Savannah City Market, Savannah
+<ul>
+<li><b>Best for:</b> Road trip / Savannah must-see — A Savannah must-see: City Market in the historic district.</li>
+<li>Coordinates: USGS GNIS via TopoQuest table, Savannah City Market (32.08076, -81.09539).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Wormsloe State Historic Site</h4>
+<h5>History</h5>
+<ul>
+<li><b>52. <a href="https://www.google.com/maps/search/?api=1&query=Wormsloe State Historic Site, Wormsloe State Historic Site, Savannah, Georgia">Wormsloe State Historic Site</a></b> — Wormsloe State Historic Site, Savannah
+<ul>
+<li><b>Best for:</b> History / Avenue of Oaks — Kelley &amp; Carl&#x27;s Savannah pick: the oak-lined entrance drive at Wormsloe, a historic plantation site outside Savannah.</li>
+<li>Coordinates: Places exact location for Wormsloe State Historic Site, 7601 Skidaway Rd, Savannah (31.980132, -81.069274); entrance/Avenue of Oaks end of the site.</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhWDzqLPuQW/">Spanish moss &amp; live oaks well over 100 years old</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 </details>
 
-<details><summary><b>Kentucky</b> — 4 places</summary>
+<details><summary><b>Kentucky</b> — 5 places</summary>
 <h4>Cumberland Falls State Resort Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>42. <a href="https://www.google.com/maps/search/?api=1&query=Cumberland+Falls+KY">Cumberland Falls</a></b> — Cumberland Falls State Resort Park, Corbin
+<li><b>53. <a href="https://www.google.com/maps/search/?api=1&query=Cumberland+Falls+KY">Cumberland Falls</a></b> — Cumberland Falls State Resort Park, Corbin
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #2 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/kentucky/cumberland-falls-trails-4-and-6">Trail page</a></li>
@@ -2287,7 +2469,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mammoth Cave National Park</h4>
 <h5>Cave</h5>
 <ul>
-<li><b>43. <a href="https://www.google.com/maps/search/?api=1&query=Mammoth+Cave+National+Park+Mammoth+Cave+National+Park+KY">Mammoth Cave National Park</a></b> — Mammoth Cave National Park, Mammoth Cave National Park
+<li><b>54. <a href="https://www.google.com/maps/search/?api=1&query=Mammoth+Cave+National+Park+Mammoth+Cave+National+Park+KY">Mammoth Cave National Park</a></b> — Mammoth Cave National Park, Mammoth Cave National Park
 <ul>
 <li><b>Best for:</b> Cave / Hike — Captioned &#x27;I wanna go in there…&#x27; and hashtagged #mammothcavenationalpark — the cave entrance at Mammoth Cave National Park; no specific tour or entrance is named. No media narrative was stored for this post (media-understanding and the zeitgeist fallback both came back empty), so this is based on the caption and tagged location only.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point by the visitor centre.</li>
@@ -2302,13 +2484,30 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhMPtgph2SX/">What&#x27;s your favorite National Park cave?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
+<h5>Favorite shot</h5>
+<ul>
+<li><b>55. <a href="https://www.google.com/maps/search/?api=1&query=Echo River Spring Trail, Mammoth Cave National Park, Mammoth Cave, Kentucky">Echo River Spring Trail</a></b> — Mammoth Cave National Park, Mammoth Cave
+<ul>
+<li><b>Best for:</b> Favorite shot / Mammoth Cave — Amory&#x27;s favorite shot in Mammoth Cave: the Echo River Spring Trail, an accessible boardwalk loop to the spring where the underground Echo River emerges.</li>
+<li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/kentucky/echo-river-spring-trail--3">Trail page</a></li>
+<li>Coordinates: NPS trailhead point, Green River Ferry parking lot (37.179552, -86.111312).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>44. <a href="https://www.google.com/maps/search/?api=1&query=Dixon+Cave,+Green+River+Bluffs+&amp;+River+Styx+Spring+Loop+Mammoth+Cave+National+Park+KY">Dixon Cave, Green River Bluffs &amp; River Styx Spring Loop</a></b> — Mammoth Cave National Park, Mammoth Cave National Park
+<li><b>56. <a href="https://www.google.com/maps/search/?api=1&query=Dixon+Cave,+Green+River+Bluffs+&amp;+River+Styx+Spring+Loop+Mammoth+Cave+National+Park+KY">Dixon Cave, Green River Bluffs &amp; River Styx Spring Loop</a></b> — Mammoth Cave National Park, Mammoth Cave National Park
 <ul>
 <li><b>Best for:</b> Hiking / Above-ground cave-country loop — Kelley &amp; Carl&#x27;s favorite above-ground hike at Mammoth Cave — the Dixon Cave, Green River Bluffs and River Styx Spring Loop gives &#x27;the best bang for your buck.&#x27; For a longer day they suggest extending it with Echo River Springs, the Sinkhole Trail and the Heritage Trail; the short Heritage Trail alone is their pick for a quick leg-stretch.</li>
 </ul>
@@ -2322,7 +2521,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Red River Gorge Geological Area</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>45. <a href="https://www.google.com/maps/search/?api=1&query=Princess+Arch+Red+River+Gorge+Kentucky">Princess Arch</a></b> — Red River Gorge Geological Area, Slade
+<li><b>57. <a href="https://www.google.com/maps/search/?api=1&query=Princess+Arch+Red+River+Gorge+Kentucky">Princess Arch</a></b> — Red River Gorge Geological Area, Slade
 <ul>
 <li><b>Best for:</b> Hike — A 1/4-mile walk on Princess Arch Trail (#233) to Princess Arch, a natural sandstone arch in Red River Gorge — the reel hikes it at peak fall color, with a sandstone ledge overlook above a valley of red and gold trees on the way.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/kentucky/princess-arch-trail">Trail page</a></li>
@@ -2341,7 +2540,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>South Mountain State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>46. <a href="https://www.google.com/maps/search/?api=1&query=Weverton Cliffs, Knoxville, Maryland">Weverton Cliffs</a></b> — South Mountain State Park, Knoxville
+<li><b>58. <a href="https://www.google.com/maps/search/?api=1&query=Weverton Cliffs, Knoxville, Maryland">Weverton Cliffs</a></b> — South Mountain State Park, Knoxville
 <ul>
 <li><b>Best for:</b> Hike / Potomac River overlook — A short, steep Appalachian Trail hike near Harpers Ferry: about a mile each way up stone steps and switchbacks to a rocky cliff edge with a wide view of the Potomac River and the valley below. Easy enough for her parents, done in under two hours, and at its best in fall colors.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/maryland/weverton-cliffs--3">Trail page</a></li>
@@ -2356,11 +2555,41 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>North Carolina</b> — 35 places</summary>
+<details><summary><b>North Carolina</b> — 39 places</summary>
+<h4>Airlie Gardens</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>59. <a href="https://www.google.com/maps/search/?api=1&query=Airlie Gardens, Airlie Gardens, Wilmington, North Carolina">Airlie Gardens</a></b> — Airlie Gardens, Wilmington
+<ul>
+<li><b>Best for:</b> Road trip / Wilmington must-see — A Wilmington must-see: Airlie Gardens.</li>
+<li>Coordinates: Places exact location, Airlie Gardens, 300 Airlie Rd, Wilmington (34.218292, -77.830222).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
+<h4>Bellamy Mansion</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>60. <a href="https://www.google.com/maps/search/?api=1&query=Bellamy Mansion, Bellamy Mansion, Wilmington, North Carolina">Bellamy Mansion</a></b> — Bellamy Mansion, Wilmington
+<ul>
+<li><b>Best for:</b> Road trip / Wilmington must-see — A Wilmington must-see: the Bellamy Mansion.</li>
+<li>Coordinates: Places exact location, Bellamy Mansion, 503 Market St, Wilmington (34.236063, -77.942999).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Blue Ridge Parkway</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>47. <a href="https://www.google.com/maps/search/?api=1&query=Beacon Heights, Blue Ridge Parkway, Linville, North Carolina">Beacon Heights</a></b> — Blue Ridge Parkway, Linville
+<li><b>61. <a href="https://www.google.com/maps/search/?api=1&query=Beacon Heights, Blue Ridge Parkway, Linville, North Carolina">Beacon Heights</a></b> — Blue Ridge Parkway, Linville
 <ul>
 <li><b>Best for:</b> Hike / One of their 3 favorite Blue Ridge Parkway hikes — On their favorite-hikes list from their fall drive down the North Carolina side of the parkway: &#x27;Beacon Heights (pics 7 &amp; 8)&#x27; — a short climb from the MP 305.2 trailhead to open rock slabs above the Linn Cove area.</li>
 <li>Coordinates: Asheville Trails GPS for the Beacon Heights trailhead, MP 305.2.</li>
@@ -2372,7 +2601,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>48. <a href="https://www.google.com/maps/search/?api=1&query=Craggy+Pinnacle+Blue+Ridge+Parkway+NC">Craggy Pinnacle</a></b> — Blue Ridge Parkway, Asheville
+<li><b>62. <a href="https://www.google.com/maps/search/?api=1&query=Craggy+Pinnacle+Blue+Ridge+Parkway+NC">Craggy Pinnacle</a></b> — Blue Ridge Parkway, Asheville
 <ul>
 <li><b>Best for:</b> Hike / Short summit walk in the Craggy Gardens rhododendron balds — From Kelley &amp; Carl&#x27;s fall-hikes list: a &#x27;short &amp; sweet hike on the Blue Ridge Parkway near Asheville&#x27; — about 1 mile round trip with 249 ft of gain to the Craggy Pinnacle summit in the Craggy Gardens area.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/craggy-pinnacle">Trail page</a></li>
@@ -2388,7 +2617,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>49. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s Courthouse, Blue Ridge Parkway, Brevard, North Carolina">Devil&#x27;s Courthouse</a></b> — Blue Ridge Parkway, Brevard
+<li><b>63. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s Courthouse, Blue Ridge Parkway, Brevard, North Carolina">Devil&#x27;s Courthouse</a></b> — Blue Ridge Parkway, Brevard
 <ul>
 <li><b>Best for:</b> Hike / One of their 3 favorite Blue Ridge Parkway hikes — On their favorite-hikes list: &#x27;Devil&#x27;s Courthouse (pic 10)&#x27; — the short, steep climb at MP 422.4 to the bare rock summit with its wide Blue Ridge views.</li>
 <li>Coordinates: npplan, Devil&#x27;s Courthouse, MP 422.4.</li>
@@ -2400,7 +2629,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>50. <a href="https://www.google.com/maps/search/?api=1&query=Rough+Ridge+Blue+Ridge+Parkway+North+Carolina">Rough Ridge</a></b> — Blue Ridge Parkway, Linville
+<li><b>64. <a href="https://www.google.com/maps/search/?api=1&query=Rough+Ridge+Blue+Ridge+Parkway+North+Carolina">Rough Ridge</a></b> — Blue Ridge Parkway, Linville
 <ul>
 <li><b>Best for:</b> Hike / Fall foliage viewpoint · Boardwalk to a 4,773-ft summit — A short fall-foliage hike right off the Blue Ridge Parkway — a 1.4-mile climb with almost 400 ft of gain to a rocky 4,773-ft summit with panoramic views over the parkway, Grandfather Mountain, the Linn Cove Viaduct and Linville Gorge.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/tanawha-trail-from-rough-ridge-trailhead">Trail page</a></li>
@@ -2415,7 +2644,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>51. <a href="https://www.google.com/maps/search/?api=1&query=Blue Ridge Parkway, Blue Ridge Parkway, Asheville, North Carolina">Blue Ridge Parkway</a></b> — Blue Ridge Parkway, Asheville
+<li><b>65. <a href="https://www.google.com/maps/search/?api=1&query=Blue Ridge Parkway, Blue Ridge Parkway, Asheville, North Carolina">Blue Ridge Parkway</a></b> — Blue Ridge Parkway, Asheville
 <ul>
 <li><b>Best for:</b> Scenic drive / 469-mile parkway linking Shenandoah and the Great Smokies — Featured in part 1 of their bucket-list USA roads series — the footage shows the Linn Cove Viaduct carrying the parkway around Grandfather Mountain in fall color.</li>
 <li>Pin at the Blue Ridge Parkway Visitor Center (Milepost 384), Asheville; coordinates: NPS.</li>
@@ -2437,7 +2666,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>52. <a href="https://www.google.com/maps/search/?api=1&query=Bear Den Overlook, Blue Ridge Parkway, Marion, North Carolina">Bear Den Overlook</a></b> — Blue Ridge Parkway, Marion
+<li><b>66. <a href="https://www.google.com/maps/search/?api=1&query=Bear Den Overlook, Blue Ridge Parkway, Marion, North Carolina">Bear Den Overlook</a></b> — Blue Ridge Parkway, Marion
 <ul>
 <li><b>Best for:</b> Viewpoint / Favorite BRP overlook (pic 4) — also their Friday-feeling photo spot — On their favorite-overlooks list: &#x27;Bear Den Overlook (pic 4)&#x27;, the MP 323.0 overlook on the North Carolina side of the parkway — the same spot as their standalone &#x27;That Friday feeling&#x27; photo post two weeks earlier.</li>
 <li>Coordinates: npplan, Bear Den Overlook, MP 323.0.</li>
@@ -2450,7 +2679,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>53. <a href="https://www.google.com/maps/search/?api=1&query=Black Mountains Overlook, Blue Ridge Parkway, Burnsville, North Carolina">Black Mountains Overlook</a></b> — Blue Ridge Parkway, Burnsville
+<li><b>67. <a href="https://www.google.com/maps/search/?api=1&query=Black Mountains Overlook, Blue Ridge Parkway, Burnsville, North Carolina">Black Mountains Overlook</a></b> — Blue Ridge Parkway, Burnsville
 <ul>
 <li><b>Best for:</b> Viewpoint / The whole Black Mountain range at MP 342.2 — On their favorite-overlooks list: &#x27;Black Mountains Overlook&#x27; — at MP 342.2 (3,892 ft) the pull-off faces the entire Black Mountain range, including Mount Mitchell, the highest peak east of the Mississippi.</li>
 <li>Coordinates: Virtual Blue Ridge exact location; 42148 Blue Ridge Pkwy, Burnsville, NC (MP 342.2).</li>
@@ -2462,7 +2691,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>54. <a href="https://www.google.com/maps/search/?api=1&query=Chestoa Viewpoint, Blue Ridge Parkway, Marion, North Carolina">Chestoa Viewpoint</a></b> — Blue Ridge Parkway, Marion
+<li><b>68. <a href="https://www.google.com/maps/search/?api=1&query=Chestoa Viewpoint, Blue Ridge Parkway, Marion, North Carolina">Chestoa Viewpoint</a></b> — Blue Ridge Parkway, Marion
 <ul>
 <li><b>Best for:</b> Viewpoint / On their favorite Blue Ridge Parkway overlooks list — On their favorite-overlooks list from the fall parkway drive: &#x27;Chestoa Viewpoint&#x27; (officially Chestoa View), the MP 320.8 overlook over the Linville Gorge country.</li>
 <li>Coordinates: npplan, Chestoa View, MP 320.8.</li>
@@ -2474,7 +2703,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>55. <a href="https://www.google.com/maps/search/?api=1&query=Cowee Mountains Overlook, Blue Ridge Parkway, Waynesville, North Carolina">Cowee Mountains Overlook</a></b> — Blue Ridge Parkway, Waynesville
+<li><b>69. <a href="https://www.google.com/maps/search/?api=1&query=Cowee Mountains Overlook, Blue Ridge Parkway, Waynesville, North Carolina">Cowee Mountains Overlook</a></b> — Blue Ridge Parkway, Waynesville
 <ul>
 <li><b>Best for:</b> Viewpoint / On their favorite Blue Ridge Parkway overlooks list — On their favorite-overlooks list: &#x27;Cowee Mountain Overlook&#x27; (the Cowee Mountains Overlook), MP 430.7 at 5,950 feet — one of the highest overlooks on the parkway, looking over the Cowee Mountains in Jackson County.</li>
 <li>Coordinates: Virtual Blue Ridge place record, MP 430.7, elevation 5,950 ft.</li>
@@ -2486,7 +2715,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>56. <a href="https://www.google.com/maps/search/?api=1&query=Deerlick Gap Overlook, Blue Ridge Parkway, Marion, North Carolina">Deerlick Gap Overlook</a></b> — Blue Ridge Parkway, Marion
+<li><b>70. <a href="https://www.google.com/maps/search/?api=1&query=Deerlick Gap Overlook, Blue Ridge Parkway, Marion, North Carolina">Deerlick Gap Overlook</a></b> — Blue Ridge Parkway, Marion
 <ul>
 <li><b>Best for:</b> Viewpoint / On their favorite Blue Ridge Parkway overlooks list — On their favorite-overlooks list: &#x27;Deerlick Gap Overlook (pic 9)&#x27; (officially Deer Lick Gap), the MP 337.2 overlook at 3,452 feet on the run toward the Black Mountains.</li>
 <li>Coordinates: Virtual Blue Ridge place record, MP 337.2, elevation 3,452 ft.</li>
@@ -2498,7 +2727,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>57. <a href="https://www.google.com/maps/search/?api=1&query=Linn+Cove+Viaduct+Blue+Ridge+Parkway+NC">Linn Cove Viaduct</a></b> — Blue Ridge Parkway, Linville
+<li><b>71. <a href="https://www.google.com/maps/search/?api=1&query=Linn+Cove+Viaduct+Blue+Ridge+Parkway+NC">Linn Cove Viaduct</a></b> — Blue Ridge Parkway, Linville
 <ul>
 <li><b>Best for:</b> Viewpoint / The Parkway&#x27;s famous S-curve bridge around Grandfather Mountain — One of Kelley &amp; Carl&#x27;s top 10 East Coast fall overlooks: the Linn Cove Viaduct, the Blue Ridge Parkway&#x27;s iconic elevated S-curve hugging Grandfather Mountain — especially in fall color.</li>
 <li>Coordinates from Wikipedia for the Linn Cove Viaduct.</li>
@@ -2512,7 +2741,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>58. <a href="https://www.google.com/maps/search/?api=1&query=Three Knobs Overlook, Blue Ridge Parkway, Marion, North Carolina">Three Knobs Overlook</a></b> — Blue Ridge Parkway, Marion
+<li><b>72. <a href="https://www.google.com/maps/search/?api=1&query=Three Knobs Overlook, Blue Ridge Parkway, Marion, North Carolina">Three Knobs Overlook</a></b> — Blue Ridge Parkway, Marion
 <ul>
 <li><b>Best for:</b> Viewpoint / On their favorite Blue Ridge Parkway overlooks list — On their favorite-overlooks list: &#x27;Three Knobs Overlook (pic 6)&#x27;, the MP 338.8 overlook at 3,875 feet.</li>
 <li>Coordinates: npplan, Three Knobs Overlook, MP 338.8.</li>
@@ -2523,7 +2752,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>59. <a href="https://www.google.com/maps/search/?api=1&query=Waterrock+Knob+Blue+Ridge+Parkway+NC">Waterrock Knob</a></b> — Blue Ridge Parkway, Sylva
+<li><b>73. <a href="https://www.google.com/maps/search/?api=1&query=Waterrock+Knob+Blue+Ridge+Parkway+NC">Waterrock Knob</a></b> — Blue Ridge Parkway, Sylva
 <ul>
 <li><b>Best for:</b> Viewpoint / One of the Parkway&#x27;s highest stops, at milepost 451.2 — One of Kelley &amp; Carl&#x27;s top 10 East Coast fall overlooks: Waterrock Knob at Blue Ridge Parkway milepost 451.2 — the Parkway&#x27;s highest visitor center, with a short steep trail to a 6,292-foot summit.</li>
 <li>Coordinates from the NPS passport-stamp locator for the Waterrock Knob Visitor Center (MP 451.2).</li>
@@ -2542,7 +2771,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cape Hatteras National Seashore</h4>
 <h5>Lighthouse</h5>
 <ul>
-<li><b>60. <a href="https://www.google.com/maps/search/?api=1&query=Bodie Island Lighthouse, Cape Hatteras National Seashore, Nags Head, North Carolina">Bodie Island Lighthouse</a></b> — Cape Hatteras National Seashore, Nags Head
+<li><b>74. <a href="https://www.google.com/maps/search/?api=1&query=Bodie Island Lighthouse, Cape Hatteras National Seashore, Nags Head, North Carolina">Bodie Island Lighthouse</a></b> — Cape Hatteras National Seashore, Nags Head
 <ul>
 <li><b>Best for:</b> Lighthouse / Dark-sky stargazing on the Outer Banks — A photo stop in their best-night-skies roundup: the striped 1872 Bodie Island Lighthouse on the northern Outer Banks, under Cape Hatteras National Seashore&#x27;s dark skies.</li>
 <li>Coordinates: NPS light station record.</li>
@@ -2557,10 +2786,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/C8uXFHOMjiw/">Our top 4 Outer Banks lighthouses</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C7J4uT8uiJP/">The ultimate Outer Banks weekend itinerary</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Ce0_f6oJ9qy/">Bodie Island Lighthouse — Outer Banks, NC</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
-<li><b>61. <a href="https://www.google.com/maps/search/?api=1&query=Cape Hatteras Lighthouse, Cape Hatteras National Seashore, Buxton, North Carolina">Cape Hatteras Lighthouse</a></b> — Cape Hatteras National Seashore, Buxton
+<li><b>75. <a href="https://www.google.com/maps/search/?api=1&query=Cape Hatteras Lighthouse, Cape Hatteras National Seashore, Buxton, North Carolina">Cape Hatteras Lighthouse</a></b> — Cape Hatteras National Seashore, Buxton
 <ul>
 <li><b>Best for:</b> Lighthouse / Tallest brick lighthouse in the United States — Their extra-days pick in the Outer Banks guide: head down Hatteras Island to the Cape Hatteras Lighthouse in Buxton — the tallest brick lighthouse in the country — if lighthouses are your thing.</li>
 <li>Coordinates: NPS Cape Hatteras Light Station page.</li>
@@ -2579,7 +2809,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cape Lookout National Seashore</h4>
 <h5>Lighthouse</h5>
 <ul>
-<li><b>62. <a href="https://www.google.com/maps/search/?api=1&query=Cape Lookout Lighthouse, Cape Lookout National Seashore, Harkers Island, North Carolina">Cape Lookout Lighthouse</a></b> — Cape Lookout National Seashore, Harkers Island
+<li><b>76. <a href="https://www.google.com/maps/search/?api=1&query=Cape Lookout Lighthouse, Cape Lookout National Seashore, Harkers Island, North Carolina">Cape Lookout Lighthouse</a></b> — Cape Lookout National Seashore, Harkers Island
 <ul>
 <li><b>Best for:</b> Lighthouse / Black-and-white diamond daymark, reachable only by boat — #4 on Kelley &amp; Carl&#x27;s favorite-lighthouses list: the Cape Lookout Lighthouse on Core Banks, its black-and-white diamond pattern a one-of-a-kind daymark — reachable only by ferry or private boat.</li>
 <li>Coordinates: USGS GNIS. (Wikipedia&#x27;s point is the cape itself, about 1.8 miles southwest of the tower.)</li>
@@ -2589,6 +2819,21 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/C-u0LN7Rid4/">Our favorite lighthouses</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C8uXFHOMjiw/">Our top 4 Outer Banks lighthouses</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C76vDvbMgAM/">Favorite beaches in Virginia &amp; North Carolina</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
+<h5>Road trip</h5>
+<ul>
+<li><b>77. <a href="https://www.google.com/maps/search/?api=1&query=Shackleford Banks, Cape Lookout National Seashore, Beaufort, North Carolina">Shackleford Banks</a></b> — Cape Lookout National Seashore, Beaufort
+<ul>
+<li><b>Best for:</b> Road trip / Cape Lookout must-see — A Cape Lookout must-see: Shackleford Banks and its feral horses; NPS asks visitors to stay at least 50 feet from the horses.</li>
+<li>Coordinates: Wikipedia, Shackleford Banks (34.66500, -76.58778), Cape Lookout National Seashore.</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
@@ -2596,7 +2841,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Catawba Falls</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>63. <a href="https://www.google.com/maps/search/?api=1&query=Catawba+Falls+NC">Catawba Falls</a></b> — Catawba Falls, Old Fort
+<li><b>78. <a href="https://www.google.com/maps/search/?api=1&query=Catawba+Falls+NC">Catawba Falls</a></b> — Catawba Falls, Old Fort
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #16 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/catawba-falls-trail">Trail page</a></li>
@@ -2613,7 +2858,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cherokee Indian Reservation</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>64. <a href="https://www.google.com/maps/search/?api=1&query=Mingo+Falls+Cherokee+Indian+Reservation+NC">Mingo Falls</a></b> — Cherokee Indian Reservation, Cherokee
+<li><b>79. <a href="https://www.google.com/maps/search/?api=1&query=Mingo+Falls+Cherokee+Indian+Reservation+NC">Mingo Falls</a></b> — Cherokee Indian Reservation, Cherokee
 <ul>
 <li><b>Best for:</b> Waterfall / 120-foot waterfall on the Qualla Boundary near the Smokies — From Kelley &amp; Carl&#x27;s fall-hikes list: Mingo Falls, close to Great Smoky Mountains National Park on the Cherokee Indian Reservation — a short 0.3-mile hike that requires climbing about 100 stairs (their checklist count; the staircase is ~161 steps) to one of the tallest waterfalls in the southern Appalachians.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/mingo-falls-trail">Trail page</a></li>
@@ -2630,7 +2875,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Chimney Rock State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>65. <a href="https://www.google.com/maps/search/?api=1&query=Chimney Rock State Park, Chimney Rock, North Carolina">Chimney Rock State Park</a></b> — Chimney Rock State Park, Chimney Rock
+<li><b>80. <a href="https://www.google.com/maps/search/?api=1&query=Chimney Rock State Park, Chimney Rock, North Carolina">Chimney Rock State Park</a></b> — Chimney Rock State Park, Chimney Rock
 <ul>
 <li><b>Best for:</b> Hike / Stairs or elevator to the summit view — Stairs or elevator — how would you get to the top? The Outcroppings Trail climbs nearly 500 steps past the Subway passage, Devil&#x27;s Head and the Opera Box to the 315-foot Chimney Rock, with 75-mile views over Hickory Nut Gorge, Lake Lure and the Carolina Piedmont. Or ride the 26-story elevator built into the mountain to the Sky Lounge.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/outcroppings-trail-to-devil-s-head-and-chimney-rock">Trail page</a></li>
@@ -2646,7 +2891,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Corolla</h4>
 <h5>Wildlife</h5>
 <ul>
-<li><b>66. <a href="https://www.google.com/maps/search/?api=1&query=Corolla, Corolla, Corolla, North Carolina">Corolla</a></b> — Corolla, Corolla
+<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Corolla, Corolla, Corolla, North Carolina">Corolla</a></b> — Corolla, Corolla
 <ul>
 <li><b>Best for:</b> Wildlife / Wild mustang horses on the 4x4 beaches — From their Wildlife of 2023 recap: the wild Colonial Spanish mustangs of Corolla — the free-roaming herd on the northern Outer Banks, seen along the 4x4-only beaches north of town toward Carova.</li>
 <li>Coordinates: USGS GNIS town point for Corolla, NC.</li>
@@ -2661,7 +2906,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Crabtree Falls (Blue Ridge Parkway)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>67. <a href="https://www.google.com/maps/search/?api=1&query=Crabtree+Falls+Little+Switzerland+NC">Crabtree Falls (North Carolina)</a></b> — Crabtree Falls (Blue Ridge Parkway), Little Switzerland
+<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Crabtree+Falls+Little+Switzerland+NC">Crabtree Falls (North Carolina)</a></b> — Crabtree Falls (Blue Ridge Parkway), Little Switzerland
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #29 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/crabtree-falls-trail">Trail page</a></li>
@@ -2677,7 +2922,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Currituck Beach Lighthouse</h4>
 <h5>Lighthouse</h5>
 <ul>
-<li><b>68. <a href="https://www.google.com/maps/search/?api=1&query=Currituck Beach Lighthouse, Currituck Beach Lighthouse, Corolla, North Carolina">Currituck Beach Lighthouse</a></b> — Currituck Beach Lighthouse, Corolla
+<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Currituck Beach Lighthouse, Currituck Beach Lighthouse, Corolla, North Carolina">Currituck Beach Lighthouse</a></b> — Currituck Beach Lighthouse, Corolla
 <ul>
 <li><b>Best for:</b> Lighthouse / #4 in their Outer Banks lighthouse rankings — #4 in their top-four Outer Banks lighthouses: the &#x27;classic brown brick appearance&#x27; (the tower is unpainted red brick), standing right next to Historic Corolla Park along the Sound. The same post names Roanoke Marshes and Ocracoke Island lighthouses as the other two of the six OBX lights.</li>
 <li>Coordinates: Wikipedia (Currituck Beach Light).</li>
@@ -2692,7 +2937,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dry Falls</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>69. <a href="https://www.google.com/maps/search/?api=1&query=Dry+Falls+Highlands+NC">Dry Falls</a></b> — Dry Falls, Highlands
+<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Dry+Falls+Highlands+NC">Dry Falls</a></b> — Dry Falls, Highlands
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #9 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/dry-falls-trail">Trail page</a></li>
@@ -2709,7 +2954,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Grandfather Mountain</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>70. <a href="https://www.google.com/maps/search/?api=1&query=Mile+High+Swinging+Bridge+Grandfather+Mountain+NC">Mile High Swinging Bridge</a></b> — Grandfather Mountain, Linville
+<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Mile+High+Swinging+Bridge+Grandfather+Mountain+NC">Mile High Swinging Bridge</a></b> — Grandfather Mountain, Linville
 <ul>
 <li><b>Best for:</b> Viewpoint / Sunset over the Blue Ridge from a mile-high bridge — Mile High Swinging Bridge on Grandfather Mountain — possibly the most breathtaking sunset spot in North Carolina: a 228-foot suspension bridge at 5,280 feet above sea level with panoramic views of the Blue Ridge Mountains. Cloud inversions can create a magical sea-of-clouds effect, but they aren&#x27;t guaranteed — check the weather and mountain conditions before visiting.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/mile-high-swinging-bridge">Trail page</a></li>
@@ -2725,7 +2970,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Great Smoky Mountains National Park</h4>
 <h5>Sunset</h5>
 <ul>
-<li><b>71. <a href="https://www.google.com/maps/search/?api=1&query=Charles+A.+Webb+Overlook+Great+Smoky+Mountains+National+Park+NC">Charles A. Webb Overlook</a></b> — Great Smoky Mountains National Park, Cherokee
+<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Charles+A.+Webb+Overlook+Great+Smoky+Mountains+National+Park+NC">Charles A. Webb Overlook</a></b> — Great Smoky Mountains National Park, Cherokee
 <ul>
 <li><b>Best for:</b> Sunset / Favorite Smokies sunset overlook — layered ridges to Kuwohi — Kelley &amp; Carl&#x27;s favorite sunset overlook in Great Smoky Mountains National Park: the Charles A. Webb Overlook on Newfound Gap Road — &#x27;we love the mountain layers here&#x27;; peak fall colors usually come mid-to-late October.</li>
 <li>Coordinates from the recorded place point for the overlook on US-441.</li>
@@ -2740,7 +2985,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>72. <a href="https://www.google.com/maps/search/?api=1&query=Deep Creek Valley Overlook, Great Smoky Mountains National Park, Bryson City, North Carolina">Deep Creek Valley Overlook</a></b> — Great Smoky Mountains National Park, Bryson City
+<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Deep Creek Valley Overlook, Great Smoky Mountains National Park, Bryson City, North Carolina">Deep Creek Valley Overlook</a></b> — Great Smoky Mountains National Park, Bryson City
 <ul>
 <li><b>Best for:</b> Viewpoint / Their chosen Smokies sunset overlook — Their sunset pick on the Smokies bucket list: Deep Creek Valley Overlook on Newfound Gap Road (US-441), about 14 miles north of the Oconaluftee Visitor Center on the North Carolina side.</li>
 <li>Coordinates: place record for Deep Creek Valley Overlook, Swain County (Mapcarta/OSM point agrees).</li>
@@ -2755,7 +3000,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Jockey&#x27;s Ridge State Park</h4>
 <h5>Sand dunes</h5>
 <ul>
-<li><b>73. <a href="https://www.google.com/maps/search/?api=1&query=Jockey&#x27;s Ridge State Park, Jockey&#x27;s Ridge State Park, Nags Head, North Carolina">Jockey&#x27;s Ridge State Park</a></b> — Jockey&#x27;s Ridge State Park, Nags Head
+<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Jockey&#x27;s Ridge State Park, Jockey&#x27;s Ridge State Park, Nags Head, North Carolina">Jockey&#x27;s Ridge State Park</a></b> — Jockey&#x27;s Ridge State Park, Nags Head
 <ul>
 <li><b>Best for:</b> Sand dunes / Sunset over the tallest living dunes on the East Coast — The Friday sunset stop in their Outer Banks weekend guide: Jockey&#x27;s Ridge, home to the tallest living sand dunes on the US East Coast, in Nags Head.</li>
 <li>Coordinates: Wikipedia (park).</li>
@@ -2765,6 +3010,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DKkMIoPMfRh/">The ultimate Outer Banks weekend guide</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/C6ycjjOO73-/">Jockey&#x27;s Ridge State Park — ultimate Outer Banks sunset</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C7J4uT8uiJP/">The ultimate Outer Banks weekend itinerary</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
@@ -2772,7 +3018,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Linville Falls</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>74. <a href="https://www.google.com/maps/search/?api=1&query=Linville+Falls+NC">Linville Falls</a></b> — Linville Falls, Linville
+<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Linville+Falls+NC">Linville Falls</a></b> — Linville Falls, Linville
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #8 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/linville-falls-trail">Trail page</a></li>
@@ -2788,7 +3034,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Looking Glass Falls (Pisgah National Forest)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>75. <a href="https://www.google.com/maps/search/?api=1&query=Looking+Glass+Falls+NC">Looking Glass Falls</a></b> — Looking Glass Falls (Pisgah National Forest), Brevard
+<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Looking+Glass+Falls+NC">Looking Glass Falls</a></b> — Looking Glass Falls (Pisgah National Forest), Brevard
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #11 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/looking-glass-waterfalls">Trail page</a></li>
@@ -2804,7 +3050,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mount Mitchell State Park</h4>
 <h5>Summit · Highest peak in the eastern US (6,684 ft)</h5>
 <ul>
-<li><b>76. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Mitchell+State+Park+NC">Mount Mitchell</a></b> — Mount Mitchell State Park, Burnsville
+<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Mitchell+State+Park+NC">Mount Mitchell</a></b> — Mount Mitchell State Park, Burnsville
 <ul>
 <li><b>Best for:</b> Summit · Highest peak in the eastern US (6,684 ft) — At 6,684 feet, Mount Mitchell is the highest peak in the eastern United States — the highest point east of the Mississippi. The reel puts it on the North Carolina bucket list for the sweeping Blue Ridge Mountain views that make the drive up (off the Blue Ridge Parkway, near Asheville) worth it.</li>
 <li>Pin is the summit (Nominatim peak point).</li>
@@ -2819,7 +3065,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>North Carolina Aquarium on Roanoke Island</h4>
 <h5>Aquarium</h5>
 <ul>
-<li><b>77. <a href="https://www.google.com/maps/search/?api=1&query=North Carolina Aquarium on Roanoke Island, North Carolina Aquarium on Roanoke Island, Manteo, North Carolina">North Carolina Aquarium on Roanoke Island</a></b> — North Carolina Aquarium on Roanoke Island, Manteo
+<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=North Carolina Aquarium on Roanoke Island, North Carolina Aquarium on Roanoke Island, Manteo, North Carolina">North Carolina Aquarium on Roanoke Island</a></b> — North Carolina Aquarium on Roanoke Island, Manteo
 <ul>
 <li><b>Best for:</b> Aquarium / Sharks, sea jellies and sea turtle rescue — Kelley &amp; Carl&#x27;s Roanoke Island pick: sharks in the ‘Graveyard of the Atlantic’, the Sea Turtle Assistance and Rehabilitation (STAR) Center, ethereal sea jellies, and river, wetland and ocean ecosystems — an AZA-accredited aquarium.</li>
 <li>Coordinates: the aquarium&#x27;s own place record, 374 Airport Rd, Manteo, NC (35.917793, -75.704222).</li>
@@ -2834,7 +3080,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Pea Island</h4>
 <h5>Landmark</h5>
 <ul>
-<li><b>78. <a href="https://www.google.com/maps/search/?api=1&query=Oregon Inlet Life Saving Station, Pea Island, Rodanthe, North Carolina">Oregon Inlet Life Saving Station</a></b> — Pea Island, Rodanthe
+<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Oregon Inlet Life Saving Station, Pea Island, Rodanthe, North Carolina">Oregon Inlet Life Saving Station</a></b> — Pea Island, Rodanthe
 <ul>
 <li><b>Best for:</b> Landmark / Historic station and peaceful sunset spot — Their &#x27;absolute favorite destination for a peaceful sunset&#x27; in the Outer Banks — the historic life-saving station at Oregon Inlet, with incredible coastal views and aesthetic sand dunes; &#x27;a true hidden gem&#x27;, a little further south than the most crowded parts of the OBX. The same carousel frames the Cape Hatteras Lighthouse at dusk.</li>
 <li>Coordinates: Wikipedia (Oregon Inlet Station, National Register listing).</li>
@@ -2843,6 +3089,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/p/C7CkOxOxKp_/">Oregon Inlet Life Saving Station — Outer Banks hidden gem</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C7J4uT8uiJP/">The ultimate Outer Banks weekend itinerary</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
@@ -2850,7 +3097,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Pea Island National Wildlife Refuge</h4>
 <h5>Wildlife refuge</h5>
 <ul>
-<li><b>79. <a href="https://www.google.com/maps/search/?api=1&query=Pea Island National Wildlife Refuge, Pea Island National Wildlife Refuge, Rodanthe, North Carolina">Pea Island National Wildlife Refuge</a></b> — Pea Island National Wildlife Refuge, Rodanthe
+<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Pea Island National Wildlife Refuge, Pea Island National Wildlife Refuge, Rodanthe, North Carolina">Pea Island National Wildlife Refuge</a></b> — Pea Island National Wildlife Refuge, Rodanthe
 <ul>
 <li><b>Best for:</b> Wildlife refuge / Birding and quiet beaches on Hatteras Island — Slides 4–5 of their Outer Banks weekend-moments post: the refuge&#x27;s marshes and ponds on Hatteras Island, one stop on a spring weekend trip that also took in the Nags Head beach and the Wright Brothers National Memorial.</li>
 <li>Coordinates: US Fish &amp; Wildlife Service&#x27;s published exact location for the refuge visitor center, 14500 NC Hwy 12, Rodanthe.</li>
@@ -2867,7 +3114,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Upper Whitewater Falls</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>80. <a href="https://www.google.com/maps/search/?api=1&query=Upper+Whitewater+Falls+NC">Upper Whitewater Falls</a></b> — Upper Whitewater Falls, Sapphire
+<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Upper+Whitewater+Falls+NC">Upper Whitewater Falls</a></b> — Upper Whitewater Falls, Sapphire
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #5 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/north-carolina/upper-whitewater-falls-trail--2">Trail page</a></li>
@@ -2881,10 +3128,25 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Wilmington Riverwalk</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Wilmington Riverwalk, Wilmington Riverwalk, Wilmington, North Carolina">Wilmington Riverwalk</a></b> — Wilmington Riverwalk, Wilmington
+<ul>
+<li><b>Best for:</b> Road trip / Wilmington must-see — A Wilmington must-see: the Riverwalk along the Cape Fear River.</li>
+<li>Coordinates: Places exact location, Wilmington Downtown Riverwalk (34.23522, -77.949973).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Wright Brothers National Memorial</h4>
 <h5>Historic site</h5>
 <ul>
-<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Wright Brothers National Memorial, Wright Brothers National Memorial, Kill Devil Hills, North Carolina">Wright Brothers National Memorial</a></b> — Wright Brothers National Memorial, Kill Devil Hills
+<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=Wright Brothers National Memorial, Wright Brothers National Memorial, Kill Devil Hills, North Carolina">Wright Brothers National Memorial</a></b> — Wright Brothers National Memorial, Kill Devil Hills
 <ul>
 <li><b>Best for:</b> Historic site / First powered flight memorial — The Sunday stop in their Outer Banks weekend guide: the Wright Brothers National Memorial in Kill Devil Hills, where the first successful airplane flight happened in 1903.</li>
 <li>Coordinates: NPS visitor center (NPS directions page).</li>
@@ -2894,17 +3156,18 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DKkMIoPMfRh/">The ultimate Outer Banks weekend guide</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/C6tYL9-MyCf/">Outer Banks weekend moments</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C7J4uT8uiJP/">The ultimate Outer Banks weekend itinerary</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
 </ul>
 </details>
 
-<details><summary><b>South Carolina</b> — 16 places</summary>
+<details><summary><b>South Carolina</b> — 18 places</summary>
 <h4>Angel Oak Park</h4>
 <h5>Landmark tree</h5>
 <ul>
-<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Angel Oak Tree, Angel Oak Park, Johns Island, South Carolina">Angel Oak Tree</a></b> — Angel Oak Park, Johns Island
+<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Angel Oak Tree, Angel Oak Park, Johns Island, South Carolina">Angel Oak Tree</a></b> — Angel Oak Park, Johns Island
 <ul>
 <li><b>Best for:</b> Landmark tree / A 400+ year old Southern live oak — On their Charleston must-sees list: the Angel Oak, a Southern live oak estimated at 400–500 years old in Angel Oak Park on Johns Island — 65 feet tall with a canopy spreading some 17,000 square feet.</li>
 <li>Coordinates: AroundUS (OpenStreetMap), 3688 Angel Oak Rd, Johns Island.</li>
@@ -2919,7 +3182,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bald Rock Heritage Preserve</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Bald Rock Heritage Preserve, Bald Rock Heritage Preserve, Cleveland, South Carolina">Bald Rock Heritage Preserve</a></b> — Bald Rock Heritage Preserve, Cleveland
+<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=Bald Rock Heritage Preserve, Bald Rock Heritage Preserve, Cleveland, South Carolina">Bald Rock Heritage Preserve</a></b> — Bald Rock Heritage Preserve, Cleveland
 <ul>
 <li><b>Best for:</b> Viewpoint / Granite dome overlook on US 276 — Paired with Caesars Head on their list: &#x27;the overlooks at Caesars Head State Park and Bald Rock Heritage Preserve&#x27; — a smooth granite outcrop right on US 276 with a panoramic view toward Table Rock.</li>
 <li>Coordinates: SC DNR place record for Bald Rock Heritage Preserve, US 276, Cleveland.</li>
@@ -2935,7 +3198,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Boone Hall Plantation &amp; Gardens</h4>
 <h5>Historic site</h5>
 <ul>
-<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Boone Hall Plantation &amp; Gardens, Boone Hall Plantation &amp; Gardens, Mount Pleasant, South Carolina">Boone Hall Plantation &amp; Gardens</a></b> — Boone Hall Plantation &amp; Gardens, Mount Pleasant
+<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=Boone Hall Plantation &amp; Gardens, Boone Hall Plantation &amp; Gardens, Mount Pleasant, South Carolina">Boone Hall Plantation &amp; Gardens</a></b> — Boone Hall Plantation &amp; Gardens, Mount Pleasant
 <ul>
 <li><b>Best for:</b> Historic site / Plantation house, gardens and oak allée — On their Charleston must-sees list: &#x27;Boone Hall Plantation &amp; Gardens&#x27; in Mount Pleasant — the historic plantation famous for its Avenue of Oaks, on their list of the historical beauty everybody should experience in Charleston at least once.</li>
 <li>Coordinates: Wikipedia (National Register listing), 1235 Long Point Rd, Mount Pleasant.</li>
@@ -2950,7 +3213,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Caesars Head State Park</h4>
 <h5>State Park</h5>
 <ul>
-<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Caesars Head State Park, Caesars Head State Park, Cleveland, South Carolina">Caesars Head State Park</a></b> — Caesars Head State Park, Cleveland
+<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Caesars Head State Park, Caesars Head State Park, Cleveland, South Carolina">Caesars Head State Park</a></b> — Caesars Head State Park, Cleveland
 <ul>
 <li><b>Best for:</b> State Park / Escarpment overlooks on their SC mountain bucket list — &#x27;Check out the overlooks at Caesars Head State Park and Bald Rock Heritage Preserve&#x27; — the park&#x27;s main overlook sits on the Blue Ridge Escarpment at 3,215 feet off Geer Highway (US 276), with Raven Cliff Falls inside the same park.</li>
 <li>Coordinates: Caesar&#x27;s Head Overlook place record, 8155 Geer Hwy, Cleveland.</li>
@@ -2965,7 +3228,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Raven Cliff Falls, Caesars Head State Park, Cleveland, South Carolina">Raven Cliff Falls</a></b> — Caesars Head State Park, Cleveland
+<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Raven Cliff Falls, Caesars Head State Park, Cleveland, South Carolina">Raven Cliff Falls</a></b> — Caesars Head State Park, Cleveland
 <ul>
 <li><b>Best for:</b> Waterfall / The falls pick on their SC mountain bucket list — Their waterfall choice on the South Carolina mountain bucket list (&#x27;we chose Raven Cliff Falls, but there are others to choose from including Pinnacle Mountain Falls, Lee Falls, Issaqueena Falls, Yellow Branch Falls, etc.&#x27;) — South Carolina&#x27;s tallest waterfall, about 420 feet on Matthews Creek in Caesars Head State Park.</li>
 <li>Coordinates: waterfallhikes.com trail record for Raven Cliff Falls, Caesars Head State Park.</li>
@@ -2980,7 +3243,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Campbell&#x27;s Covered Bridge</h4>
 <h5>Landmark</h5>
 <ul>
-<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Campbell&#x27;s Covered Bridge, Campbell&#x27;s Covered Bridge, Landrum, South Carolina">Campbell&#x27;s Covered Bridge</a></b> — Campbell&#x27;s Covered Bridge, Landrum
+<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=Campbell&#x27;s Covered Bridge, Campbell&#x27;s Covered Bridge, Landrum, South Carolina">Campbell&#x27;s Covered Bridge</a></b> — Campbell&#x27;s Covered Bridge, Landrum
 <ul>
 <li><b>Best for:</b> Landmark / South Carolina&#x27;s only remaining covered bridge — First item on their South Carolina mountain bucket list: &#x27;Walk across the only covered bridge in South Carolina (Campbell&#x27;s Covered Bridge)&#x27; — the 1909 covered bridge in Landrum, the last one remaining in the state.</li>
 <li>Coordinates: Wikipedia (National Register listing), 171 Campbell Covered Bridge Rd, Landrum.</li>
@@ -2992,10 +3255,25 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>Charleston City Market</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=Charleston City Market, Charleston City Market, Charleston, South Carolina">Charleston City Market</a></b> — Charleston City Market, Charleston
+<ul>
+<li><b>Best for:</b> Road trip / Charleston must-see — A Charleston must-see: the Charleston City Market.</li>
+<li>Coordinates: Places exact location, Charleston City Market, 188 Meeting St (32.780762, -79.930142).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>Congaree National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Boardwalk+Loop+Congaree+National+Park+SC">Boardwalk Loop</a></b> — Congaree National Park, Hopkins
+<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=Boardwalk+Loop+Congaree+National+Park+SC">Boardwalk Loop</a></b> — Congaree National Park, Hopkins
 <ul>
 <li><b>Best for:</b> Hike / Giant trees · Elevated boardwalk through towering floodplain forest — Ranked #6 of the carousel&#x27;s 10 hikes among giant trees: explore towering floodplain forest on a 2.6-mile boardwalk in Congaree National Park, South Carolina. (Kelley &amp; Carl&#x27;s National Park Checklist lists the same Boardwalk Loop: 2.3 miles, 15 ft gain, rated easy.)</li>
 <li>Pin is the NPS-published Harry Hampton Visitor Center point — the Boardwalk Loop starts at the visitor center.</li>
@@ -3016,7 +3294,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Weston+Lake+Loop+Trail+Congaree+National+Park+SC">Weston Lake Loop Trail</a></b> — Congaree National Park, Hopkins
+<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Weston+Lake+Loop+Trail+Congaree+National+Park+SC">Weston Lake Loop Trail</a></b> — Congaree National Park, Hopkins
 <ul>
 <li><b>Best for:</b> Hiking / Boardwalk and oxbow-lake loop — In their Congaree mini guide, Kelley &amp; Carl recommend walking the Boardwalk Trail and the Weston Lake Loop for the most immersive experience of the park&#x27;s old-growth bottomland forest.</li>
 <li>Pin is at Weston Lake, the oxbow lake the loop circles.</li>
@@ -3032,7 +3310,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>National park</h5>
 <ul>
-<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Congaree+National+Park+Congaree+National+Park+SC">Congaree National Park</a></b> — Congaree National Park, Hopkins
+<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Congaree+National+Park+Congaree+National+Park+SC">Congaree National Park</a></b> — Congaree National Park, Hopkins
 <ul>
 <li><b>Best for:</b> National park / Old-growth bottomland hardwood floodplain forest — Day 9 of Kelley &amp; Carl&#x27;s 9-day East Coast fall road trip: the Boardwalk Loop (separate pin) and canoeing South Cedar Creek. Congaree is also on their list of parks you can see in one day.</li>
 <li>Pin is the NPS-published Harry Hampton Visitor Center point — the same point as the Boardwalk Loop trailhead pin.</li>
@@ -3053,6 +3331,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -3060,7 +3340,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cypress Gardens</h4>
 <h5>Gardens</h5>
 <ul>
-<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Cypress Gardens, Cypress Gardens, Moncks Corner, South Carolina">Cypress Gardens</a></b> — Cypress Gardens, Moncks Corner
+<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Cypress Gardens, Cypress Gardens, Moncks Corner, South Carolina">Cypress Gardens</a></b> — Cypress Gardens, Moncks Corner
 <ul>
 <li><b>Best for:</b> Gardens / Blackwater cypress swamp preserve — The final item on their Charleston must-sees list: Cypress Gardens, the 170-acre preserve in Moncks Corner built around a blackwater cypress swamp (the rowboat setting from The Notebook) — part of why they call Charleston the most beautiful city in the South they&#x27;ve visited.</li>
 <li>Coordinates: Wikipedia, 3030 Cypress Gardens Rd, Moncks Corner.</li>
@@ -3075,7 +3355,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Devils Fork State Park</h4>
 <h5>State Park</h5>
 <ul>
-<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=Devils Fork State Park, Devils Fork State Park, Salem, South Carolina">Devils Fork State Park</a></b> — Devils Fork State Park, Salem
+<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Devils Fork State Park, Devils Fork State Park, Salem, South Carolina">Devils Fork State Park</a></b> — Devils Fork State Park, Salem
 <ul>
 <li><b>Best for:</b> State Park / Lake Jocassee kayaking — The other kayaking option on their South Carolina mountain bucket list: &#x27;Kayak on a lake (Table Rock State Park, Devils Fork State Park)&#x27; — Devils Fork is the state park on Lake Jocassee, the clear mountain lake fed by waterfall streams.</li>
 <li>Coordinates: SC State Parks place record, 161 Holcombe Cir, Salem (Lake Jocassee).</li>
@@ -3090,7 +3370,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Joe Riley Waterfront Park</h4>
 <h5>Landmark</h5>
 <ul>
-<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Pineapple Fountain, Joe Riley Waterfront Park, Charleston, South Carolina">Pineapple Fountain</a></b> — Joe Riley Waterfront Park, Charleston
+<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Pineapple Fountain, Joe Riley Waterfront Park, Charleston, South Carolina">Pineapple Fountain</a></b> — Joe Riley Waterfront Park, Charleston
 <ul>
 <li><b>Best for:</b> Landmark / Sunrise stop in Joe Riley Waterfront Park — First item on their Charleston must-sees list: &#x27;Joe Riley Waterfront Park &amp; Pineapple Fountain at sunrise&#x27; — the pineapple-shaped fountain (a symbol of Southern hospitality) in the Cooper River waterfront park, on a list they call must-sees in &#x27;the most beautiful city in the South that we&#x27;ve been to&#x27;.</li>
 <li>Coordinates: Mapcarta (OpenStreetMap) for the Pineapple Fountain.</li>
@@ -3098,6 +3378,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/C8R9Mmcs_bo/">Charleston must-sees — the perfect weekend getaway</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
@@ -3105,7 +3386,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Rainbow Row</h4>
 <h5>Historic street</h5>
 <ul>
-<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Row, Rainbow Row, Charleston, South Carolina">Rainbow Row</a></b> — Rainbow Row, Charleston
+<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Row, Rainbow Row, Charleston, South Carolina">Rainbow Row</a></b> — Rainbow Row, Charleston
 <ul>
 <li><b>Best for:</b> Historic street / Charleston&#x27;s pastel Georgian row houses — On their Charleston must-sees list: Rainbow Row, the thirteen pastel-painted Georgian row houses on East Bay Street — one of the stops that make Charleston &#x27;full of historical beauty that everybody should experience at least once in their lives&#x27;.</li>
 <li>Coordinates: Mapcarta (OpenStreetMap), 79–107 East Bay St.</li>
@@ -3113,6 +3394,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/C8R9Mmcs_bo/">Charleston must-sees — the perfect weekend getaway</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
@@ -3120,7 +3402,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Sassafras Mountain</h4>
 <h5>Summit</h5>
 <ul>
-<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Sassafras Mountain, Sassafras Mountain, Sunset, South Carolina">Sassafras Mountain</a></b> — Sassafras Mountain, Sunset
+<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Sassafras Mountain, Sassafras Mountain, Sunset, South Carolina">Sassafras Mountain</a></b> — Sassafras Mountain, Sunset
 <ul>
 <li><b>Best for:</b> Summit / Sunset at South Carolina&#x27;s highest point — The finale of their South Carolina mountain bucket list: &#x27;Chase a sunset at the highest point in South Carolina (Sassafras&#x27;s Mountain)&#x27; — 3,554 feet, with an observation tower on the summit straddling the NC line.</li>
 <li>Coordinates: Mapcarta (OpenStreetMap); F. Van Clayton Memorial Hwy, Sunset, SC 29685.</li>
@@ -3136,7 +3418,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Table Rock State Park</h4>
 <h5>State Park</h5>
 <ul>
-<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Table Rock State Park, Table Rock State Park, Pickens, South Carolina">Table Rock State Park</a></b> — Table Rock State Park, Pickens
+<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Table Rock State Park, Table Rock State Park, Pickens, South Carolina">Table Rock State Park</a></b> — Table Rock State Park, Pickens
 <ul>
 <li><b>Best for:</b> State Park / Kayaking lake on their SC mountain bucket list — &#x27;Kayak on a lake (Table Rock State Park, Devils Fork State Park)&#x27; — the park at the edge of the Blue Ridge Escarpment, its lakes sitting below Table Rock and Pinnacle Mountain.</li>
 <li>Coordinates: published park GPS for 158 Ellison Ln, Pickens (park entrance / Lake Oolenoy area).</li>
@@ -3149,10 +3431,25 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h4>The Battery</h4>
+<h5>Road trip</h5>
+<ul>
+<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=The Battery, The Battery, Charleston, South Carolina">The Battery</a></b> — The Battery, Charleston
+<ul>
+<li><b>Best for:</b> Road trip / Charleston must-see — A Charleston must-see: The Battery, the fortified seawall and promenade at the peninsula tip.</li>
+<li>Coordinates: Places exact location, The Battery, Charleston (32.769207, -79.929063).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/Dhdiqu3Pxq4/">The most epic Southeast USA road trip</a> by @kelleyandcarlsadventures</li>
+</ul>
+</details>
+</li>
+</ul>
 <h4>White Point Garden</h4>
 <h5>Park</h5>
 <ul>
-<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=White Point Garden, White Point Garden, Charleston, South Carolina">White Point Garden</a></b> — White Point Garden, Charleston
+<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=White Point Garden, White Point Garden, Charleston, South Carolina">White Point Garden</a></b> — White Point Garden, Charleston
 <ul>
 <li><b>Best for:</b> Park / Live-oak canopy at the Battery — Their downtown Charleston find: beautiful live oaks fill this 5.7-acre waterfront park at the tip of the peninsula — &#x27;Did you know that you can find beautiful oak trees in downtown Charleston?&#x27; — shared as proof the East Coast&#x27;s natural beauty shouldn&#x27;t be underestimated.</li>
 <li>Coordinates: Mapcarta (OpenStreetMap) for White Point Garden, 2 Murray Blvd, Charleston.</li>
@@ -3171,7 +3468,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Burgess Falls State Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Burgess+Falls+TN">Burgess Falls</a></b> — Burgess Falls State Park, Sparta
+<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Burgess+Falls+TN">Burgess Falls</a></b> — Burgess Falls State Park, Sparta
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #10 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/burgess-falls-trail">Trail page</a></li>
@@ -3190,7 +3487,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cummins Falls State Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=Cummins+Falls+TN">Cummins Falls</a></b> — Cummins Falls State Park, Cookeville
+<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Cummins+Falls+TN">Cummins Falls</a></b> — Cummins Falls State Park, Cookeville
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #20 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/cummins-falls-base-route-via-falls-overlook-trail-and-blackburn-fork">Trail page</a></li>
@@ -3207,7 +3504,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Fall Creek Falls State Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=Fall Creek Falls, Fall Creek Falls State Park, Spencer, Tennessee">Fall Creek Falls</a></b> — Fall Creek Falls State Park, Spencer
+<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Fall Creek Falls, Fall Creek Falls State Park, Spencer, Tennessee">Fall Creek Falls</a></b> — Fall Creek Falls State Park, Spencer
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #4: the 256-foot plunge waterfall — the highest free-fall waterfall east of the Mississippi — reached by a 0.8-mile trail down to its plunge pool in Fall Creek Falls State Park.</li>
 <li>Coordinates: Wikipedia/USGS, Fall Creek Falls (35.66611, -85.35583).</li>
@@ -3224,7 +3521,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Great Smoky Mountains National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Mt.+Le+Conte+Great+Smoky+Mountains+National+Park+TN">Mt. Le Conte</a></b> — Great Smoky Mountains National Park, Great Smoky Mountains National Park
+<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Mt.+Le+Conte+Great+Smoky+Mountains+National+Park+TN">Mt. Le Conte</a></b> — Great Smoky Mountains National Park, Great Smoky Mountains National Park
 <ul>
 <li><b>Best for:</b> Hike / Summit — Caption names Mt Le Conte, Great Smoky Mountains National Park. No media narrative was stored for this post (media-understanding and the zeitgeist fallback both came back empty), so this is based on the caption and tagged location only.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/mount-leconte-via-trillium-gap">Trail page</a></li>
@@ -3241,7 +3538,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Roaring Fork Motor Nature Trail, Great Smoky Mountains National Park, Gatlinburg, Tennessee">Roaring Fork Motor Nature Trail</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Roaring Fork Motor Nature Trail, Great Smoky Mountains National Park, Gatlinburg, Tennessee">Roaring Fork Motor Nature Trail</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Scenic drive / Their alternative Smokies drive on the bucket list — On their Smokies bucket list as the alternative scenic drive to Cades Cove: the Roaring Fork Motor Nature Trail — a 5.5-mile one-way loop out of Gatlinburg past rushing streams, old-growth forest and preserved log cabins and mills.</li>
 <li>Coordinates: NPS place record for the trail entrance, 117 Airport Rd, Gatlinburg.</li>
@@ -3255,7 +3552,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Summit</h5>
 <ul>
-<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=Clingmans Dome (Kuwohi), Great Smoky Mountains National Park, Gatlinburg, Tennessee">Clingmans Dome (Kuwohi)</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Clingmans Dome (Kuwohi), Great Smoky Mountains National Park, Gatlinburg, Tennessee">Clingmans Dome (Kuwohi)</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Summit / Highest point in Tennessee — 1.3-mile paved tower trail — &#x27;Another must do in Great Smoky Mountains National Park is Clingmans Dome. You can get amazing views just steps from the parking lot. But we think it is worth going on the out and back 1.3 mile trail. Be warned, although the trail is paved, it is entirely uphill &amp; rather steep on the way to the tower from the parking lot. At 6,643 feet, Clingmans Dome is the highest point in Tennessee. It&#x27;s supposedly a beautiful place for sunrise or sunset too.&#x27; Their fall Sunday-afternoon warning: expect to wait about an hour for a parking space — &#x27;we are so glad we were patient&#x27;.</li>
 <li>Coordinates: Wikipedia (Kuwohi / Clingmans Dome), 6,643 ft.</li>
@@ -3270,7 +3567,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunrise</h5>
 <ul>
-<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=Alum+Cave+Trail+Great+Smoky+Mountains+National+Park+TN">Alum Cave Trail</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Alum+Cave+Trail+Great+Smoky+Mountains+National+Park+TN">Alum Cave Trail</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Sunrise — Ranked #4 for sunrise in the reel. Layered forested ridges illuminated by soft sunrise light.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/alum-cave-trail-to-mount-leconte">Trail page</a></li>
@@ -3297,7 +3594,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunset</h5>
 <ul>
-<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=Kuwohi+Great+Smoky+Mountains+National+Park+TN">Kuwohi</a></b> — Great Smoky Mountains National Park, Newfound Gap area
+<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Kuwohi+Great+Smoky+Mountains+National+Park+TN">Kuwohi</a></b> — Great Smoky Mountains National Park, Newfound Gap area
 <ul>
 <li><b>Best for:</b> Sunset / View — Caption names Kuwohi in Great Smoky Mountains National Park at sunset. He says he does not like crowds but this view was worth it, with panoramic blue mountain ranges under an orange and pink sky from a busy viewpoint.</li>
 <li>The summit straddles the Tennessee/North Carolina line in the Smokies; it is listed under Tennessee, as in the source post.</li>
@@ -3312,7 +3609,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Top national park (East)</h5>
 <ul>
-<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Great+Smoky+Mountains+National+Park+TN">Great Smoky Mountains National Park</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Great+Smoky+Mountains+National+Park+TN">Great Smoky Mountains National Park</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Top national park (East) — Ranked #1 in the East, praised for its popularity and scenery, with layered mountain ranges, a large waterfall, misty peaks and a black bear in a stream.</li>
 </ul>
@@ -3339,13 +3636,17 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-6cXSS2Lh/">What are your favorite waterfalls?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>View</h5>
 <ul>
-<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Cades+Cove+Great+Smoky+Mountains+National+Park+TN">Cades Cove</a></b> — Great Smoky Mountains National Park, Townsend
+<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Cades+Cove+Great+Smoky+Mountains+National+Park+TN">Cades Cove</a></b> — Great Smoky Mountains National Park, Townsend
 <ul>
 <li><b>Best for:</b> View / Scenic valley — On-screen text and caption name Cades Cove in Great Smoky Mountains National Park. The video glides over the cove&#x27;s open fields and wooden fences toward forested, cloud-shrouded mountains in a quiet, overcast scene.</li>
 </ul>
@@ -3357,10 +3658,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DMS3zlXs-_H/">Bucket list USA roads, part 3</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/CzWoUTNuHpC/">National Park #9 — Great Smoky Mountains &amp; Cades Cove</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Cz4HU6UuYuu/">Great Smoky Mountains bucket list</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Cammerer+Fire+Tower+Great+Smoky+Mountains+National+Park+TN">Mount Cammerer Fire Tower</a></b> — Great Smoky Mountains National Park, Great Smoky Mountains National Park
+<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Cammerer+Fire+Tower+Great+Smoky+Mountains+National+Park+TN">Mount Cammerer Fire Tower</a></b> — Great Smoky Mountains National Park, Great Smoky Mountains National Park
 <ul>
 <li><b>Best for:</b> View — Captioned &#x27;Double rainbow at Mount Cammerer fire tower in Great Smoky Mountain National Park.&#x27; No media narrative was stored for this post (media-understanding and the zeitgeist fallback both came back empty), so this is based on the caption and tagged location only.</li>
 </ul>
@@ -3370,7 +3672,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Myrtle+Point+Great+Smoky+Mountains+National+Park+TN">Myrtle Point</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Myrtle+Point+Great+Smoky+Mountains+National+Park+TN">Myrtle Point</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> View — Caption names Myrtle Point, and he identifies it in the video as one of his favorite viewpoints in Great Smoky Mountains National Park, with layers of forest-covered ridges fading into blue haze.</li>
 </ul>
@@ -3381,13 +3683,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DdXrKx6hZ67/">Scenic viewpoint — Myrtle Point</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DdPLIjdCanm/">Some of the hardest US National Park day hikes</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DZsdaH1Fpqy/">The toughest climbs can be worth it — hardest hikes</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Morton Overlook (Ben Morton Overlook), Great Smoky Mountains National Park, Gatlinburg, Tennessee">Morton Overlook (Ben Morton Overlook)</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Morton Overlook (Ben Morton Overlook), Great Smoky Mountains National Park, Gatlinburg, Tennessee">Morton Overlook (Ben Morton Overlook)</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Viewpoint / Their alternate west-facing sunset spot — One of their two alternate sunset spots on the Smokies bucket list: Morton Overlook on Newfound Gap Road just north of Newfound Gap (mile 14.06, elevation 4,826 ft) — a west-facing pull-off made for sunset over the ridges.</li>
 <li>Coordinates: place record for Morton Overlook, US-441, Great Smoky Mountains National Park.</li>
@@ -3398,7 +3701,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Newfound Gap, Great Smoky Mountains National Park, Gatlinburg, Tennessee">Newfound Gap</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Newfound Gap, Great Smoky Mountains National Park, Gatlinburg, Tennessee">Newfound Gap</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Viewpoint / The 5,048-ft gap on the TN–NC line — The other alternate sunset spot on their Smokies bucket list: Newfound Gap — at 5,048 feet the lowest drivable pass over the Smokies, straddling the Tennessee–North Carolina state line at the Rockefeller Memorial.</li>
 <li>Coordinates: Wikipedia (Newfound Gap), elevation 5,048 ft.</li>
@@ -3412,7 +3715,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Abrams+Falls+TN">Abrams Falls</a></b> — Great Smoky Mountains National Park, Townsend
+<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=Abrams+Falls+TN">Abrams Falls</a></b> — Great Smoky Mountains National Park, Townsend
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #38 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/abrams-falls-trail">Trail page</a></li>
@@ -3425,7 +3728,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Grotto+Falls+Gatlinburg+TN">Grotto Falls</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=Grotto+Falls+Gatlinburg+TN">Grotto Falls</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #31 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/grotto-falls-trail">Trail page</a></li>
@@ -3437,7 +3740,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=Laurel Falls, Great Smoky Mountains National Park, Gatlinburg, Tennessee">Laurel Falls</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=Laurel Falls, Great Smoky Mountains National Park, Gatlinburg, Tennessee">Laurel Falls</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Waterfall / Paved trail — One of Amory&#x27;s Great Smoky Mountains waterfalls in his #5 national park for waterfalls.</li>
 <li>Coordinates: NPS place record, Laurel Falls (35.677465, -83.593154).</li>
@@ -3448,7 +3751,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow+Falls+Gatlinburg+TN">Rainbow Falls (Smokies)</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow+Falls+Gatlinburg+TN">Rainbow Falls (Smokies)</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #23 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/rainbow-falls-trail">Trail page</a></li>
@@ -3461,7 +3764,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Ramsey+Cascades+Great+Smoky+Mountains+National+Park+TN">Ramsey Cascades</a></b> — Great Smoky Mountains National Park, Gatlinburg
+<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Ramsey+Cascades+Great+Smoky+Mountains+National+Park+TN">Ramsey Cascades</a></b> — Great Smoky Mountains National Park, Gatlinburg
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #5 waterfall, shown as water flowing over dark rocks in the forest in the Smokies.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/ramsey-cascades-trail">Trail page</a></li>
@@ -3473,7 +3776,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Spruce+Flats+Falls+Great+Smoky+Mountains+National+Park+Tennessee">Spruce Flats Falls</a></b> — Great Smoky Mountains National Park, Townsend
+<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Spruce+Flats+Falls+Great+Smoky+Mountains+National+Park+Tennessee">Spruce Flats Falls</a></b> — Great Smoky Mountains National Park, Townsend
 <ul>
 <li><b>Best for:</b> Waterfall / Hidden Smokies hike — A quieter Smokies waterfall — a four-tier cascade with a 30-foot main drop in a lush forest hollow near Tremont, reached by a short, steep, rocky 1.7-mile out-and-back.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/spruce-flats-falls-trail">Trail page</a></li>
@@ -3489,7 +3792,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Lookout Mountain</h4>
 <h5>Sunset</h5>
 <ul>
-<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Sunset+Rock+Lookout+Mountain+TN">Sunset Rock</a></b> — Lookout Mountain, Lookout Mountain
+<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Sunset+Rock+Lookout+Mountain+TN">Sunset Rock</a></b> — Lookout Mountain, Lookout Mountain
 <ul>
 <li><b>Best for:</b> Sunset / View — Caption names Sunset Rock, Chattanooga, TN, tagged #sunset and #mountains; the tagged location is Sunset Rock. No media narrative was stored for this post (media-understanding and the zeitgeist fallback both came back empty), so this is based on the caption and tagged location only.</li>
 </ul>
@@ -3503,7 +3806,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Ozone Falls State Natural Area</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Ozone+Falls+TN">Ozone Falls</a></b> — Ozone Falls State Natural Area, Crab Orchard
+<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Ozone+Falls+TN">Ozone Falls</a></b> — Ozone Falls State Natural Area, Crab Orchard
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #24 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/ozone-falls-state-natural-area">Trail page</a></li>
@@ -3520,7 +3823,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Prentice Cooper State Forest</h4>
 <h5>Sunrise</h5>
 <ul>
-<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Snooper&#x27;s+Rock+Chattanooga+TN">Snooper&#x27;s Rock</a></b> — Prentice Cooper State Forest, Chattanooga
+<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Snooper&#x27;s+Rock+Chattanooga+TN">Snooper&#x27;s Rock</a></b> — Prentice Cooper State Forest, Chattanooga
 <ul>
 <li><b>Best for:</b> Sunrise / View — Caption names Snooper&#x27;s Rock, Chattanooga, TN. The video shows sunrise from the overlook: a sea of fog filling the valleys below, the sun emerging and turning the fog into a shimmering golden blanket — a tranquil, static sunrise scene with gentle piano music.</li>
 <li>Pin is the Snoopers Rock kiosk/trailhead point; the overlook is a short walk from it.</li>
@@ -3535,7 +3838,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Ruby Falls (Lookout Mountain)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Ruby+Falls+Chattanooga+TN">Ruby Falls</a></b> — Ruby Falls (Lookout Mountain), Chattanooga
+<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Ruby+Falls+Chattanooga+TN">Ruby Falls</a></b> — Ruby Falls (Lookout Mountain), Chattanooga
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #18 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/ruby-falls">Trail page</a></li>
@@ -3554,7 +3857,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Short Springs State Natural Area</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Machine Falls, Short Springs State Natural Area, Tullahoma, Tennessee">Machine Falls</a></b> — Short Springs State Natural Area, Tullahoma
+<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=Machine Falls, Short Springs State Natural Area, Tullahoma, Tennessee">Machine Falls</a></b> — Short Springs State Natural Area, Tullahoma
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #7 on their Nashville road trip waterfall countdown: a 60-foot falls in Short Springs State Natural Area, about 1.5 hours from Nashville, reached by a 1.5-mile round-trip hike.</li>
 <li>Coordinates: USGS, Normandy Lake quadrangle (35.41286, -86.17916).</li>
@@ -3569,7 +3872,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>South Cumberland State Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Foster Falls, South Cumberland State Park, Sequatchie, Tennessee">Foster Falls</a></b> — South Cumberland State Park, Sequatchie
+<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=Foster Falls, South Cumberland State Park, Sequatchie, Tennessee">Foster Falls</a></b> — South Cumberland State Park, Sequatchie
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #6: a 60-foot waterfall at the southern end of the Fiery Gizzard Trail in South Cumberland State Park, with a short 0.6-mile hike down to its plunge pool.</li>
 <li>Coordinates: USGS, White City quadrangle (35.18174, -85.67580).</li>
@@ -3584,7 +3887,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>South Cumberland State Park (Savage Gulf)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Greeter+Falls+Altamont+TN">Greeter Falls</a></b> — South Cumberland State Park (Savage Gulf), Altamont
+<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Greeter+Falls+Altamont+TN">Greeter Falls</a></b> — South Cumberland State Park (Savage Gulf), Altamont
 <ul>
 <li><b>Best for:</b> Waterfall / Hike — Caption names Greeter Falls, TN, with a waterfall hashtag; the tagged location is Greeter Falls. The park/area (South Cumberland State Park&#x27;s Savage Gulf, Grundy County) is inferred from the falls&#x27; location. No media narrative was stored for this post, so this is based on the caption and tagged location only.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/greeter-falls-loop">Trail page</a></li>
@@ -3601,7 +3904,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>The Lost Sea Adventure (Craighead Caverns)</h4>
 <h5>Underground lake</h5>
 <ul>
-<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=The+Lost+Sea+Sweetwater+Tennessee">The Lost Sea</a></b> — The Lost Sea Adventure (Craighead Caverns), Sweetwater
+<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=The+Lost+Sea+Sweetwater+Tennessee">The Lost Sea</a></b> — The Lost Sea Adventure (Craighead Caverns), Sweetwater
 <ul>
 <li><b>Best for:</b> Underground lake / Cave boat tour — America&#x27;s largest underground lake, 140 feet below ground inside Craighead Caverns — a guided cave walk ending in a glass-bottom boat ride across the lake, past rainbow trout swimming under artificial light.</li>
 <li>America&#x27;s largest underground lake (and the world&#x27;s second-largest non-subglacial underground lake) inside Craighead Caverns at 140 Lost Sea Rd, Sweetwater, TN 37874 — 7 miles off I-75, exit 60, via Hwy 68. Guided tour only: a 3/4-mile round trip descending 140 ft underground, ending in a glass-bottom boat ride on the 4-acre lake (visible trout). Coordinate is the official-site listing (35.53566, -84.43107; showcaves.com 35.535657, -84.431112 agrees). Open daily 9 AM–6 PM; constant ~56°F underground. The operator warns drought has lowered the lake level, so check tour availability before going.</li>
@@ -3616,7 +3919,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Virgin Falls State Natural Area</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Virgin Falls, Virgin Falls State Natural Area, Sparta, Tennessee">Virgin Falls</a></b> — Virgin Falls State Natural Area, Sparta
+<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Virgin Falls, Virgin Falls State Natural Area, Sparta, Tennessee">Virgin Falls</a></b> — Virgin Falls State Natural Area, Sparta
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #3: a 110-foot waterfall that emerges from a cave and disappears into another, at the end of an 8-mile hike in Virgin Falls State Natural Area.</li>
 <li>Coordinates: USGS, Lonewood quadrangle (35.83923, -85.33080).</li>
@@ -3631,7 +3934,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Walls of Jericho (Alabama–Tennessee state line)</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Walls+of+Jericho+TN">Walls of Jericho</a></b> — Walls of Jericho (Alabama–Tennessee state line), Winchester
+<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Walls+of+Jericho+TN">Walls of Jericho</a></b> — Walls of Jericho (Alabama–Tennessee state line), Winchester
 <ul>
 <li><b>Best for:</b> Hike / Waterfall — Caption names the Walls of Jericho Hike on the Alabama/Tennessee border, with hiking and waterfall hashtags; tagged location is Walls of Jericho. No media narrative was stored for this post, so this is based on the caption and tagged location only.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/tennessee/walls-of-jericho-trail-head">Trail page</a></li>
@@ -3650,7 +3953,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Blue Ridge Parkway</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Humpback+Rocks+Blue+Ridge+Parkway+VA">Humpback Rocks</a></b> — Blue Ridge Parkway, Waynesboro
+<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Humpback+Rocks+Blue+Ridge+Parkway+VA">Humpback Rocks</a></b> — Blue Ridge Parkway, Waynesboro
 <ul>
 <li><b>Best for:</b> Hike / Steep climb to a rocky outcrop at the Parkway&#x27;s north end — Named in Kelley &amp; Carl&#x27;s Virginia fall itinerary as a popular hike in the Blue Ridge Parkway area near Humpback Gap (milepost 6) — a steep climb to a rocky summit with Shenandoah Valley and Rockfish Valley views.</li>
 <li>Pin is the OSM Humpback Rocks summit point.</li>
@@ -3665,7 +3968,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Sharp+Top+Trail+Blue+Ridge+Parkway+VA">Sharp Top Trail</a></b> — Blue Ridge Parkway, Bedford
+<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Sharp+Top+Trail+Blue+Ridge+Parkway+VA">Sharp Top Trail</a></b> — Blue Ridge Parkway, Bedford
 <ul>
 <li><b>Best for:</b> Hiking / Steep summit climb to a 360-degree view at Peaks of Otter — Kelley &amp; Carl&#x27;s favorite hike on Day 5 of their East Coast fall road trip: Sharp Top at Peaks of Otter on the Blue Ridge Parkway — a steep 3.1-mile round trip with about 1,259 feet of gain to a 360-degree summit view.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/sharp-top-trail">Trail page</a></li>
@@ -3683,7 +3986,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=House Mountain Overlook, Blue Ridge Parkway, Buena Vista, Virginia">House Mountain Overlook</a></b> — Blue Ridge Parkway, Buena Vista
+<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=House Mountain Overlook, Blue Ridge Parkway, Buena Vista, Virginia">House Mountain Overlook</a></b> — Blue Ridge Parkway, Buena Vista
 <ul>
 <li><b>Best for:</b> Viewpoint / Big &amp; Little House Mountain at MP 49.3 — On their favorite Virginia parkway overlooks list: House Mountain Overlook (MP 49.3), where Big House and Little House Mountains merge into a single silhouette in the distance (sign: elev. 3,612, elev. here 2,498).</li>
 <li>Coordinates: USGS GNIS via TopoQuest; Blue Ridge Pkwy, Buena Vista, VA 24416 (MP 49.3).</li>
@@ -3695,7 +3998,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=Irish Creek Valley Overlook, Blue Ridge Parkway, Montebello, Virginia">Irish Creek Valley Overlook</a></b> — Blue Ridge Parkway, Montebello
+<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Irish Creek Valley Overlook, Blue Ridge Parkway, Montebello, Virginia">Irish Creek Valley Overlook</a></b> — Blue Ridge Parkway, Montebello
 <ul>
 <li><b>Best for:</b> Viewpoint / Irish Creek Valley at MP 42.2 — On their favorite Virginia parkway overlooks list: Irish Creek Valley Overlook (MP 42.2) — the sign reads &#x27;View Irish Creek Valley, 1500 ft. below, elev. here 2660&#x27;; the valley is named for the Scots-Irish settlers who passed through in the mid-1700s.</li>
 <li>Coordinates: npplan exact location, Rockbridge County (MP 42.2).</li>
@@ -3707,7 +4010,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=Rice Mountain Overlook, Blue Ridge Parkway, Buena Vista, Virginia">Rice Mountain Overlook</a></b> — Blue Ridge Parkway, Buena Vista
+<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Rice Mountain Overlook, Blue Ridge Parkway, Buena Vista, Virginia">Rice Mountain Overlook</a></b> — Blue Ridge Parkway, Buena Vista
 <ul>
 <li><b>Best for:</b> Viewpoint / First stop on their Virginia BRP overlooks list — First of their favorite Virginia parkway overlooks (all between Peaks of Otter &amp; Humpback Rocks, from a mid-October 2022 drive): Rice Mountain Overlook, MP 53.6 — also a picnic area; the parkway sign reads &#x27;View Rice Mountain, elev. 2,214, elev. here 1,755&#x27;.</li>
 <li>Coordinates: USGS GNIS via TopoQuest, Amherst County (MP 53.6).</li>
@@ -3719,7 +4022,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=The Slacks Overlook, Blue Ridge Parkway, Montebello, Virginia">The Slacks Overlook</a></b> — Blue Ridge Parkway, Montebello
+<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=The Slacks Overlook, Blue Ridge Parkway, Montebello, Virginia">The Slacks Overlook</a></b> — Blue Ridge Parkway, Montebello
 <ul>
 <li><b>Best for:</b> Viewpoint / Trailhead overlook at MP 19.9 — On their favorite Virginia parkway overlooks list: The Slacks Overlook (MP 19.9) — better known as a hiking access point (the Slacks Trail and the White Rock Falls Trail) than for its views, just south of the 20-Minute Cliff.</li>
 <li>Coordinates: Open Parks Network (NPS Blue Ridge Parkway records), Augusta County (MP 19.9).</li>
@@ -3731,7 +4034,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Twenty+Minute+Cliff+Overlook+Blue+Ridge+Parkway+VA">Twenty Minute Cliff Overlook</a></b> — Blue Ridge Parkway, Montebello
+<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Twenty+Minute+Cliff+Overlook+Blue+Ridge+Parkway+VA">Twenty Minute Cliff Overlook</a></b> — Blue Ridge Parkway, Montebello
 <ul>
 <li><b>Best for:</b> Viewpoint / Kelley &amp; Carl&#x27;s favorite Blue Ridge Parkway overlook in this part of Virginia — From Kelley &amp; Carl&#x27;s Virginia fall itinerary: &#x27;Blue Ridge Parkway: all time favorite overlook in this area of VA is 20 Minute Cliffs Overlook&#x27; (milepost 19) — named for how the evening light lingers on the cliff face.</li>
 <li>Pin is the published place-record point for the 20-Minute Cliff Overlook at Blue Ridge Parkway milepost 19.</li>
@@ -3754,7 +4057,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Wigwam Falls, Blue Ridge Parkway, Montebello, Virginia">Wigwam Falls</a></b> — Blue Ridge Parkway, Montebello
+<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=Wigwam Falls, Blue Ridge Parkway, Montebello, Virginia">Wigwam Falls</a></b> — Blue Ridge Parkway, Montebello
 <ul>
 <li><b>Best for:</b> Waterfall / Hidden-gem falls on an old logging railroad — A hidden gem they stumbled on during a fall drive: from the Yankee Horse Ridge Trailhead (Parkway Milepost 34.4), a short walk along a reconstructed logging railroad leads to the 30-foot Wigwam Falls — peak fall color in mid-October.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/wigwam-falls">Trail page</a></li>
@@ -3772,7 +4075,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Breaks Interstate Park</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Towers Overlook, Breaks Interstate Park, Breaks, Virginia">Towers Overlook</a></b> — Breaks Interstate Park, Breaks
+<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Towers Overlook, Breaks Interstate Park, Breaks, Virginia">Towers Overlook</a></b> — Breaks Interstate Park, Breaks
 <ul>
 <li><b>Best for:</b> Viewpoint / Russell Fork gorge overlook in the &#x27;Grand Canyon of the South&#x27; — Their recommended overlook at Breaks Interstate Park — the &#x27;Grand Canyon of the South,&#x27; the deepest gorge east of the Mississippi — with the most incredible views of the Russell Fork River cutting through the rock below the Towers.</li>
 <li>Coordinates: Mapcarta (OpenStreetMap viewpoint).</li>
@@ -3787,7 +4090,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Burnside Farms</h4>
 <h5>Flower farm</h5>
 <ul>
-<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Burnside Farms, Burnside Farms, Nokesville, Virginia">Burnside Farms</a></b> — Burnside Farms, Nokesville
+<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Burnside Farms, Burnside Farms, Nokesville, Virginia">Burnside Farms</a></b> — Burnside Farms, Nokesville
 <ul>
 <li><b>Best for:</b> Flower farm / Tulip fields at the Festival of Spring — &#x27;Tulips at Burnside Farms&#x27; — their spring visit to the pick-your-own tulip fields in Nokesville: neat rows of yellow, red, pink and purple tulips under a dramatic, stormy sky. The farm&#x27;s Festival of Spring plants more than 2.5 million tulips and daffodils across 15+ acres.</li>
 <li>Coordinates: the farm&#x27;s own place record, 11008 Kettle Run Rd, Nokesville, VA.</li>
@@ -3802,7 +4105,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Busch Gardens Williamsburg</h4>
 <h5>Theme Park</h5>
 <ul>
-<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Busch Gardens Williamsburg, Busch Gardens Williamsburg, Williamsburg, Virginia">Busch Gardens Williamsburg</a></b> — Busch Gardens Williamsburg, Williamsburg
+<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Busch Gardens Williamsburg, Busch Gardens Williamsburg, Williamsburg, Virginia">Busch Gardens Williamsburg</a></b> — Busch Gardens Williamsburg, Williamsburg
 <ul>
 <li><b>Best for:</b> Theme Park / Christmas Town — 10 million lights — &#x27;Experience Christmas Town at Busch Gardens&#x27; — their holiday feature of the Williamsburg park&#x27;s seasonal event: over 10 million lights, 25+ rides and coasters still running, through January 7.</li>
 <li>Coordinates: park place record, 1 Busch Gardens Blvd, Williamsburg.</li>
@@ -3817,7 +4120,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cape Henry</h4>
 <h5>Lighthouse</h5>
 <ul>
-<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Cape Henry Lighthouse, Cape Henry, Virginia Beach, Virginia">Cape Henry Lighthouse</a></b> — Cape Henry, Virginia Beach
+<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Cape Henry Lighthouse, Cape Henry, Virginia Beach, Virginia">Cape Henry Lighthouse</a></b> — Cape Henry, Virginia Beach
 <ul>
 <li><b>Best for:</b> Lighthouse / The 1792 tower at the Chesapeake Bay entrance — The lighthouse in the background of their once-in-a-lifetime photo: a humpback whale surfacing offshore with the Cape Henry Lighthouse behind it — &#x27;Can you believe this humpback whale graced us with its presence with the Cape Henry Lighthouse in the background?! Such a beautiful moment.&#x27;</li>
 <li>Coordinates: Wikipedia (Cape Henry Lighthouses).</li>
@@ -3832,7 +4135,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Carter Mountain Orchard</h4>
 <h5>Orchard</h5>
 <ul>
-<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=Carter+Mountain+Orchard+Carter+Mountain+Orchard+VA">Carter Mountain Orchard</a></b> — Carter Mountain Orchard, Charlottesville
+<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Carter+Mountain+Orchard+Carter+Mountain+Orchard+VA">Carter Mountain Orchard</a></b> — Carter Mountain Orchard, Charlottesville
 <ul>
 <li><b>Best for:</b> Orchard / Pick-your-own apples and cider donuts above Charlottesville — A stop on Kelley &amp; Carl&#x27;s Virginia fall itinerary: pick apples and eat apple cider donuts (and other apple products) at Carter Mountain Orchard above Charlottesville. Open daily 9 AM-6 PM in October; tickets required on weekends.</li>
 <li>Pin is the OSM Carter Mountain Orchard point south of Charlottesville.</li>
@@ -3848,7 +4151,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Channels State Forest</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=The Great Channels, Channels State Forest, Saltville, Virginia">The Great Channels</a></b> — Channels State Forest, Saltville
+<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=The Great Channels, Channels State Forest, Saltville, Virginia">The Great Channels</a></b> — Channels State Forest, Saltville
 <ul>
 <li><b>Best for:</b> Hike / Sandstone slot-canyon maze atop Middle Knob — Southwest Virginia&#x27;s awe-inspiring labyrinth of 400-million-year-old sandstone: a 6.4-mile moderate hike (they clocked 6.9 with maze detours) climbing about 1,300 feet to the crevice maze atop Middle Knob. Parking is limited to 10 numbered spots — go on a weekday or arrive early or late, and never park along Highway 80.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/the-great-channels-via-brumley-mountain-trail">Trail page</a></li>
@@ -3866,7 +4169,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Chincoteague National Wildlife Refuge</h4>
 <h5>Lighthouse</h5>
 <ul>
-<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Assateague Lighthouse, Chincoteague National Wildlife Refuge, Chincoteague, Virginia">Assateague Lighthouse</a></b> — Chincoteague National Wildlife Refuge, Chincoteague
+<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=Assateague Lighthouse, Chincoteague National Wildlife Refuge, Chincoteague, Virginia">Assateague Lighthouse</a></b> — Chincoteague National Wildlife Refuge, Chincoteague
 <ul>
 <li><b>Best for:</b> Lighthouse / Red-and-white striped 1867 light on Assateague Island — #1 on Kelley &amp; Carl&#x27;s favorite-lighthouses list: the red-and-white striped Assateague Lighthouse at the southern end of Assateague Island, inside the Chincoteague National Wildlife Refuge.</li>
 <li>Coordinates: USGS GNIS.</li>
@@ -3881,7 +4184,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Crabtree Falls</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=Crabtree+Falls+VA">Crabtree Falls (Virginia)</a></b> — Crabtree Falls, Montebello
+<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Crabtree+Falls+VA">Crabtree Falls (Virginia)</a></b> — Crabtree Falls, Montebello
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #15 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/crabtree-falls">Trail page</a></li>
@@ -3897,7 +4200,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Devil&#x27;s Fork Loop Trail / Jefferson National Forest</h4>
 <h5>Swimming hole</h5>
 <ul>
-<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Bathtub+Virginia">Devil&#x27;s Bathtub</a></b> — Devil&#x27;s Fork Loop Trail / Jefferson National Forest, Fort Blackmore
+<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Bathtub+Virginia">Devil&#x27;s Bathtub</a></b> — Devil&#x27;s Fork Loop Trail / Jefferson National Forest, Fort Blackmore
 <ul>
 <li><b>Best for:</b> Swimming hole / Hike · Emerald rock pool down 13 creek crossings — 13 creek crossings to reach a bathtub the creek carved for itself: Devil&#x27;s Bathtub near Fort Blackmore, VA (Scott County, ~30 min from Natural Tunnel) — emerald water swirling through a smooth rock pool, and the name is backed by ~65°F water even in July. The reel&#x27;s practical card: the Devil&#x27;s Fork Trail is ~4 mi round trip with 13 unbridged crossings (or a 7-mi no-crossing route), budget 3–5 hours and 3 PM as the last start; don&#x27;t go if the water is above your knees — the holler flash floods; free lot at 312 High Knob SC, Dungannon VA (no roadside parking — towed); go weekdays or early. Swimming season is over by fall — the hike is the experience then.</li>
 <li>Pin is the OSM attraction point for Devil&#x27;s Bathtub itself.</li>
@@ -3912,7 +4215,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Falling Spring Falls</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Falling+Spring+Falls+VA">Falling Spring Falls</a></b> — Falling Spring Falls, Covington
+<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Falling+Spring+Falls+VA">Falling Spring Falls</a></b> — Falling Spring Falls, Covington
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #32 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -3927,7 +4230,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>George Washington National Forest</h4>
 <h5>Hiking</h5>
 <ul>
-<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Big+Schloss+George+Washington+National+Forest+VA">Big Schloss</a></b> — George Washington National Forest, Woodstock
+<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=Big+Schloss+George+Washington+National+Forest+VA">Big Schloss</a></b> — George Washington National Forest, Woodstock
 <ul>
 <li><b>Best for:</b> Hiking / Sunset summit — castle-like rock outcrop — Aleah + Seth&#x27;s favorite sunset hike about two hours from Washington, DC: Big Schloss (&#x27;Big Castle&#x27; in German) via the Wolf Gap Trail — 4.3 miles round trip, 1,046 feet of gain, moderate — climbing Great North Mountain to a castle-like sandstone summit (2,964 ft) on the Virginia/West Virginia line. Their post-hike stop: the Woodstock Brewhouse in Woodstock for beer and nachos.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/big-schloss-via-wolf-gap-trail">Trail page</a></li>
@@ -3943,7 +4246,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Grayson Highlands State Park</h4>
 <h5>Hiking</h5>
 <ul>
-<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Wilburn Ridge, Grayson Highlands State Park, Mouth of Wilson, Virginia">Wilburn Ridge</a></b> — Grayson Highlands State Park, Mouth of Wilson
+<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=Wilburn Ridge, Grayson Highlands State Park, Mouth of Wilson, Virginia">Wilburn Ridge</a></b> — Grayson Highlands State Park, Mouth of Wilson
 <ul>
 <li><b>Best for:</b> Hiking / Wild-pony balds on the Appalachian Trail — Their favorite hike in their new favorite state park: the 4.4-mile out-and-back over Wilburn Ridge&#x27;s rocky balds, where wild ponies roam the Appalachian Trail corridor.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/wilburn-ridge-via-appalachian-trail">Trail page</a></li>
@@ -3954,13 +4257,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DIjtDzGRpAO/">Grayson Highlands — our new favorite state park</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/C_luuOXxQ3D/">Wild ponies at Grayson Highlands — our favorite Virginia state park</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DEU0BJ9RjF0/">5 of the craziest wildlife encounters of 2024</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhTIH3DBbGV/">Have you been to Grayson Highlands?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Wild ponies</h5>
 <ul>
-<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=Grayson+Highlands+State+Park+Grayson+Highlands+State+Park+VA">Grayson Highlands State Park</a></b> — Grayson Highlands State Park, Grayson Highlands State Park
+<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Grayson+Highlands+State+Park+Grayson+Highlands+State+Park+VA">Grayson Highlands State Park</a></b> — Grayson Highlands State Park, Grayson Highlands State Park
 <ul>
 <li><b>Best for:</b> Wild ponies / Wildlife — Caption and on-screen text place a POV wild-pony watch in Grayson Highlands. Ponies graze on a rocky, windswept ridge above layered blue mountains and morning mist, with scattered evergreens and fence posts across the open highland.</li>
 </ul>
@@ -3972,6 +4276,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DRcsZtCCbBU/">10 places in the USA for nature lovers (that aren&#x27;t national parks)</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DL_UcSJR05M/">10 nature places that aren&#x27;t national parks</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DIjtDzGRpAO/">Grayson Highlands — our new favorite state park</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhTIH3DBbGV/">Have you been to Grayson Highlands?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -3979,7 +4284,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Great Dismal Swamp National Wildlife Refuge</h4>
 <h5>Wildlife</h5>
 <ul>
-<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Great Dismal Swamp National Wildlife Refuge, Great Dismal Swamp National Wildlife Refuge, Suffolk, Virginia">Great Dismal Swamp National Wildlife Refuge</a></b> — Great Dismal Swamp National Wildlife Refuge, Suffolk
+<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Great Dismal Swamp National Wildlife Refuge, Great Dismal Swamp National Wildlife Refuge, Suffolk, Virginia">Great Dismal Swamp National Wildlife Refuge</a></b> — Great Dismal Swamp National Wildlife Refuge, Suffolk
 <ul>
 <li><b>Best for:</b> Wildlife / Black bear country in their 2023 wildlife recap — From their Wildlife of 2023 recap: black bears in the Great Dismal Swamp — the 113,000-acre refuge on the Virginia–North Carolina line, one of the largest intact wild areas left in the eastern US and a stronghold for black bears.</li>
 <li>Coordinates: recreation.gov / FWS refuge headquarters GPS, 3100 Desert Rd, Suffolk.</li>
@@ -3994,7 +4299,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Jefferson National Forest</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Cascades+Falls+Pembroke+VA">Cascades Falls</a></b> — Jefferson National Forest, Pembroke
+<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Cascades+Falls+Pembroke+VA">Cascades Falls</a></b> — Jefferson National Forest, Pembroke
 <ul>
 <li><b>Best for:</b> Waterfall / 66-foot waterfall at the end of a creekside climb — One of the best hikes in Virginia, and the waterfall is incredible: Cascades Falls in Pembroke, Virginia — she hiked it with her 8-year-old. It&#x27;s 2 miles out and 2 miles back plus lots of elevation gain — a hard hike for beginners, but doable with kids (not recommended for kids under 6). About 4 hours from northern Virginia and 3 hours from Richmond. Her tips for solo moms and solo adventurers: bring way more water than you think you&#x27;ll need and be prepared to take many breaks. (The falls themselves are a 66-foot cascade on Little Stony Creek, reached by the Cascades National Recreation Trail — US Forest Service.)</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/cascades-falls-trail">Trail page</a></li>
@@ -4010,7 +4315,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Massanutten Resort</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=Massanutten+Scenic+Chairlift+Massanutten+Resort+VA">Massanutten Scenic Chairlift</a></b> — Massanutten Resort, Massanutten
+<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Massanutten+Scenic+Chairlift+Massanutten+Resort+VA">Massanutten Scenic Chairlift</a></b> — Massanutten Resort, Massanutten
 <ul>
 <li><b>Best for:</b> Viewpoint / Scenic chairlift rides over the Shenandoah Valley — A non-hiking stop on Kelley &amp; Carl&#x27;s Virginia fall itinerary: the Massanutten Scenic Chairlift at Massanutten Resort — open Friday through Sunday, 10 AM-4:30 PM in fall — for valley views without the climb.</li>
 <li>Pin is the OSM Massanutten Resort point; the scenic chairlift runs from the resort&#x27;s ski lodge area.</li>
@@ -4026,7 +4331,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Natural Bridge State Park</h4>
 <h5>Natural arch</h5>
 <ul>
-<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Natural Bridge, Natural Bridge State Park, Natural Bridge, Virginia">Natural Bridge</a></b> — Natural Bridge State Park, Natural Bridge
+<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Natural Bridge, Natural Bridge State Park, Natural Bridge, Virginia">Natural Bridge</a></b> — Natural Bridge State Park, Natural Bridge
 <ul>
 <li><b>Best for:</b> Natural arch / The 215-foot limestone arch Jefferson called &#x27;the most sublime of nature&#x27;s works&#x27; — Virginia&#x27;s own giant natural arch: Thomas Jefferson was so drawn to Natural Bridge that he bought the arch and surrounding land in 1774; it is now a state park. Their favorite park trails: Lace Falls via the Cedar Creek Trail (an easy 2-mile walk through the arch to a small waterfall) and the Skyline Trail (an easy 1.5-mile loop with mountain views).</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/cedar-creek-trail">Trail page</a></li>
@@ -4044,7 +4349,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Nauticus</h4>
 <h5>Museum Ship</h5>
 <ul>
-<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=USS Wisconsin (BB-64), Nauticus, Norfolk, Virginia">USS Wisconsin (BB-64)</a></b> — Nauticus, Norfolk
+<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=USS Wisconsin (BB-64), Nauticus, Norfolk, Virginia">USS Wisconsin (BB-64)</a></b> — Nauticus, Norfolk
 <ul>
 <li><b>Best for:</b> Museum Ship / Winterfest on the Wisconsin at Nauticus — Half of their Norfolk holiday-lights post: Winterfest aboard the battleship USS Wisconsin at Nauticus on the downtown Norfolk waterfront — the Iowa-class battleship dressed in holiday lights.</li>
 <li>Coordinates: Wikipedia (USS Wisconsin BB-64), 1 Waterside Dr, Norfolk.</li>
@@ -4059,7 +4364,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Netherlands Carillon</h4>
 <h5>Night</h5>
 <ul>
-<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Netherlands+Carillon+Arlington+VA">Netherlands Carillon</a></b> — Netherlands Carillon, Arlington
+<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Netherlands+Carillon+Arlington+VA">Netherlands Carillon</a></b> — Netherlands Carillon, Arlington
 <ul>
 <li><b>Best for:</b> Night / Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the Dutch bell tower on the Arlington ridge for a free nighttime panorama of the DC monuments and Mall.</li>
 <li>In Arlington Ridge Park, between Arlington National Cemetery and the Marine Corps War Memorial; NPS site (George Washington Memorial Parkway). 127-ft steel campanile, gift of the Netherlands (1954/1960), 50 bells; automated chimes every 15 min 10 AM–6 PM, free summer Saturday concerts. Free, open 6:00 AM–midnight; free parking; tulip gardens in spring. Region is Southeast per places.json (DC/VA pins). Coordinates: Wikipedia (38°53′18″N 77°04′10″W).</li>
@@ -4074,7 +4379,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Norfolk Botanical Garden</h4>
 <h5>Garden</h5>
 <ul>
-<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Norfolk Botanical Garden, Norfolk Botanical Garden, Norfolk, Virginia">Norfolk Botanical Garden</a></b> — Norfolk Botanical Garden, Norfolk
+<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Norfolk Botanical Garden, Norfolk Botanical Garden, Norfolk, Virginia">Norfolk Botanical Garden</a></b> — Norfolk Botanical Garden, Norfolk
 <ul>
 <li><b>Best for:</b> Garden / Garden of Lights holiday display — The other half of their Norfolk holiday-lights post: the Garden of Lights at Norfolk Botanical Garden — the drive/walk-through light display through the gardens off Azalea Garden Road.</li>
 <li>Coordinates: the garden&#x27;s own place record, 6700 Azalea Garden Rd, Norfolk.</li>
@@ -4090,7 +4395,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Sandbridge Beach</h4>
 <h5>Beach</h5>
 <ul>
-<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Sandbridge Beach, Sandbridge Beach, Virginia Beach, Virginia">Sandbridge Beach</a></b> — Sandbridge Beach, Virginia Beach
+<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Sandbridge Beach, Sandbridge Beach, Virginia Beach, Virginia">Sandbridge Beach</a></b> — Sandbridge Beach, Virginia Beach
 <ul>
 <li><b>Best for:</b> Beach / #6 on their travel-the-world list — #6 on their &#x27;I hope I get the chance to travel the world&#x27; list: Sandbridge Beach — the quiet, residential stretch of Atlantic beach (about 4.5 miles) at the southern end of Virginia Beach, away from the resort strip.</li>
 <li>Coordinates: Wikipedia for the Sandbridge community, Virginia Beach.</li>
@@ -4105,7 +4410,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Shenandoah National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Bearfence+Mountain+Trail+Shenandoah+National+Park+VA">Bearfence Mountain Trail</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Bearfence+Mountain+Trail+Shenandoah+National+Park+VA">Bearfence Mountain Trail</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Hike / Short rock-scramble summit with a 360-degree view — From Kelley &amp; Carl&#x27;s Virginia fall itinerary: a moderate 1.1-mile hike with some rock scrambling. Their fall-hikes list: 1.1 miles round trip, 239 ft of gain — and breathtaking at sunrise, which is also their Shenandoah photography pick.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/bearfence-mountain-trail">Trail page</a></li>
@@ -4127,7 +4432,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Blackrock+Summit+Shenandoah+National+Park+VA">Blackrock Summit</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>176. <a href="https://www.google.com/maps/search/?api=1&query=Blackrock+Summit+Shenandoah+National+Park+VA">Blackrock Summit</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Hike / Easy walk to a boulder-field summit in Shenandoah&#x27;s South District — From Kelley &amp; Carl&#x27;s Virginia fall itinerary: an easy 1.2-mile hike to Blackrock Summit — a short Appalachian Trail walk to a sea of quartzite boulders with wide views.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/blackrock-summit-via-trayfoot-mountain-and-appalachian-trail">Trail page</a></li>
@@ -4146,7 +4451,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=Old+Rag+Shenandoah+National+Park+VA">Old Rag</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>177. <a href="https://www.google.com/maps/search/?api=1&query=Old+Rag+Shenandoah+National+Park+VA">Old Rag</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Hike / Adrenaline — His #3 adrenaline hike: hikers squeezing through tight boulder chimneys and scrambling over granite slabs to reach expansive mountain vistas.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/old-rag-mountain-loop-trail">Trail page</a></li>
@@ -4172,7 +4477,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=Stony+Man+Shenandoah+National+Park+VA">Stony Man</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>178. <a href="https://www.google.com/maps/search/?api=1&query=Stony+Man+Shenandoah+National+Park+VA">Stony Man</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Hike / Shenandoah&#x27;s second-highest summit, big Shenandoah Valley views — From Kelley &amp; Carl&#x27;s Virginia fall itinerary: a moderate 1.5-mile hike to Stony Man&#x27;s summit. Their fall-hikes list adds the numbers — 1.5-mile loop, 318 ft of gain, panoramic views over the Shenandoah Valley. Also a Day 1-3 hike on their East Coast fall road trip.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/stony-man-via-appalachian-trail">Trail page</a></li>
@@ -4193,7 +4498,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Upper+Hawksbill+Trail+Shenandoah+National+Park+VA">Upper Hawksbill Trail</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>179. <a href="https://www.google.com/maps/search/?api=1&query=Upper+Hawksbill+Trail+Shenandoah+National+Park+VA">Upper Hawksbill Trail</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Hike / Summit — Caption names the Upper Hawksbill Trail, Shenandoah National Park. No media narrative was stored for this post (media-understanding and the zeitgeist fallback both came back empty), so this is based on the caption and tagged location only.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/upper-hawksbill-trail">Trail page</a></li>
@@ -4215,13 +4520,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DCMnC-SRUZW/">Saying goodbye to fall in Shenandoah</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/CyS7ZLZuyHk/">How to spend 2 days in Shenandoah</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/CxqJ6SMuWZK/">5 favorite Shenandoah hikes for fall</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Mary&#x27;s Rock, Shenandoah National Park, Shenandoah National Park, Virginia">Mary&#x27;s Rock</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>180. <a href="https://www.google.com/maps/search/?api=1&query=Mary&#x27;s Rock, Shenandoah National Park, Shenandoah National Park, Virginia">Mary&#x27;s Rock</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Hiking / Summit viewpoint via the Appalachian Trail — One of their favorite Shenandoah hikes: the 3,514-foot summit just south of Thornton Gap, a short steep Appalachian Trail climb to a wide panorama.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/marys-rock-via-appalachian-trail-north-approach">Trail page</a></li>
@@ -4233,7 +4539,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Whiteoak Canyon, Shenandoah National Park, Shenandoah National Park, Virginia">Whiteoak Canyon</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>181. <a href="https://www.google.com/maps/search/?api=1&query=Whiteoak Canyon, Shenandoah National Park, Shenandoah National Park, Virginia">Whiteoak Canyon</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Hiking / Six-waterfall canyon trail — One of the park&#x27;s best hikes in their Shenandoah guide: the canyon trail off Skyline Drive (mile 42.6) past a series of six waterfalls, the tallest 86 feet.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/white-oak-canyon-trail">Trail page</a></li>
@@ -4248,7 +4554,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=Buck+Hollow+Overlook+Shenandoah+National+Park+VA">Buck Hollow Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>182. <a href="https://www.google.com/maps/search/?api=1&query=Buck+Hollow+Overlook+Shenandoah+National+Park+VA">Buck Hollow Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Overlook / Skyline Drive sunrise — One of Kelley &amp; Carl&#x27;s three favorite Shenandoah sunrise overlooks, from their Virginia fall road trip — Buck Hollow Overlook, facing east over the Piedmont.</li>
 </ul>
@@ -4261,7 +4567,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=Hazel+Mountain+Overlook+Shenandoah+National+Park+VA">Hazel Mountain Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>183. <a href="https://www.google.com/maps/search/?api=1&query=Hazel+Mountain+Overlook+Shenandoah+National+Park+VA">Hazel Mountain Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Overlook / Skyline Drive sunrise — One of Kelley &amp; Carl&#x27;s three favorite Shenandoah sunrise overlooks, from their Virginia fall road trip — Hazel Mountain Overlook on Skyline Drive.</li>
 </ul>
@@ -4276,7 +4582,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Tunnel+Parking+Overlook+Shenandoah+National+Park+VA">Tunnel Parking Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>184. <a href="https://www.google.com/maps/search/?api=1&query=Tunnel+Parking+Overlook+Shenandoah+National+Park+VA">Tunnel Parking Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Overlook / Skyline Drive sunrise by Marys Rock Tunnel — One of Kelley &amp; Carl&#x27;s three favorite Shenandoah sunrise overlooks, from their Virginia fall road trip — the Tunnel Parking Overlook by the Marys Rock Tunnel.</li>
 </ul>
@@ -4294,7 +4600,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Skyline+Drive+Shenandoah+National+Park+VA">Skyline Drive</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>185. <a href="https://www.google.com/maps/search/?api=1&query=Skyline+Drive+Shenandoah+National+Park+VA">Skyline Drive</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Scenic drive / 105 miles and 75 overlooks along the Blue Ridge crest — One of the most beautiful national park roads in Kelley &amp; Carl&#x27;s list — and, they say, one of the most beautiful drives on the East Coast in the fall: 105 miles along the Blue Ridge crest in Shenandoah, with 75 overlooks and hikes at every turn.</li>
 <li>Coordinates from Wikipedia for Skyline Drive.</li>
@@ -4321,7 +4627,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunset</h5>
 <ul>
-<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Jewell+Hollow+Overlook+Shenandoah+National+Park+VA">Jewell Hollow Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>186. <a href="https://www.google.com/maps/search/?api=1&query=Jewell+Hollow+Overlook+Shenandoah+National+Park+VA">Jewell Hollow Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Sunset / West-facing Skyline Drive overlook at milepost 36.4 — One of Kelley &amp; Carl&#x27;s top 10 East Coast fall overlooks: Jewell Hollow Overlook at Skyline Drive milepost 36.4 in Shenandoah — a west-facing, stone-walled overlook made for sunset over the Page Valley.</li>
 <li>Coordinates from the NPS place record for Jewell Hollow Overlook.</li>
@@ -4337,7 +4643,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Top national park (East)</h5>
 <ul>
-<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Shenandoah+National+Park+VA">Shenandoah National Park</a></b> — Shenandoah National Park, Luray
+<li><b>187. <a href="https://www.google.com/maps/search/?api=1&query=Shenandoah+National+Park+VA">Shenandoah National Park</a></b> — Shenandoah National Park, Luray
 <ul>
 <li><b>Best for:</b> Top national park (East) — Ranked #4 in the East, highlighted for mountain vistas along Skyline Drive at sunset, green ridges and a waterfall over mossy rocks.</li>
 </ul>
@@ -4366,13 +4672,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Franklin Cliffs Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Franklin Cliffs Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>188. <a href="https://www.google.com/maps/search/?api=1&query=Franklin Cliffs Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Franklin Cliffs Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Viewpoint / West-side overlook at MP 49.0 — A Skyline Drive stop on their 2-days-in-Shenandoah guide: Franklin Cliffs Overlook, MP 49.0 on the west side of the drive in Madison County.</li>
 <li>Coordinates: GeoNames record for Franklin Cliffs Overlook, MP 49.0.</li>
@@ -4384,7 +4692,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=Indian+Run+Overlook+Shenandoah+National+Park+VA">Indian Run Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>189. <a href="https://www.google.com/maps/search/?api=1&query=Indian+Run+Overlook+Shenandoah+National+Park+VA">Indian Run Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Viewpoint / East-facing Skyline Drive overlook at milepost 10.8 — One of Kelley &amp; Carl&#x27;s top 10 East Coast fall overlooks: Indian Run Overlook at Skyline Drive milepost 10.8 in Shenandoah, an east-facing pullout just south of Compton Gap.</li>
 <li>Coordinates from the recorded place point for Indian Run Overlook.</li>
@@ -4395,7 +4703,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Ivy Creek Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Ivy Creek Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>190. <a href="https://www.google.com/maps/search/?api=1&query=Ivy Creek Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Ivy Creek Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Viewpoint / East-facing overlook at MP 77.6 — A Skyline Drive stop on their 2-days-in-Shenandoah guide: Ivy Creek Overlook, MP 77.6 at 2,885 feet, facing east over the Virginia piedmont.</li>
 <li>Coordinates: USGS GNIS via TopoQuest, MP 77.6, elevation 2,885 ft.</li>
@@ -4407,7 +4715,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Moormans River Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Moormans River Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>191. <a href="https://www.google.com/maps/search/?api=1&query=Moormans River Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Moormans River Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Viewpoint / East-facing overlook at MP 92.0 — A Skyline Drive stop on their 2-days-in-Shenandoah guide: Moormans River Overlook, MP 92.0 at about 2,972 feet in Albemarle County, facing east over Charlottesville and the Sugar Hollow (Moormans River) Reservoir.</li>
 <li>Coordinates: USGS GNIS via TopoQuest, Albemarle County, MP 92.0.</li>
@@ -4419,7 +4727,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Rockytop Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Rockytop Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>192. <a href="https://www.google.com/maps/search/?api=1&query=Rockytop Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Rockytop Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Viewpoint / West-facing overlook over the Big Run watershed (MP 78.2) — A Skyline Drive stop on their 2-days-in-Shenandoah guide: Rockytop Overlook, MP 78.2 at 2,860 feet, looking west over the Big Run watershed.</li>
 <li>Coordinates: NPS place record, Skyline Drive MP 78.2, elevation 2,860 ft.</li>
@@ -4431,7 +4739,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Thorofare Mountain Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Thorofare Mountain Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>193. <a href="https://www.google.com/maps/search/?api=1&query=Thorofare Mountain Overlook, Shenandoah National Park, Shenandoah National Park, Virginia">Thorofare Mountain Overlook</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Highest overlook on Skyline Drive (MP 40.4) — A Skyline Drive stop on their 2-days-in-Shenandoah guide: Thorofare Mountain Overlook, MP 40.4 at 3,595 feet — the highest overlook on Skyline Drive, facing east toward Thorofare Mountain.</li>
 <li>Coordinates: NPS place record, Skyline Drive MP 40.4/40.5, elevation 3,595 ft.</li>
@@ -4446,7 +4754,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>176. <a href="https://www.google.com/maps/search/?api=1&query=Dark+Hollow+Falls+VA">Dark Hollow Falls</a></b> — Shenandoah National Park, Luray
+<li><b>194. <a href="https://www.google.com/maps/search/?api=1&query=Dark+Hollow+Falls+VA">Dark Hollow Falls</a></b> — Shenandoah National Park, Luray
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #33 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/dark-hollow-falls-trail">Trail page</a></li>
@@ -4478,7 +4786,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>177. <a href="https://www.google.com/maps/search/?api=1&query=Overall+Run+Falls+VA">Overall Run Falls</a></b> — Shenandoah National Park, Luray
+<li><b>195. <a href="https://www.google.com/maps/search/?api=1&query=Overall+Run+Falls+VA">Overall Run Falls</a></b> — Shenandoah National Park, Luray
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #39 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/overall-run-falls-via-tuscarora-overall-run-trail">Trail page</a></li>
@@ -4490,7 +4798,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>178. <a href="https://www.google.com/maps/search/?api=1&query=Rose+River+Falls+Shenandoah+National+Park+VA">Rose River Falls</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>196. <a href="https://www.google.com/maps/search/?api=1&query=Rose+River+Falls+Shenandoah+National+Park+VA">Rose River Falls</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Waterfall / 67-foot cascade on the Rose River loop — From Kelley &amp; Carl&#x27;s Virginia fall itinerary: a moderate 2.5-mile hike to Rose River Falls — the Rose River Loop drops past the 67-ft falls and a string of cascades and pools.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/rose-river-trail">Trail page</a></li>
@@ -4504,7 +4812,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>179. <a href="https://www.google.com/maps/search/?api=1&query=South+River+Falls+Shenandoah+National+Park+VA">South River Falls</a></b> — Shenandoah National Park, Shenandoah National Park
+<li><b>197. <a href="https://www.google.com/maps/search/?api=1&query=South+River+Falls+Shenandoah+National+Park+VA">South River Falls</a></b> — Shenandoah National Park, Shenandoah National Park
 <ul>
 <li><b>Best for:</b> Waterfall / One of Shenandoah&#x27;s tallest waterfalls, in the South District — From Kelley &amp; Carl&#x27;s Virginia fall itinerary: a moderate 4.4-mile hike to South River Falls — at 83 ft one of the tallest waterfalls in Shenandoah National Park.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/virginia/south-river-falls-trail-and-south-river-fire-road-loop">Trail page</a></li>
@@ -4524,7 +4832,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Smith Mountain Lake</h4>
 <h5>Lake</h5>
 <ul>
-<li><b>180. <a href="https://www.google.com/maps/search/?api=1&query=Smith Mountain Lake, Smith Mountain Lake, Huddleston, Virginia">Smith Mountain Lake</a></b> — Smith Mountain Lake, Huddleston
+<li><b>198. <a href="https://www.google.com/maps/search/?api=1&query=Smith Mountain Lake, Smith Mountain Lake, Huddleston, Virginia">Smith Mountain Lake</a></b> — Smith Mountain Lake, Huddleston
 <ul>
 <li><b>Best for:</b> Lake / Summer weekend getaway on the water — &#x27;Smith Mountain Lake in Virginia is the perfect place for a weekend getaway in the summer to relax on the water. Every year we make sure to spend some time out on the lake with friends either on the boat or by the dock. It&#x27;s always so refreshing.&#x27;</li>
 <li>Coordinates: Virginia DCR&#x27;s published location for Smith Mountain Lake State Park, the lake&#x27;s main public access on its north shore (1235 State Park Rd, Huddleston).</li>
@@ -4539,7 +4847,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Sweethaven Lavender</h4>
 <h5>Farm</h5>
 <ul>
-<li><b>181. <a href="https://www.google.com/maps/search/?api=1&query=Sweethaven Lavender, Sweethaven Lavender, Williamsburg, Virginia">Sweethaven Lavender</a></b> — Sweethaven Lavender, Williamsburg
+<li><b>199. <a href="https://www.google.com/maps/search/?api=1&query=Sweethaven Lavender, Sweethaven Lavender, Williamsburg, Virginia">Sweethaven Lavender</a></b> — Sweethaven Lavender, Williamsburg
 <ul>
 <li><b>Best for:</b> Farm / U-pick lavender fields near Williamsburg — Their weekend-plans pick near Williamsburg: &#x27;Such a beautiful farm to pick your own lavender!&#x27; — plus lavender products to try, including lavender lemonade and lavender cotton candy. The post caught the farm in its final days of the 2024 season (Fri Jun 28, 1–5 pm &amp; 6–9 pm; Sat Jun 29, 10 am–6 pm; tickets at the gate or online).</li>
 <li>Coordinates: the farm&#x27;s published exact location, 2460 Bush Neck Rd, Williamsburg, VA 23188.</li>
@@ -4554,7 +4862,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>ViBe Creative District</h4>
 <h5>Arts District</h5>
 <ul>
-<li><b>182. <a href="https://www.google.com/maps/search/?api=1&query=ViBe Creative District, ViBe Creative District, Virginia Beach, Virginia">ViBe Creative District</a></b> — ViBe Creative District, Virginia Beach
+<li><b>200. <a href="https://www.google.com/maps/search/?api=1&query=ViBe Creative District, ViBe Creative District, Virginia Beach, Virginia">ViBe Creative District</a></b> — ViBe Creative District, Virginia Beach
 <ul>
 <li><b>Best for:</b> Arts District / The 5th annual ViBe Mural Festival — Their walkthrough of the Virginia Beach 5th annual ViBe Creative District Mural Festival (2022): large-scale murals across the oceanfront arts district around 18th Street — including the &#x27;TOGETHER WE WILL DO SO MUCH&#x27; container mural.</li>
 <li>Coordinates: the district&#x27;s own place record, 611 18th St, Virginia Beach.</li>
@@ -4572,7 +4880,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Babcock State Park</h4>
 <h5>Landmark</h5>
 <ul>
-<li><b>183. <a href="https://www.google.com/maps/search/?api=1&query=Glade+Creek+Grist+Mill+Babcock+State+Park+WV">Glade Creek Grist Mill</a></b> — Babcock State Park, Clifftop
+<li><b>201. <a href="https://www.google.com/maps/search/?api=1&query=Glade+Creek+Grist+Mill+Babcock+State+Park+WV">Glade Creek Grist Mill</a></b> — Babcock State Park, Clifftop
 <ul>
 <li><b>Best for:</b> Landmark / One of the most photographed spots in West Virginia — a working grist mill on Glade Creek — A Day 4 stop on Kelley &amp; Carl&#x27;s West Virginia itinerary: Babcock State Park&#x27;s Glade Creek Grist Mill, a fully working mill assembled from parts of three historic West Virginia mills, perched over the boulders of Glade Creek — one of the most photographed scenes in the state.</li>
 <li>Coordinates from the WV State Parks place record for the Glade Creek Grist Mill.</li>
@@ -4594,7 +4902,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Blackwater Falls State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>184. <a href="https://www.google.com/maps/search/?api=1&query=Lindy Point Overlook, Blackwater Falls State Park, Davis, West Virginia">Lindy Point Overlook</a></b> — Blackwater Falls State Park, Davis
+<li><b>202. <a href="https://www.google.com/maps/search/?api=1&query=Lindy Point Overlook, Blackwater Falls State Park, Davis, West Virginia">Lindy Point Overlook</a></b> — Blackwater Falls State Park, Davis
 <ul>
 <li><b>Best for:</b> Hike / Observation deck over Blackwater Canyon — A stop on their 3-day West Virginia fall itinerary: Lindy Point — the short trail from Canaan Loop Road to an observation deck on the rim of Blackwater Canyon, 3,000 feet up with the 35-foot balancing rock beside the deck.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/lindy-point-overlook">Trail page</a></li>
@@ -4609,7 +4917,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>185. <a href="https://www.google.com/maps/search/?api=1&query=Blackwater+Falls+WV">Blackwater Falls</a></b> — Blackwater Falls State Park, Davis
+<li><b>203. <a href="https://www.google.com/maps/search/?api=1&query=Blackwater+Falls+WV">Blackwater Falls</a></b> — Blackwater Falls State Park, Davis
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #7 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/blackwater-falls--2">Trail page</a></li>
@@ -4629,7 +4937,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>186. <a href="https://www.google.com/maps/search/?api=1&query=Elakala+Falls+Blackwater+Falls+State+Park+WV">Elakala Falls</a></b> — Blackwater Falls State Park, Davis
+<li><b>204. <a href="https://www.google.com/maps/search/?api=1&query=Elakala+Falls+Blackwater+Falls+State+Park+WV">Elakala Falls</a></b> — Blackwater Falls State Park, Davis
 <ul>
 <li><b>Best for:</b> Waterfall / Four cascades on Shays Run beside the park lodge — A Day 1 must-see in Kelley &amp; Carl&#x27;s West Virginia itinerary: Elakala Falls, a series of four waterfalls on Shays Run in Blackwater Falls State Park, reached by a short trail from the lodge — the first falls drops beneath a wooden footbridge.</li>
 <li>Coordinates from OpenStreetMap data via byway.world; WV Tourism lists 39.106964, -79.498736.</li>
@@ -4648,7 +4956,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cathedral Falls</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>187. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Falls+WV">Cathedral Falls</a></b> — Cathedral Falls, Gauley Bridge
+<li><b>205. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Falls+WV">Cathedral Falls</a></b> — Cathedral Falls, Gauley Bridge
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #28 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/cathedral-falls">Trail page</a></li>
@@ -4664,7 +4972,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dolly Sods Wilderness / Monongahela National Forest</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>188. <a href="https://www.google.com/maps/search/?api=1&query=Bear+Rocks+Preserve+Dolly+Sods+Wilderness+/+Monongahela+National+Forest+WV">Bear Rocks Preserve</a></b> — Dolly Sods Wilderness / Monongahela National Forest, Davis
+<li><b>206. <a href="https://www.google.com/maps/search/?api=1&query=Bear+Rocks+Preserve+Dolly+Sods+Wilderness+/+Monongahela+National+Forest+WV">Bear Rocks Preserve</a></b> — Dolly Sods Wilderness / Monongahela National Forest, Davis
 <ul>
 <li><b>Best for:</b> Viewpoint / Sunrise over the Allegheny Front from wind-carved sandstone boulders — Kelley &amp; Carl start Day 2 of their West Virginia itinerary with sunrise at Bear Rocks Preserve, the Dolly Sods Wilderness overlook where weathered sandstone boulders frame a vast view east over the Allegheny Front — one of the most famous sunrise spots in the state.</li>
 <li>Coordinates from Wikipedia/Mapcarta for Bear Rocks Preserve.</li>
@@ -4687,7 +4995,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Fayetteville</h4>
 <h5>Lodging</h5>
 <ul>
-<li><b>189. <a href="https://www.google.com/maps/search/?api=1&query=Hill+Hall+Hotel+Fayetteville+WV">Hill Hall Hotel</a></b> — Fayetteville, Fayetteville
+<li><b>207. <a href="https://www.google.com/maps/search/?api=1&query=Hill+Hall+Hotel+Fayetteville+WV">Hill Hall Hotel</a></b> — Fayetteville, Fayetteville
 <ul>
 <li><b>Best for:</b> Lodging / Boutique hotel in a former school — Out of all the places Kelley &amp; Carl have stayed while visiting New River Gorge National Park, this is their favorite: the Hill Hall Hotel, Fayetteville&#x27;s former high school and middle school turned boutique hotel, just 7 minutes from the Canyon Rim Visitor Center — with Patsy&#x27;s restaurant and bar, a courtyard fire pit, a cozy lounge and a 24-hour pantry, all nodding to its school days.</li>
 <li>135 High Street, Fayetteville; coordinates from the hotel&#x27;s place listing (38.053438, -81.10754).</li>
@@ -4702,7 +5010,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Monongahela National Forest</h4>
 <h5>Boardwalk</h5>
 <ul>
-<li><b>190. <a href="https://www.google.com/maps/search/?api=1&query=Cranberry Glades Botanical Area, Monongahela National Forest, Hillsboro, West Virginia">Cranberry Glades Botanical Area</a></b> — Monongahela National Forest, Hillsboro
+<li><b>208. <a href="https://www.google.com/maps/search/?api=1&query=Cranberry Glades Botanical Area, Monongahela National Forest, Hillsboro, West Virginia">Cranberry Glades Botanical Area</a></b> — Monongahela National Forest, Hillsboro
 <ul>
 <li><b>Best for:</b> Boardwalk / Boreal bogs in the Monongahela high country — A stop on their 3-day West Virginia fall itinerary (and their WV fall favorites list): Cranberry Glades — the boardwalk loop (about a half mile) through high-elevation boreal bogs of sphagnum moss and carnivorous plants, a Canadian ecosystem stranded in the West Virginia mountains.</li>
 <li>Coordinates: USFS official lat/long for the Cranberry Glades boardwalk.</li>
@@ -4717,7 +5025,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>191. <a href="https://www.google.com/maps/search/?api=1&query=Highland Scenic Highway, Monongahela National Forest, Hillsboro, West Virginia">Highland Scenic Highway</a></b> — Monongahela National Forest, Hillsboro
+<li><b>209. <a href="https://www.google.com/maps/search/?api=1&query=Highland Scenic Highway, Monongahela National Forest, Hillsboro, West Virginia">Highland Scenic Highway</a></b> — Monongahela National Forest, Hillsboro
 <ul>
 <li><b>Best for:</b> Scenic drive / 43-mile National Scenic Byway — A stop on their 3-day West Virginia fall itinerary (and their WV fall favorites list): the Highland Scenic Highway — a 43-mile National Scenic Byway (Route 150 parkway plus Routes 39/55) over some of the highest country in West Virginia, from Richwood to US-219 near Marlinton.</li>
 <li>Coordinates: USFS Cranberry Mountain Nature Center point at the Route 150 / Routes 39-55 junction, the parkway&#x27;s southern gateway.</li>
@@ -4732,7 +5040,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>192. <a href="https://www.google.com/maps/search/?api=1&query=Spruce+Knob+Monongahela+National+Forest+WV">Spruce Knob</a></b> — Monongahela National Forest, Circleville
+<li><b>210. <a href="https://www.google.com/maps/search/?api=1&query=Spruce+Knob+Monongahela+National+Forest+WV">Spruce Knob</a></b> — Monongahela National Forest, Circleville
 <ul>
 <li><b>Best for:</b> Viewpoint / Highest point in West Virginia (4,863 ft) — Day 2 of Kelley &amp; Carl&#x27;s West Virginia itinerary drives up to Spruce Knob, the highest point in West Virginia at 4,863 feet — a paved road to a summit observation tower above a windswept spruce forest, with views across the Alleghenies.</li>
 <li>Coordinates from the USFS Spruce Knob place record; Wikipedia agrees (38.69972, -79.53278).</li>
@@ -4749,7 +5057,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Nelson Rocks</h4>
 <h5>Adventure</h5>
 <ul>
-<li><b>193. <a href="https://www.google.com/maps/search/?api=1&query=NRocks+Via+Ferrata+Nelson+Rocks+WV">NRocks Via Ferrata</a></b> — Nelson Rocks, Circleville
+<li><b>211. <a href="https://www.google.com/maps/search/?api=1&query=NRocks+Via+Ferrata+Nelson+Rocks+WV">NRocks Via Ferrata</a></b> — Nelson Rocks, Circleville
 <ul>
 <li><b>Best for:</b> Adventure / Via ferrata on twin sandstone fins — Kelley &amp; Carl call the NRocks via ferrata at Circleville an East Coast bucket-list adventure: one of the only via ferratas on the East Coast and the longest east of the Mississippi — over 1,000 feet of climbing on cables and rungs across twin sandstone fins and a suspension bridge, clipped in the whole way.</li>
 <li>Pin is the Nelson Rocks summit point from OpenStreetMap.</li>
@@ -4768,7 +5076,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>New River Gorge National Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>194. <a href="https://www.google.com/maps/search/?api=1&query=Wolf+Creek+Falls+New+River+Gorge+WV">Wolf Creek Falls</a></b> — New River Gorge National Park, Fayetteville
+<li><b>212. <a href="https://www.google.com/maps/search/?api=1&query=Wolf+Creek+Falls+New+River+Gorge+WV">Wolf Creek Falls</a></b> — New River Gorge National Park, Fayetteville
 <ul>
 <li><b>Best for:</b> Waterfall — Amory&#x27;s #5 unique national park waterfall: Wolf Creek Falls in New River Gorge — a wide, moss-covered cascade where water seeps and sheets over rocks beside the hiking trail.</li>
 <li>Approximate pin — it sits on Wolf Creek by Fayette Station Road (the USGS place-name point for the creek); the falls itself is not a separately mapped feature.</li>
@@ -4783,7 +5091,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>New River Gorge National Park and Preserve</h4>
 <h5>Adventure</h5>
 <ul>
-<li><b>195. <a href="https://www.google.com/maps/search/?api=1&query=New+River+Gorge+Bridge+Walk+New+River+Gorge+National+Park+and+Preserve+WV">New River Gorge Bridge Walk</a></b> — New River Gorge National Park and Preserve, Fayetteville
+<li><b>213. <a href="https://www.google.com/maps/search/?api=1&query=New+River+Gorge+Bridge+Walk+New+River+Gorge+National+Park+and+Preserve+WV">New River Gorge Bridge Walk</a></b> — New River Gorge National Park and Preserve, Fayetteville
 <ul>
 <li><b>Best for:</b> Adventure / Guided catwalk walk 876 ft above the New River, under the bridge deck — Day 4 of Kelley &amp; Carl&#x27;s West Virginia itinerary: the Bridge Walk, a guided walk along the 2-foot-wide catwalk beneath the New River Gorge Bridge — 3,030 feet across and 876 feet above the river, harnessed to a safety cable the whole way.</li>
 <li>Coordinates are the New River Gorge Bridge&#x27;s (Wikipedia).</li>
@@ -4807,7 +5115,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>196. <a href="https://www.google.com/maps/search/?api=1&query=Endless+Wall+Trail+New+River+Gorge+National+Park+and+Preserve+WV">Endless Wall Trail</a></b> — New River Gorge National Park and Preserve, Fayetteville
+<li><b>214. <a href="https://www.google.com/maps/search/?api=1&query=Endless+Wall+Trail+New+River+Gorge+National+Park+and+Preserve+WV">Endless Wall Trail</a></b> — New River Gorge National Park and Preserve, Fayetteville
 <ul>
 <li><b>Best for:</b> Hike / Cliff-edge trail along the gorge rim, past Diamond Point — From Kelley &amp; Carl&#x27;s fall-hikes list: &#x27;one of our favorite trails in New River Gorge National Park that zig zags along the cliff edges on the gorge&#x27; — about 5.4 miles round trip (the Fern Creek-Nuttallburg out-and-back) with 508 ft of gain. Also on their most-rewarding and perfect-hikes lists.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/endless-wall">Trail page</a></li>
@@ -4841,7 +5149,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>197. <a href="https://www.google.com/maps/search/?api=1&query=Kaymoor+Miners+Trail+New+River+Gorge+National+Park+and+Preserve+WV">Kaymoor Miners Trail</a></b> — New River Gorge National Park and Preserve, Fayetteville
+<li><b>215. <a href="https://www.google.com/maps/search/?api=1&query=Kaymoor+Miners+Trail+New+River+Gorge+National+Park+and+Preserve+WV">Kaymoor Miners Trail</a></b> — New River Gorge National Park and Preserve, Fayetteville
 <ul>
 <li><b>Best for:</b> Hiking / Mine ruins and an 821-step staircase — One of Kelley &amp; Carl&#x27;s three favorite New River Gorge hikes — the Kaymoor Miners Trail, descending past the old mine site and its famous staircase to the ruins of the Kaymoor coal camp at river level.</li>
 </ul>
@@ -4851,7 +5159,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>198. <a href="https://www.google.com/maps/search/?api=1&query=Long+Point+Trail+New+River+Gorge+National+Park+and+Preserve+WV">Long Point Trail</a></b> — New River Gorge National Park and Preserve, Fayetteville
+<li><b>216. <a href="https://www.google.com/maps/search/?api=1&query=Long+Point+Trail+New+River+Gorge+National+Park+and+Preserve+WV">Long Point Trail</a></b> — New River Gorge National Park and Preserve, Fayetteville
 <ul>
 <li><b>Best for:</b> Hiking / The classic bridge viewpoint — One of Kelley &amp; Carl&#x27;s three favorite New River Gorge hikes — the Long Point Trail, an easy walk out to a rock point staring straight at the New River Gorge Bridge.</li>
 </ul>
@@ -4867,13 +5175,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Cy0bbB7uX3x/">3-day West Virginia fall itinerary</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/CymJZRxu65I/">Favorite West Virginia fall locations</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/Dgiv23xljok/">Best hikes of 2026</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Landmark</h5>
 <ul>
-<li><b>199. <a href="https://www.google.com/maps/search/?api=1&query=New+River+Gorge+Bridge+New+River+Gorge+National+Park+and+Preserve+WV">New River Gorge Bridge</a></b> — New River Gorge National Park and Preserve, Fayetteville
+<li><b>217. <a href="https://www.google.com/maps/search/?api=1&query=New+River+Gorge+Bridge+New+River+Gorge+National+Park+and+Preserve+WV">New River Gorge Bridge</a></b> — New River Gorge National Park and Preserve, Fayetteville
 <ul>
 <li><b>Best for:</b> Landmark / Bridge Day — BASE jumping off the 876-ft bridge — Kelley &amp; Carl&#x27;s Bridge Day feature: once a year, on the third Saturday of October, West Virginia&#x27;s largest single-day festival closes the 876-foot New River Gorge Bridge so BASE jumpers can leap — and be catapulted — off it, with rappelling, catwalk walks, a 5K, food trucks and local art; you can also watch the jumpers from riverside Fayette Station Road.</li>
 </ul>
@@ -4889,7 +5198,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>200. <a href="https://www.google.com/maps/search/?api=1&query=Grandview+New+River+Gorge+National+Park+and+Preserve+WV">Grandview</a></b> — New River Gorge National Park and Preserve, Beckley
+<li><b>218. <a href="https://www.google.com/maps/search/?api=1&query=Grandview+New+River+Gorge+National+Park+and+Preserve+WV">Grandview</a></b> — New River Gorge National Park and Preserve, Beckley
 <ul>
 <li><b>Best for:</b> Overlook / The gorge&#x27;s grandest rim view — Grandview is one of Kelley &amp; Carl&#x27;s favorite New River Gorge spots — the park&#x27;s namesake overlook, 1,400 feet above the river, with the Main Overlook rim view and trails like Turkey Spur and Castle Rock.</li>
 </ul>
@@ -4907,7 +5216,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>201. <a href="https://www.google.com/maps/search/?api=1&query=Fayette Station Road, New River Gorge National Park and Preserve, Fayetteville, West Virginia">Fayette Station Road</a></b> — New River Gorge National Park and Preserve, Fayetteville
+<li><b>219. <a href="https://www.google.com/maps/search/?api=1&query=Fayette Station Road, New River Gorge National Park and Preserve, Fayetteville, West Virginia">Fayette Station Road</a></b> — New River Gorge National Park and Preserve, Fayetteville
 <ul>
 <li><b>Best for:</b> Scenic drive / The one-way road under the New River Gorge Bridge — The finale drive of their 3-day West Virginia fall itinerary: Fayette Station Road — the winding, mostly one-way road (about 7–8 miles, 30–45 minutes) that switchbacks down to river level and passes directly underneath the New River Gorge Bridge.</li>
 <li>Coordinates: route point at river level (OpenStreetMap via aroundus).</li>
@@ -4921,7 +5230,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Underrated park</h5>
 <ul>
-<li><b>202. <a href="https://www.google.com/maps/search/?api=1&query=New+River+Gorge+National+Park+and+Preserve+New+River+Gorge+National+Park+and+Preserve+WV">New River Gorge National Park and Preserve</a></b> — New River Gorge National Park and Preserve, Oak Hill
+<li><b>220. <a href="https://www.google.com/maps/search/?api=1&query=New+River+Gorge+National+Park+and+Preserve+New+River+Gorge+National+Park+and+Preserve+WV">New River Gorge National Park and Preserve</a></b> — New River Gorge National Park and Preserve, Oak Hill
 <ul>
 <li><b>Best for:</b> Underrated park — His #5 in &#x27;5 Most Underrated National Parks&#x27; (of the 63 he has visited): autumn-colored forests, the large steel arch bridge spanning the gorge, the river below, and a mossy waterfall.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point in its southern district.</li>
@@ -4948,13 +5257,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>203. <a href="https://www.google.com/maps/search/?api=1&query=Canyon+Rim+Overlook+Boardwalk+New+River+Gorge+National+Park+and+Preserve+WV">Canyon Rim Overlook Boardwalk</a></b> — New River Gorge National Park and Preserve, Lansing
+<li><b>221. <a href="https://www.google.com/maps/search/?api=1&query=Canyon+Rim+Overlook+Boardwalk+New+River+Gorge+National+Park+and+Preserve+WV">Canyon Rim Overlook Boardwalk</a></b> — New River Gorge National Park and Preserve, Lansing
 <ul>
 <li><b>Best for:</b> Viewpoint / Boardwalk overlook of the New River Gorge Bridge — On Day 3 of Kelley &amp; Carl&#x27;s West Virginia itinerary, the Canyon Rim Overlook Boardwalk at the Canyon Rim Visitor Center descends by boardwalk and stairs to a lower viewpoint staring straight at the New River Gorge Bridge, 876 feet above the river.</li>
 <li>Coordinates for the boardwalk&#x27;s lower viewpoint (annestravels.net GPS); the NPS Canyon Rim Visitor Center sits just east at 38.070087, -81.07588.</li>
@@ -4973,7 +5284,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Sandstone Falls (New River Gorge)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>204. <a href="https://www.google.com/maps/search/?api=1&query=Sandstone+Falls+WV">Sandstone Falls</a></b> — Sandstone Falls (New River Gorge), Hinton
+<li><b>222. <a href="https://www.google.com/maps/search/?api=1&query=Sandstone+Falls+WV">Sandstone Falls</a></b> — Sandstone Falls (New River Gorge), Hinton
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #19 in @discovery_matt&#x27;s &#x27;The 40 Best Waterfalls in the Eastern U.S.&#x27; (2026 edition) — one of his editorial picks for the East&#x27;s best waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/sandstone-falls-boardwalk">Trail page</a></li>
@@ -4993,7 +5304,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Seneca Rocks National Recreation Area</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>205. <a href="https://www.google.com/maps/search/?api=1&query=Seneca+Rocks+Seneca+Rocks+National+Recreation+Area+WV">Seneca Rocks</a></b> — Seneca Rocks National Recreation Area, Seneca Rocks
+<li><b>223. <a href="https://www.google.com/maps/search/?api=1&query=Seneca+Rocks+Seneca+Rocks+National+Recreation+Area+WV">Seneca Rocks</a></b> — Seneca Rocks National Recreation Area, Seneca Rocks
 <ul>
 <li><b>Best for:</b> Hike / Tuscarora sandstone fins with an observation platform on top — From Kelley &amp; Carl&#x27;s fall-hikes list: &#x27;a bucket list West Virginia hike with crazy rock faces&#x27; — about 3.7 miles round trip with 849 ft of gain up the Seneca Rocks Trail to the observation platform between the fins.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/seneca-rocks">Trail page</a></li>
@@ -5016,7 +5327,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Spruce Knob-Seneca Rocks National Recreation Area</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>206. <a href="https://www.google.com/maps/search/?api=1&query=Seneca Rocks Trail, Spruce Knob-Seneca Rocks National Recreation Area, Seneca Rocks, West Virginia">Seneca Rocks Trail</a></b> — Spruce Knob-Seneca Rocks National Recreation Area, Seneca Rocks
+<li><b>224. <a href="https://www.google.com/maps/search/?api=1&query=Seneca Rocks Trail, Spruce Knob-Seneca Rocks National Recreation Area, Seneca Rocks, West Virginia">Seneca Rocks Trail</a></b> — Spruce Knob-Seneca Rocks National Recreation Area, Seneca Rocks
 <ul>
 <li><b>Best for:</b> Hike / Observation platform with rock-face views — The West Virginia hike in Kelley &amp; Carl’s drone reel: the Seneca Rocks Trail, 3.7 mi round trip, moderate, 856 ft of gain, climbing through hardwood forest and switchbacks to an observation platform just below the top of the 900-ft quartzite fins — with a knife-edged ridge at the top to be careful on.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/west-virginia/seneca-rocks">Trail page</a></li>
@@ -5033,7 +5344,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 ## Midwest Region {#midwest}
 
-**175 places · Illinois, Indiana, Kansas, Michigan, Minnesota, Missouri, Nebraska, North Dakota, Ohio, South Dakota, Wisconsin**
+**176 places · Illinois, Indiana, Kansas, Michigan, Minnesota, Missouri, Nebraska, North Dakota, Ohio, South Dakota, Wisconsin**
 
 <details><summary><b>Illinois</b> — 43 places</summary>
 <h4>Adler Planetarium</h4>
@@ -5770,6 +6081,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -6104,7 +6416,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>Michigan</b> — 20 places</summary>
+<details><summary><b>Michigan</b> — 21 places</summary>
 <h4>Beaver Island</h4>
 <h5>Stargazing · Northern lights over Lake Michigan</h5>
 <ul>
@@ -6181,9 +6493,23 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </li>
 </ul>
 <h4>Isle Royale National Park</h4>
+<h5>Favorite shot</h5>
+<ul>
+<li><b>77. <a href="https://www.google.com/maps/search/?api=1&query=Lane Cove Campground, Isle Royale National Park, Houghton, Michigan">Lane Cove Campground</a></b> — Isle Royale National Park, Houghton
+<ul>
+<li><b>Best for:</b> Favorite shot / Isle Royale — Amory&#x27;s favorite shot in Isle Royale: Lane Cove Campground on the north shore, 5 sites, no motorboat access.</li>
+<li>Coordinates: NPS content via Recreation.gov RIDB, Lane Cove Campground (48.144907, -88.557679).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
 <h5>Solitude</h5>
 <ul>
-<li><b>77. <a href="https://www.google.com/maps/search/?api=1&query=Isle+Royale+National+Park+MI">Isle Royale National Park</a></b> — Isle Royale National Park, Rock Harbor
+<li><b>78. <a href="https://www.google.com/maps/search/?api=1&query=Isle+Royale+National+Park+MI">Isle Royale National Park</a></b> — Isle Royale National Park, Rock Harbor
 <ul>
 <li><b>Best for:</b> Solitude — Ranked #3 for solitude, a remote island of forests and lakes reached only by boat or seaplane, with wolf howls at night.</li>
 </ul>
@@ -6192,6 +6518,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DfDGoIcv13_/">5 National Parks for Deafening Silence (solitude)</a> by @amorywild (#3 in that reel)</li>
 <li><a href="https://www.instagram.com/p/DfhnyRAlb-N/">57 parks down — our favorite parks, by category</a> by @katieandjoeonthego</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -6199,7 +6526,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Keweenaw Peninsula</h4>
 <h5>Winter base</h5>
 <ul>
-<li><b>78. <a href="https://www.google.com/maps/search/?api=1&query=Keweenaw Peninsula, Keweenaw Peninsula, Copper Harbor, Michigan">Keweenaw Peninsula</a></b> — Keweenaw Peninsula, Copper Harbor
+<li><b>79. <a href="https://www.google.com/maps/search/?api=1&query=Keweenaw Peninsula, Keweenaw Peninsula, Copper Harbor, Michigan">Keweenaw Peninsula</a></b> — Keweenaw Peninsula, Copper Harbor
 <ul>
 <li><b>Best for:</b> Winter base / Snowiest corner of the Midwest — skiing, frozen falls, sauna — #3 on her list: Michigan&#x27;s Keweenaw Peninsula, which she says gets more snow than anywhere else in the Midwest. Her winter plans there center on skiing, frozen waterfalls and a sauna. The peninsula juts north into Lake Superior from Michigan&#x27;s Upper Peninsula.</li>
 <li>Pin point: Copper Harbor, the village at the peninsula&#x27;s northern tip (Wikipedia / USGS GNIS) — the reel recommends the peninsula as a whole, not one specific site.</li>
@@ -6214,7 +6541,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Palms Book State Park</h4>
 <h5>Spring · Self-propelled raft over turquoise water</h5>
 <ul>
-<li><b>79. <a href="https://www.google.com/maps/search/?api=1&query=Kitch-iti-kipi+Michigan">Kitch-iti-kipi</a></b> — Palms Book State Park, Manistique
+<li><b>80. <a href="https://www.google.com/maps/search/?api=1&query=Kitch-iti-kipi+Michigan">Kitch-iti-kipi</a></b> — Palms Book State Park, Manistique
 <ul>
 <li><b>Best for:</b> Spring · Self-propelled raft over turquoise water — Michigan&#x27;s largest freshwater spring, inside Palms Book State Park: turquoise water so crystal clear you can see straight to the bottom, at a constant 45°F, viewed from a self-propelled wooden observation raft you crank across the spring yourself. Open year-round; a Michigan Recreation Passport (state park pass) is required. No swimming or fishing, but it&#x27;s pet friendly and ADA accessible.</li>
 </ul>
@@ -6229,7 +6556,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Pictured Rocks National Lakeshore</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>80. <a href="https://www.google.com/maps/search/?api=1&query=Pictured Rocks National Lakeshore, Munising, Michigan">Pictured Rocks National Lakeshore</a></b> — Pictured Rocks National Lakeshore, Munising
+<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Pictured Rocks National Lakeshore, Munising, Michigan">Pictured Rocks National Lakeshore</a></b> — Pictured Rocks National Lakeshore, Munising
 <ul>
 <li><b>Best for:</b> Hike / Turquoise water and sandstone cliffs along Lake Superior — The reel opens on Pictured Rocks&#x27; turquoise water and sandstone cliffs with a natural arch — the first of 10 epic USA hikes. 42 miles of Lake Superior shoreline with 13 miles of colorful sandstone cliffs northeast of Munising.</li>
 <li>Coordinates: park coordinates per Wikipedia (46.56222, -86.31250). First national lakeshore in the US (1966), 73,236 acres, 42 mi of Lake Superior shoreline. Reel shows the lakeshore generally, no specific trail named — park-level pin.</li>
@@ -6244,7 +6571,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike · 10-mile loop past two falls to Chapel Rock</h5>
 <ul>
-<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Chapel+Loop+Trail+Pictured+Rocks+MI">Chapel Loop Trail</a></b> — Pictured Rocks National Lakeshore, Munising
+<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Chapel+Loop+Trail+Pictured+Rocks+MI">Chapel Loop Trail</a></b> — Pictured Rocks National Lakeshore, Munising
 <ul>
 <li><b>Best for:</b> Hike · 10-mile loop past two falls to Chapel Rock — The reel&#x27;s Michigan pick at 10 miles: the Chapel Loop in Pictured Rocks, past Mosquito Falls and Chapel Falls to Chapel Rock and the Lake Superior shoreline beaches.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/michigan/mosquito-falls-and-chapel-falls-via-chapel-loop">Trail page</a></li>
@@ -6261,7 +6588,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Miners Castle Overlook, Pictured Rocks National Lakeshore, Michigan">Miners Castle Overlook</a></b> — Pictured Rocks National Lakeshore, Munising
+<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Miners Castle Overlook, Pictured Rocks National Lakeshore, Michigan">Miners Castle Overlook</a></b> — Pictured Rocks National Lakeshore, Munising
 <ul>
 <li><b>Best for:</b> Viewpoint / Drive-up cliff overlook over Lake Superior — The only place in the park where you can drive to overlooks on the cliff — a sandstone turret jutting into turquoise Lake Superior water, with Grand Island across the water. A short paved, wheelchair-accessible trail from the parking lot leads to three overlooks (about a 1/2-mi loop); stairs lead down to the lower overlook right by the castle.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/michigan/miners-castle-overlook">Trail page</a></li>
@@ -6276,7 +6603,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Chapel+Falls+Pictured+Rocks">Chapel Falls</a></b> — Pictured Rocks National Lakeshore, Munising
+<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Chapel+Falls+Pictured+Rocks">Chapel Falls</a></b> — Pictured Rocks National Lakeshore, Munising
 <ul>
 <li><b>Best for:</b> Waterfall / Hike · Cascading falls on the Chapel Loop — The reel opens at Chapel Falls — a cascading waterfall in the forest on the Chapel Loop in Pictured Rocks: Chapel Creek drops about 60 feet over sandstone ledges on its way to Chapel Lake. (The loop&#x27;s other pin, Chapel Rock, is on the lakeshore section of the same trail.)</li>
 </ul>
@@ -6287,7 +6614,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Miners+Falls+Michigan">Miners Falls</a></b> — Pictured Rocks National Lakeshore, Munising
+<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Miners+Falls+Michigan">Miners Falls</a></b> — Pictured Rocks National Lakeshore, Munising
 <ul>
 <li><b>Best for:</b> Waterfall / Hike · Powerful 50-foot falls you can stand beside — The reel&#x27;s finale: Miners Falls in Pictured Rocks — a powerful ~50-foot waterfall where the Miners River plunges over a sandstone outcrop; he stands close to the falls on the wet rocks giving a thumbs-up. A short gravel trail from the Miners Castle area parking leads to viewing platforms above and beside the drop.</li>
 </ul>
@@ -6297,7 +6624,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Mosquito Falls, Pictured Rocks National Lakeshore, Michigan">Mosquito Falls</a></b> — Pictured Rocks National Lakeshore, Munising
+<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Mosquito Falls, Pictured Rocks National Lakeshore, Michigan">Mosquito Falls</a></b> — Pictured Rocks National Lakeshore, Munising
 <ul>
 <li><b>Best for:</b> Waterfall / Small three-tier falls on the Chapel Loop — The first of the two falls on the Chapel Loop hike she recommends — a small, secluded waterfall pouring down three rock shelves (about 8 ft at the tallest drop) on the Mosquito River, ~0.9 mi from the Chapel-Mosquito trailhead. No dogs allowed on the trail; river otters and beavers live along the stream.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/michigan/mosquito-falls-from-chapel-road">Trail page</a></li>
@@ -6309,7 +6636,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Munising Falls, Pictured Rocks National Lakeshore, Michigan">Munising Falls</a></b> — Pictured Rocks National Lakeshore, Munising
+<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Munising Falls, Pictured Rocks National Lakeshore, Michigan">Munising Falls</a></b> — Pictured Rocks National Lakeshore, Munising
 <ul>
 <li><b>Best for:</b> Waterfall / 50-ft falls in a shaded sandstone canyon — A 50-foot waterfall dropping over a sandstone cliff into a shaded canyon on Munising Creek, right at the edge of town — normally a very short paved, wheelchair-accessible walk from the Munising Falls Visitor Center (1505 Sand Point Rd).</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/michigan/munising-falls-trail">Trail page</a></li>
@@ -6325,7 +6652,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Porcupine Mountains Wilderness State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Escarpment Trail, Porcupine Mountains Wilderness State Park, Ontonagon, Michigan">Escarpment Trail</a></b> — Porcupine Mountains Wilderness State Park, Ontonagon
+<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Escarpment Trail, Porcupine Mountains Wilderness State Park, Ontonagon, Michigan">Escarpment Trail</a></b> — Porcupine Mountains Wilderness State Park, Ontonagon
 <ul>
 <li><b>Best for:</b> Hike / Ridgeline trail above Lake of the Clouds — A ridgeline trail in Porcupine Mountains Wilderness State Park, following the escarpment above Lake of the Clouds — the park&#x27;s most scenic stretch, with sheer cliffs and grand views over the lake. About 4 miles point-to-point from the Lake of the Clouds lot to the Government Peak trailhead; Michigan Recreation Passport required for vehicle entry.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/michigan/escarpment-trail--2">Trail page</a></li>
@@ -6340,7 +6667,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Lake+of+the+Clouds+Porcupine+Mountains+MI">Lake of the Clouds</a></b> — Porcupine Mountains Wilderness State Park, Ontonagon
+<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Lake+of+the+Clouds+Porcupine+Mountains+MI">Lake of the Clouds</a></b> — Porcupine Mountains Wilderness State Park, Ontonagon
 <ul>
 <li><b>Best for:</b> Viewpoint — Andrew&#x27;s take: &#x27;Some places make you stop and appreciate just how beautiful the world really is.&#x27; Lake of the Clouds, tucked in the heart of Michigan&#x27;s Porcupine Mountains Wilderness State Park, is one of those places that never fails to impress — his photos catch it in full fall color.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -6355,7 +6682,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Sugarloaf Mountain Natural Area</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Sugarloaf Mountain, Marquette, Michigan">Sugarloaf Mountain</a></b> — Sugarloaf Mountain Natural Area, Marquette
+<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Sugarloaf Mountain, Marquette, Michigan">Sugarloaf Mountain</a></b> — Sugarloaf Mountain Natural Area, Marquette
 <ul>
 <li><b>Best for:</b> Hike / Short summit climb with Lake Superior views — A short, popular climb above Marquette — a 1.2-mile loop with easy and difficult route options, wooden stairs on the final ascent, and three observation decks at the summit with panoramic Lake Superior views.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/michigan/sugarloaf-mountain">Trail page</a></li>
@@ -6371,7 +6698,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Torch Lake</h4>
 <h5>Fall colors</h5>
 <ul>
-<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Torch+Lake+Michigan">Torch Lake</a></b> — Torch Lake, Alden
+<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Torch+Lake+Michigan">Torch Lake</a></b> — Torch Lake, Alden
 <ul>
 <li><b>Best for:</b> Fall colors — The &#x27;Caribbean of the Midwest&#x27; in autumn: Torch Lake&#x27;s turquoise, crystal-clear water and shallow sandbars ringed by peak fall color — the reel&#x27;s drone shots show deep blue open water against shores of red and gold. The caption pitches the area&#x27;s wineries and orchards as a perfect Michigan fall road trip.</li>
 <li>Pin is OpenStreetMap&#x27;s point for the long Torch Lake near Traverse City (Antrim County) — not the smaller Torch Lake in the Keweenaw Peninsula.</li>
@@ -6386,7 +6713,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Wagner Falls Scenic Site</h4>
 <h5>Waterfall · Small wooded falls on a short boardwalk walk</h5>
 <ul>
-<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Wagner+Falls+Michigan">Wagner Falls</a></b> — Wagner Falls Scenic Site, Munising
+<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=Wagner+Falls+Michigan">Wagner Falls</a></b> — Wagner Falls Scenic Site, Munising
 <ul>
 <li><b>Best for:</b> Waterfall · Small wooded falls on a short boardwalk walk — One of the reel&#x27;s Michigan fall stops: Wagner Falls, a smaller wooded waterfall just south of Munising, reached by a short boardwalk trail through the pines — Wagner Creek cascades over rock shelves in a hemlock-shaded gorge.</li>
 </ul>
@@ -6403,7 +6730,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Artist Point</h4>
 <h5>Sunrise</h5>
 <ul>
-<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=Artist Point, Artist Point, Grand Marais, Minnesota">Artist Point</a></b> — Artist Point, Grand Marais
+<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Artist Point, Artist Point, Grand Marais, Minnesota">Artist Point</a></b> — Artist Point, Grand Marais
 <ul>
 <li><b>Best for:</b> Sunrise / Sub-zero sunrise over frozen Lake Superior — #1 on her Lake Superior winter bucket list: watching sunrise at Artist Point in Grand Marais, Minnesota, over the frozen lake when it is 20 degrees below zero or colder. The rocky point is minutes from a parking lot; her advice is to dress warm, stay back from the water&#x27;s edge, and wear microspikes.</li>
 <li>Coordinates: Minnesota Biodiversity Atlas (Bell Museum) locality point for Artist Point, the northern tip of the Grand Marais harbor peninsula.</li>
@@ -6418,7 +6745,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Palisade Head</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Palisade+Head+Silver+Bay+MN">Palisade Head</a></b> — Palisade Head, Silver Bay
+<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Palisade+Head+Silver+Bay+MN">Palisade Head</a></b> — Palisade Head, Silver Bay
 <ul>
 <li><b>Best for:</b> Viewpoint — One of John Walberg&#x27;s all-time favorite views on Minnesota&#x27;s North Shore: standing on top of Palisade Head looking out over the endless blue of Lake Superior — towering cliffs, huge views, and fresh air. His verdict: a place he&#x27;ll never get tired of visiting, and a must for any North Shore trip&#x27;s bucket list.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -6433,7 +6760,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Voyageurs National Park</h4>
 <h5>Lake country · Misty dawn lakes in the North Woods</h5>
 <ul>
-<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Voyageurs+National+Park">Voyageurs National Park</a></b> — Voyageurs National Park, International Falls
+<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Voyageurs+National+Park">Voyageurs National Park</a></b> — Voyageurs National Park, International Falls
 <ul>
 <li><b>Best for:</b> Lake country · Misty dawn lakes in the North Woods — One of the stops in Ted&#x27;s serene bucket-list montage &#x27;Places in the USA you need to visit before you die.&#x27; Mist rising over a calm lake at dawn — Minnesota&#x27;s water-based national park, a maze of island lakes on the Canadian border explored by boat and houseboat.</li>
 </ul>
@@ -6441,6 +6768,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/reel/Dfc7s0XMtxX/">Places in the USA you need to visit before you die</a> by @tedsalwaystraveling</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -6451,7 +6780,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cosmo Park</h4>
 <h5>Playground park · Huge themed playgrounds</h5>
 <ul>
-<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Cosmo+Park+Columbia+MO">Cosmo Park</a></b> — Cosmo Park, Columbia
+<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Cosmo+Park+Columbia+MO">Cosmo Park</a></b> — Cosmo Park, Columbia
 <ul>
 <li><b>Best for:</b> Playground park · Huge themed playgrounds — Columbia&#x27;s big playground stop (1615 Business Loop 70 W): multiple huge playgrounds with unique features and fun themes — don&#x27;t miss the classic rocket climber and racing slides. The reel&#x27;s tip: make a left at the roundabout when entering the park for the playgrounds.</li>
 </ul>
@@ -6465,7 +6794,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dogwood Canyon Nature Park</h4>
 <h5>Nature park</h5>
 <ul>
-<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Dogwood Canyon Nature Park, Lampe, Missouri">Dogwood Canyon Nature Park</a></b> — Dogwood Canyon Nature Park, Lampe
+<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=Dogwood Canyon Nature Park, Lampe, Missouri">Dogwood Canyon Nature Park</a></b> — Dogwood Canyon Nature Park, Lampe
 <ul>
 <li><b>Best for:</b> Nature park / Waterfalls, mill and wildlife tram — Ask anyone who&#x27;s made the trip — the drive is worth every mile. A 10,000-acre Ozark preserve straddling the Missouri-Arkansas border: a multi-tiered waterfall into a green pool, the historic stone-and-timber mill over the water, trout fishing, and a two-hour wildlife tram past bison, elk and longhorns.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/missouri/dogwood-canyon">Trail page</a></li>
@@ -6481,7 +6810,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Gateway Arch National Park</h4>
 <h5>Visitor center</h5>
 <ul>
-<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=Gateway Arch National Park, Gateway Arch National Park, St. Louis, Missouri">Gateway Arch National Park</a></b> — Gateway Arch National Park, St. Louis
+<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Gateway Arch National Park, Gateway Arch National Park, St. Louis, Missouri">Gateway Arch National Park</a></b> — Gateway Arch National Park, St. Louis
 <ul>
 <li><b>Best for:</b> Visitor center / Favorite visitor center experience of 57 parks — Gateway Arch National Park earns the title &#x27;Favorite Visitor Center Experience&#x27; on Katie &amp; Joe&#x27;s favorites list. &#x27;57 parks down, and these are the ones we can&#x27;t stop thinking about. Picking one favorite park is impossible, so we gave a bunch of them their own titles instead.&#x27; The 630-foot Arch and its museum on the St. Louis riverfront is the visitor-center stop they single out after 57 of the 64 US national parks.</li>
 <li>Coordinates: Wikipedia park coordinates for Gateway Arch National Park.</li>
@@ -6491,6 +6820,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DfhnyRAlb-N/">57 parks down — our favorite parks, by category</a> by @katieandjoeonthego</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -6498,7 +6829,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Johnson&#x27;s Shut-Ins State Park</h4>
 <h5>Swimming</h5>
 <ul>
-<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Johnson%27s+Shut-Ins+State+Park+Missouri">Johnson&#x27;s Shut-Ins State Park</a></b> — Johnson&#x27;s Shut-Ins State Park, Middle Brook
+<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=Johnson%27s+Shut-Ins+State+Park+Missouri">Johnson&#x27;s Shut-Ins State Park</a></b> — Johnson&#x27;s Shut-Ins State Park, Middle Brook
 <ul>
 <li><b>Best for:</b> Swimming — One of the most unique swims in the Midwest: hundreds of natural pools and chutes the Black River carved into billion-year-old volcanic rock — &#x27;nature&#x27;s own waterpark,&#x27; about 2 hours south of St. Louis. The reel&#x27;s tips: go early in summer (it gets busy), wear water shoes for the slippery rock, and mind the stronger currents with kids.</li>
 <li>Pin sits at the main shut-ins day-use area (OpenStreetMap point for the swimming area&#x27;s supply store) rather than the park boundary centroid. The &#x27;shut-ins&#x27; are narrow channels where the river squeezes through erosion-resistant rhyolite.</li>
@@ -6513,7 +6844,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Katy Trail State Park</h4>
 <h5>Bike ride · Rail-trail along the Missouri River bluffs</h5>
 <ul>
-<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=Katy+Trail+Rocheport+MO">Katy Trail at Rocheport</a></b> — Katy Trail State Park, Rocheport
+<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=Katy+Trail+Rocheport+MO">Katy Trail at Rocheport</a></b> — Katy Trail State Park, Rocheport
 <ul>
 <li><b>Best for:</b> Bike ride · Rail-trail along the Missouri River bluffs — The reel&#x27;s ride: the Katy Trail through Rocheport, right along the Missouri River, with fall colors lighting up the river bluffs — slow, scenic riding through Katy Trail State Park. (The full Katy Trail runs 240 miles across Missouri; this pin is its Rocheport stretch.)</li>
 </ul>
@@ -6528,7 +6859,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mark Twain National Forest</h4>
 <h5>Scenic Drive</h5>
 <ul>
-<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=Glade+Top+Trail+Mark+Twain+National+Forest+MO">Glade Top Trail</a></b> — Mark Twain National Forest, Ava
+<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Glade+Top+Trail+Mark+Twain+National+Forest+MO">Glade Top Trail</a></b> — Mark Twain National Forest, Ava
 <ul>
 <li><b>Best for:</b> Scenic Drive / Fall-color ridge-top byway — Missouri&#x27;s own version of a mountain fall drive — the Glade Top Trail, a 23-mile ridge-top scenic byway inside Mark Twain National Forest. Instead of winding through thick timber, the road cuts across open dolomite glades, so the views open up for miles. Every October the hills below turn into a patchwork of red, orange and gold.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/missouri/glade-top-trail-scenic-drive-ava-to-longrun">Trail page</a></li>
@@ -6544,7 +6875,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Pinnacles Youth Park</h4>
 <h5>Hike · Towering rock pinnacles and fossil hunting</h5>
 <ul>
-<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Pinnacles+Youth+Park+Missouri">Pinnacles Youth Park</a></b> — Pinnacles Youth Park, Sturgeon
+<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Pinnacles+Youth+Park+Missouri">Pinnacles Youth Park</a></b> — Pinnacles Youth Park, Sturgeon
 <ul>
 <li><b>Best for:</b> Hike · Towering rock pinnacles and fossil hunting — One of the most unique places in Missouri: a privately owned park north of Columbia (850 E. Pinnacles Rd, Sturgeon) that&#x27;s open for public day use and feels like a rugged hike out west. Lower trails run along the creek to a shelter bluff for all ages; the real adventure is crossing the creek and taking the narrow, rocky path over the top of the towering rock formations. The spot is full of fossils — look in the creek and across the rocks for thousands of crinoids. Free (donation box at the kiosk); vault restroom; no alcohol, glass or drones. The reel&#x27;s warnings: the upper ledge trails are not for young kids or anyone afraid of heights, don&#x27;t cross the creek when the water is high, and expect wet feet even in summer.</li>
 </ul>
@@ -6559,7 +6890,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Rocheport</h4>
 <h5>Café stop · Mid-ride café and bike shop in town</h5>
 <ul>
-<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Meriwether+Cafe+Rocheport+MO">Meriwether Café and Bike Shop</a></b> — Rocheport, Rocheport
+<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=Meriwether+Cafe+Rocheport+MO">Meriwether Café and Bike Shop</a></b> — Rocheport, Rocheport
 <ul>
 <li><b>Best for:</b> Café stop · Mid-ride café and bike shop in town — The reel&#x27;s mid-ride stop in the middle of Rocheport: a café and bike shop — the pause that makes the day feel like exactly what fall in a small Missouri town should feel like.</li>
 </ul>
@@ -6572,7 +6903,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Small town · Prettiest fall day-trip town on the Missouri River</h5>
 <ul>
-<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=Rocheport+MO">Rocheport</a></b> — Rocheport, Rocheport
+<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=Rocheport+MO">Rocheport</a></b> — Rocheport, Rocheport
 <ul>
 <li><b>Best for:</b> Small town · Prettiest fall day-trip town on the Missouri River — The reel&#x27;s pick for the perfect Missouri fall day trip: a small river town on the Missouri River bluffs — wander the town, see the bluffs at peak fall foliage, and use it as the base for a Katy Trail ride.</li>
 </ul>
@@ -6587,7 +6918,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Rock Bridge Memorial State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=Rock+Bridge+Memorial+State+Park">Rock Bridge Memorial State Park</a></b> — Rock Bridge Memorial State Park, Columbia
+<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=Rock+Bridge+Memorial+State+Park">Rock Bridge Memorial State Park</a></b> — Rock Bridge Memorial State Park, Columbia
 <ul>
 <li><b>Best for:</b> Hike / Cave · Natural rock bridge and Devil&#x27;s Icebox cave — The day trip&#x27;s start (5901 South Highway 163, Columbia): a beautiful state park with amazing fall colors, multiple caves, and a natural rock arch. Take the short Devil&#x27;s Icebox trail along a boardwalk and steps to see the rock bridge and cave entrances.</li>
 </ul>
@@ -6601,7 +6932,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Weston</h4>
 <h5>Small town · Historic downtown, shops and fall orchards</h5>
 <ul>
-<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=Weston+Missouri">Weston</a></b> — Weston, Weston
+<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Weston+Missouri">Weston</a></b> — Weston, Weston
 <ul>
 <li><b>Best for:</b> Small town · Historic downtown, shops and fall orchards — The reel&#x27;s second stop: downtown Weston, with adorable local shops, boutiques and historic streets — plus nearby orchards, seasonal farm activities, and fall events to round out the day trip.</li>
 </ul>
@@ -6615,7 +6946,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Weston Bend State Park</h4>
 <h5>Scenic overlook · Fall hiking above the Missouri River</h5>
 <ul>
-<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Weston+Bend+State+Park+MO">Weston Bend State Park</a></b> — Weston Bend State Park, Weston
+<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Weston+Bend+State+Park+MO">Weston Bend State Park</a></b> — Weston Bend State Park, Weston
 <ul>
 <li><b>Best for:</b> Scenic overlook · Fall hiking above the Missouri River — The reel&#x27;s day-trip anchor, 40 minutes from Kansas City: start at the scenic overlook for sweeping views of the Missouri River valley and fall foliage, then walk the wooded bluff trails (paved and natural-surface options). There&#x27;s a campground too — the creators camped here and recommend it for turning the day trip into a weekend.</li>
 </ul>
@@ -6632,7 +6963,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Robber&#x27;s Cave</h4>
 <h5>Guided tour</h5>
 <ul>
-<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Robber&#x27;s Cave, Lincoln, Nebraska">Robber&#x27;s Cave</a></b> — Robber&#x27;s Cave, Lincoln
+<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Robber&#x27;s Cave, Lincoln, Nebraska">Robber&#x27;s Cave</a></b> — Robber&#x27;s Cave, Lincoln
 <ul>
 <li><b>Best for:</b> Guided tour / Historic sandstone cave — A historic sandstone cave in Lincoln with 5,600 sq ft of hand-carved tunnels and walls covered in carvings dating to the 1860s — past lives as a concert venue, a daycare, brewery storage and a Prohibition speakeasy. Guided tours run daily, about 60 minutes, $23 for adults; tour guide Joel keeps it engaging with surprising stories.</li>
 <li>Coordinates: Robber&#x27;s Cave Tours place record (925 Robbers Cave Rd, Lincoln, NE 68502). 5,600 sq ft of passages hand-carved in Dakota Sandstone, ~55°F year-round. Tours daily ~45-60 min, $23 adults; book in advance, no walk-ups. Listed on the National Register of Historic Places in 2020.</li>
@@ -6650,7 +6981,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Theodore Roosevelt National Park</h4>
 <h5>Hiking</h5>
 <ul>
-<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Boicourt+Overlook+Theodore+Roosevelt+National+Park+ND">Boicourt Overlook</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Boicourt+Overlook+Theodore+Roosevelt+National+Park+ND">Boicourt Overlook</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Hiking / South Unit overlook trail — A South Unit favorite on Kelley &amp; Carl&#x27;s Dakotas road trip — the short Boicourt Overlook Trail to one of the South Unit&#x27;s best badlands views.</li>
 </ul>
@@ -6668,7 +6999,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Buck+Hill+Theodore+Roosevelt+National+Park+ND">Buck Hill</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Buck+Hill+Theodore+Roosevelt+National+Park+ND">Buck Hill</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Hiking / Short climb to a South Unit high point — A South Unit favorite on Kelley &amp; Carl&#x27;s Dakotas road trip — the Buck Hill Trail, a quick climb to one of the highest spots in the South Unit.</li>
 </ul>
@@ -6687,7 +7018,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Caprock+Coulee+Trail+Theodore+Roosevelt+National+Park+ND">Caprock Coulee Trail</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Caprock+Coulee+Trail+Theodore+Roosevelt+National+Park+ND">Caprock Coulee Trail</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Hiking / North Unit badlands loop past River Bend — A North Unit favorite on Kelley &amp; Carl&#x27;s Dakotas road trip — the Caprock Coulee Trail, usually called the best hike in the North Unit, looping past the River Bend Overlook along the badlands rim.</li>
 </ul>
@@ -6707,7 +7038,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Painted+Canyon+Theodore+Roosevelt+National+Park+ND">Painted Canyon</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Painted+Canyon+Theodore+Roosevelt+National+Park+ND">Painted Canyon</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Hiking / Colorful badlands at the I-94 rest area — A South Unit favorite on Kelley &amp; Carl&#x27;s Dakotas road trip — Painted Canyon, the striped badlands amphitheater at the interstate rest area, with a trail dropping into the formations.</li>
 </ul>
@@ -6725,7 +7056,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Wind+Canyon+Trail+Theodore+Roosevelt+National+Park+ND">Wind Canyon Trail</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Wind+Canyon+Trail+Theodore+Roosevelt+National+Park+ND">Wind Canyon Trail</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Hiking / Sunset hike over the Little Missouri River — A South Unit favorite on Kelley &amp; Carl&#x27;s Dakotas road trip — the Wind Canyon Trail, which they single out specifically at sunset for its view over the Little Missouri River.</li>
 </ul>
@@ -6751,7 +7082,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Oxbow+Overlook+Theodore+Roosevelt+National+Park+ND">Oxbow Overlook</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=Oxbow+Overlook+Theodore+Roosevelt+National+Park+ND">Oxbow Overlook</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Overlook / End of the North Unit scenic drive — A North Unit favorite on Kelley &amp; Carl&#x27;s Dakotas road trip — Oxbow Overlook, the panorama at the end of the 14-mile scenic drive where the Little Missouri makes its hard turn east.</li>
 </ul>
@@ -6769,7 +7100,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=River+Bend+Overlook+Theodore+Roosevelt+National+Park+ND">River Bend Overlook</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=River+Bend+Overlook+Theodore+Roosevelt+National+Park+ND">River Bend Overlook</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Overlook / CCC stone shelter above the Little Missouri — A North Unit favorite on Kelley &amp; Carl&#x27;s Dakotas road trip — the River Bend Overlook Trail, a short walk to the 1937 CCC stone shelter on a butte edge, maybe the most photographed view in the park.</li>
 <li>Coordinates from Snoflo&#x27;s River Bend Overlook point-of-interest listing (47.6102, -103.3779); OpenStreetMap has no feature for it.</li>
@@ -6790,7 +7121,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Underrated park</h5>
 <ul>
-<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Theodore+Roosevelt+National+Park+Theodore+Roosevelt+National+Park+ND">Theodore Roosevelt National Park</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Theodore+Roosevelt+National+Park+Theodore+Roosevelt+National+Park+ND">Theodore Roosevelt National Park</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Underrated park — His #2 underrated park: badlands terrain, bison crossing a road, wild horses at sunset, prairie dogs, and a river sunset view.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point in the South Unit.</li>
@@ -6828,13 +7159,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhOBavfPM6M/">This may be the most epic road trip in the USA</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Wildlife</h5>
 <ul>
-<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Prairie Dog Metropolis, Theodore Roosevelt National Park, Medora, North Dakota">Prairie Dog Metropolis</a></b> — Theodore Roosevelt National Park, Medora
+<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Prairie Dog Metropolis, Theodore Roosevelt National Park, Medora, North Dakota">Prairie Dog Metropolis</a></b> — Theodore Roosevelt National Park, Medora
 <ul>
 <li><b>Best for:</b> Wildlife — &#x27;Prairie Dog Metropolis&#x27; — Kelley &amp; Carl&#x27;s South Unit favorite: a particularly large and active prairie dog town about 3 miles from the South Unit entrance, where a prairie dog stands alert in the meadow in their reel.</li>
 <li>Coordinates: Wikivoyage&#x27;s Theodore Roosevelt National Park guide lists Prairie Dog Metropolis at 46.93224, -103.51464, 3 miles from the South Unit entrance.</li>
@@ -6852,7 +7185,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cleveland Metroparks (Bedford Reservation)</h4>
 <h5>Park</h5>
 <ul>
-<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Bedford+Reservation+Ohio">Bedford Reservation</a></b> — Cleveland Metroparks (Bedford Reservation), Bedford
+<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Bedford+Reservation+Ohio">Bedford Reservation</a></b> — Cleveland Metroparks (Bedford Reservation), Bedford
 <ul>
 <li><b>Best for:</b> Park / Hike · Gorge, waterfalls and fall color — One of the Cleveland Metroparks highlights in the reel — the system has 300+ miles of hiking trails, and the reel&#x27;s practical tip is to download offline maps first, because cell service is almost nonexistent in some of these preserves even this close to the city. Bedford Reservation is the reel&#x27;s autumn showpiece — wooden overlooks and trails above the Tinkers Creek gorge in peak fall color.</li>
 </ul>
@@ -6865,7 +7198,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic gorge · One of Ohio&#x27;s deepest gorges</h5>
 <ul>
-<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Tinkers+Creek+Gorge+Ohio">Tinkers Creek Gorge</a></b> — Cleveland Metroparks (Bedford Reservation), Bedford
+<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Tinkers+Creek+Gorge+Ohio">Tinkers Creek Gorge</a></b> — Cleveland Metroparks (Bedford Reservation), Bedford
 <ul>
 <li><b>Best for:</b> Scenic gorge · One of Ohio&#x27;s deepest gorges — One of the Cleveland Metroparks highlights in the reel — the system has 300+ miles of hiking trails, and the reel&#x27;s practical tip is to download offline maps first, because cell service is almost nonexistent in some of these preserves even this close to the city. The reel calls out Tinkers Creek itself — the stream that carved one of Ohio&#x27;s deepest gorges through Bedford Reservation, with waterfalls, hemlock forest and gorge-rim views.</li>
 <li>Pin is on Tinkers Creek within the gorge reach of Bedford Reservation.</li>
@@ -6881,7 +7214,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cleveland Metroparks (Rocky River Reservation)</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Fort+Hill+Stairs+Rocky+River+Reservation">Fort Hill Stairs</a></b> — Cleveland Metroparks (Rocky River Reservation), North Olmsted
+<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Fort+Hill+Stairs+Rocky+River+Reservation">Fort Hill Stairs</a></b> — Cleveland Metroparks (Rocky River Reservation), North Olmsted
 <ul>
 <li><b>Best for:</b> Hike / Viewpoint · Stair climb to a hilltop earthwork — One of the Cleveland Metroparks highlights in the reel — the system has 300+ miles of hiking trails, and the reel&#x27;s practical tip is to download offline maps first, because cell service is almost nonexistent in some of these preserves even this close to the city. The reel features the Fort Hill stairs — the long stair climb up to the Fort Hill earthwork above the Rocky River valley, with forest and river views at sunset.</li>
 </ul>
@@ -6894,7 +7227,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall · Rocky River cascades below the overlook</h5>
 <ul>
-<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Berea+Falls+Ohio">Berea Falls</a></b> — Cleveland Metroparks (Rocky River Reservation), Berea
+<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Berea+Falls+Ohio">Berea Falls</a></b> — Cleveland Metroparks (Rocky River Reservation), Berea
 <ul>
 <li><b>Best for:</b> Waterfall · Rocky River cascades below the overlook — One of the Cleveland Metroparks highlights in the reel — the system has 300+ miles of hiking trails, and the reel&#x27;s practical tip is to download offline maps first, because cell service is almost nonexistent in some of these preserves even this close to the city. Berea Falls is the waterfall stop: the East Branch of the Rocky River dropping over rocky ledges, seen from the overlook in the reel&#x27;s footage.</li>
 </ul>
@@ -6908,7 +7241,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Conkle&#x27;s Hollow State Nature Preserve</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Conkle&#x27;s Hollow State Nature Preserve, Rockbridge, Ohio">Conkle&#x27;s Hollow State Nature Preserve</a></b> — Conkle&#x27;s Hollow State Nature Preserve, Rockbridge
+<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Conkle&#x27;s Hollow State Nature Preserve, Rockbridge, Ohio">Conkle&#x27;s Hollow State Nature Preserve</a></b> — Conkle&#x27;s Hollow State Nature Preserve, Rockbridge
 <ul>
 <li><b>Best for:</b> Hike / Easy paved gorge walk under 200-ft cliffs — One of her favorites: the easy, half-mile paved Gorge Trail through one of Ohio&#x27;s deepest gorges — Black Hand sandstone walls rising nearly 200 feet overhead, narrowing to about 100 feet wide — with the option to continue on an unpaved section to a seasonal waterfall. Great for hikers of all levels; dogs not allowed. The 2.5-mile Rim Trail circles the cliff tops for the adventurous.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/ohio/conkles-hollow-gorge-trail">Trail page</a></li>
@@ -6924,7 +7257,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cuyahoga Valley National Park</h4>
 <h5>Hiking</h5>
 <ul>
-<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Brandywine Gorge Trail, Cuyahoga Valley National Park, Northfield, Ohio">Brandywine Gorge Trail</a></b> — Cuyahoga Valley National Park, Northfield
+<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Brandywine Gorge Trail, Cuyahoga Valley National Park, Northfield, Ohio">Brandywine Gorge Trail</a></b> — Cuyahoga Valley National Park, Northfield
 <ul>
 <li><b>Best for:</b> Hiking / 1.5-mile gorge loop past Brandywine Falls — One of their favorite Cuyahoga Valley hikes: the loop that drops from the boardwalk overlook down into the gorge below 65-foot Brandywine Falls and follows Brandywine Creek back up.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/ohio/brandywine-gorge-trail">Trail page</a></li>
@@ -6936,7 +7269,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Ledges Trail, Cuyahoga Valley National Park, Peninsula, Ohio">Ledges Trail</a></b> — Cuyahoga Valley National Park, Peninsula
+<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Ledges Trail, Cuyahoga Valley National Park, Peninsula, Ohio">Ledges Trail</a></b> — Cuyahoga Valley National Park, Peninsula
 <ul>
 <li><b>Best for:</b> Hiking / 2.2-mile loop around the Ritchie Ledges sandstone cliffs — One of their favorite Cuyahoga Valley hikes: the 2.2-mile loop around the towering mossy sandstone ledges of the Virginia Kendall area, ending at the Ledges Overlook above the valley.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/ohio/cuyahoga-valley-ledges-trail">Trail page</a></li>
@@ -6953,7 +7286,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>National park</h5>
 <ul>
-<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Cuyahoga+Valley+National+Park+Cuyahoga+Valley+National+Park+OH">Cuyahoga Valley National Park</a></b> — Cuyahoga Valley National Park, Peninsula
+<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Cuyahoga+Valley+National+Park+Cuyahoga+Valley+National+Park+OH">Cuyahoga Valley National Park</a></b> — Cuyahoga Valley National Park, Peninsula
 <ul>
 <li><b>Best for:</b> National park / River valley, waterfalls and the Cuyahoga Valley Scenic Railroad — On Kelley &amp; Carl&#x27;s list of national parks you can literally see in one day — the Ohio park between Cleveland and Akron, with Brandywine Falls, the Ledges and the scenic railroad.</li>
 <li>Pin is the NPS-published Boston Mill Visitor Center point.</li>
@@ -6967,13 +7300,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DfkjVoDiXMd/">Rating the National Parks in the Eastern USA</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Blue Hen Falls, Cuyahoga Valley National Park, Peninsula, Ohio">Blue Hen Falls</a></b> — Cuyahoga Valley National Park, Peninsula
+<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Blue Hen Falls, Cuyahoga Valley National Park, Peninsula, Ohio">Blue Hen Falls</a></b> — Cuyahoga Valley National Park, Peninsula
 <ul>
 <li><b>Best for:</b> Waterfall / 15-foot falls on Spring Creek via the Buckeye Trail — One of their favorite Cuyahoga Valley hikes: a 15-foot waterfall over a sandstone ledge, reached by the hilly Buckeye Trail from the Boston Mill Visitor Center (about 3 miles round trip).</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/ohio/blue-hen-falls-via-buckeye-trail-boston-mill">Trail page</a></li>
@@ -6986,7 +7320,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Brandywine+Falls+Cuyahoga+Valley+National+Park+OH">Brandywine Falls</a></b> — Cuyahoga Valley National Park, Peninsula
+<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Brandywine+Falls+Cuyahoga+Valley+National+Park+OH">Brandywine Falls</a></b> — Cuyahoga Valley National Park, Peninsula
 <ul>
 <li><b>Best for:</b> Waterfall / 65-foot bridal-veil falls on a boardwalk — On Kelley &amp; Carl&#x27;s must-see national park waterfalls list: Brandywine Falls in Cuyahoga Valley — a 65-foot bridal-veil cascade reached by an easy 0.4-mile boardwalk, and their favorite viewpoint in the whole park.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/ohio/brandywine-falls-loop">Trail page</a></li>
@@ -7001,13 +7335,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DSiPTMSiarb/">We did not expect to have this much fun in Cuyahoga Valley</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DKiL3oyRKIc/">10 things you can&#x27;t miss in Cuyahoga Valley</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Wildlife viewing</h5>
 <ul>
-<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Beaver Marsh, Cuyahoga Valley National Park, Peninsula, Ohio">Beaver Marsh</a></b> — Cuyahoga Valley National Park, Peninsula
+<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Beaver Marsh, Cuyahoga Valley National Park, Peninsula, Ohio">Beaver Marsh</a></b> — Cuyahoga Valley National Park, Peninsula
 <ul>
 <li><b>Best for:</b> Wildlife viewing / Boardwalk over a beaver marsh on the Towpath Trail — A must-see in their Cuyahoga Valley guide: the boardwalk over the beaver-created marsh along the Towpath Trail (from Ira Trailhead), one of the park&#x27;s best wildlife spots.</li>
 <li>Coordinates: NPS place record (exact location).</li>
@@ -7023,7 +7358,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Honeycomb Rocks Preserve</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Honeycomb Rocks, Rockbridge, Ohio">Honeycomb Rocks</a></b> — Honeycomb Rocks Preserve, Rockbridge
+<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Honeycomb Rocks, Rockbridge, Ohio">Honeycomb Rocks</a></b> — Honeycomb Rocks Preserve, Rockbridge
 <ul>
 <li><b>Best for:</b> Hike / Permit-only old-growth sandstone loop — A 2.2-mile loop through old-growth oak and hemlock forest among huge honeycomb-weathered Black Hand sandstone outcroppings and a slot canyon, on the Arc of Appalachia&#x27;s 281-acre preserve. More challenging than most Hocking Hills State Park trails — best for experienced hikers. A free permit is required (6 cars a day, apply in the month of your visit); dogs not allowed.</li>
 <li>Coordinates: Arc of Appalachia place record (39.574927, -82.576152), 24102 Co Rd 34, Rockbridge, OH. 281-acre preserve near Clear Creek Metro Park, opened to hikers in 2024. Hiking by free permit only — 6 vehicles a day, up to 5 people per vehicle, permits reset on the 1st of each month and are approved by email with a gate passcode; one application per month. Trail is a 2-mile loop (AllTrails users clock ~2.2 mi, 328 ft gain), moderate, with a spur to Paradise rock formation on the northern boundary; Salt Peter Cave and Sentinel Wall are the signature formations. Dogs not permitted; trails not winter-maintained.</li>
@@ -7038,7 +7373,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mohican State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Mohican+State+Park+Loudonville+OH">Mohican State Park</a></b> — Mohican State Park, Loudonville
+<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=Mohican+State+Park+Loudonville+OH">Mohican State Park</a></b> — Mohican State Park, Loudonville
 <ul>
 <li><b>Best for:</b> Hike / State park in the Clear Fork Gorge — Mohican State Park — 1,110-acre Ohio state park on the south shore of Pleasant Hill Lake and along the Clear Fork of the Mohican River, south of Loudonville. Hiking, camping, boating, mountain biking, and fishing, surrounded by the 4,525-acre Mohican-Memorial State Forest.</li>
 <li>3116 OH-3, Loudonville, OH 44842. The Clear Fork flows through the park, carving a narrow, ~350-ft-deep gorge. Highlights: the Lyons Falls Trail to an 80-ft waterfall, the Gorge Overlook, and the covered bridge. Added by Hari from a Google Maps link (no reel).</li>
@@ -7053,7 +7388,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Rockstall Nature Preserve</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=Rockstall Nature Preserve, Logan, Ohio">Rockstall Nature Preserve</a></b> — Rockstall Nature Preserve, Logan
+<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=Rockstall Nature Preserve, Logan, Ohio">Rockstall Nature Preserve</a></b> — Rockstall Nature Preserve, Logan
 <ul>
 <li><b>Best for:</b> Hike / Mossy gorge loop with waterfalls — A roughly 1.2-mile loop through a mossy gorge of rock formations and waterfalls, on a private preserve owned by Camp Akita and open to the public daily 9am–5pm. Dog-friendly (on leash); the 104-step wooden staircase down into the gorge is the steep part — hiking boots recommended.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/ohio/rock-stalls-natural-sanctuary">Trail page</a></li>
@@ -7072,7 +7407,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Badlands National Park</h4>
 <h5>Hiking</h5>
 <ul>
-<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=Cliff+Shelf+Trail+Badlands+National+Park+SD">Cliff Shelf Trail</a></b> — Badlands National Park, Interior
+<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=Cliff+Shelf+Trail+Badlands+National+Park+SD">Cliff Shelf Trail</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Hiking / Juniper forest loop on a slumped shelf — One of Kelley &amp; Carl&#x27;s favorite Badlands hikes on their Dakotas road trip — the Cliff Shelf Nature Trail, a shady juniper loop on a shelf below the Wall.</li>
 </ul>
@@ -7088,7 +7423,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=Door+Trail+Badlands+National+Park+SD">Door Trail</a></b> — Badlands National Park, Interior
+<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=Door+Trail+Badlands+National+Park+SD">Door Trail</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Hiking / Boardwalk through a break in the Badlands Wall — One of Kelley &amp; Carl&#x27;s favorite Badlands hikes on their Dakotas road trip — the Door Trail, a boardwalk through a breach in the Badlands Wall into a maze of eroded spires.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/south-dakota/the-door-trail">Trail page</a></li>
@@ -7108,7 +7443,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=Notch+Trail+Badlands+National+Park+SD">Notch Trail</a></b> — Badlands National Park, Interior
+<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Notch+Trail+Badlands+National+Park+SD">Notch Trail</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Hiking / Ladder climb to a notch in the Wall — One of Kelley &amp; Carl&#x27;s favorite Badlands hikes on their Dakotas road trip — the Notch Trail, with its log-ladder climb and drop-off views back over the White River valley.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/south-dakota/notch-trail">Trail page</a></li>
@@ -7129,7 +7464,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Window+Trail+Badlands+National+Park+SD">Window Trail</a></b> — Badlands National Park, Interior
+<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Window+Trail+Badlands+National+Park+SD">Window Trail</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Hiking / Short boardwalk to a Wall window view — One of Kelley &amp; Carl&#x27;s favorite Badlands hikes on their Dakotas road trip — the Window Trail, a few hundred feet of boardwalk to a natural window framing the prairie beyond the Wall.</li>
 </ul>
@@ -7146,7 +7481,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Big+Badlands+Overlook+Badlands+National+Park+SD">Big Badlands Overlook</a></b> — Badlands National Park, Interior
+<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Big+Badlands+Overlook+Badlands+National+Park+SD">Big Badlands Overlook</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Overlook / First big view at the park&#x27;s east end — One of Kelley &amp; Carl&#x27;s favorite Badlands overlooks on their Dakotas road trip — Big Badlands Overlook, the sweeping first panorama near the Northeast Entrance.</li>
 </ul>
@@ -7162,7 +7497,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Bigfoot+Pass+Overlook+Badlands+National+Park+SD">Bigfoot Pass Overlook</a></b> — Badlands National Park, Interior
+<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Bigfoot+Pass+Overlook+Badlands+National+Park+SD">Bigfoot Pass Overlook</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Overlook / Loop Road panorama — One of Kelley &amp; Carl&#x27;s favorite Badlands overlooks on their Dakotas road trip — Bigfoot Pass Overlook, named for the Lakota leader who passed this way in 1890.</li>
 </ul>
@@ -7176,7 +7511,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Burns+Basin+Overlook+Badlands+National+Park+SD">Burns Basin Overlook</a></b> — Badlands National Park, Interior
+<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Burns+Basin+Overlook+Badlands+National+Park+SD">Burns Basin Overlook</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Overlook / Loop Road panorama — One of Kelley &amp; Carl&#x27;s favorite Badlands overlooks on their Dakotas road trip — Burns Basin Overlook, pastel badlands stretching to the horizon.</li>
 </ul>
@@ -7189,7 +7524,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Panorama+Point+Badlands+National+Park+SD">Panorama Point</a></b> — Badlands National Park, Interior
+<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Panorama+Point+Badlands+National+Park+SD">Panorama Point</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Overlook / Loop Road panorama — One of Kelley &amp; Carl&#x27;s favorite Badlands overlooks on their Dakotas road trip — Panorama Point, a wide layered-badlands view along the Loop Road.</li>
 </ul>
@@ -7203,7 +7538,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Pinnacles+Overlook+Badlands+National+Park+SD">Pinnacles Overlook</a></b> — Badlands National Park, Interior
+<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=Pinnacles+Overlook+Badlands+National+Park+SD">Pinnacles Overlook</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Overlook / Spires above Sage Creek — One of Kelley &amp; Carl&#x27;s favorite Badlands overlooks on their Dakotas road trip — Pinnacles Overlook near the Pinnacles Entrance, looking over spires and the Sage Creek wilderness.</li>
 </ul>
@@ -7216,7 +7551,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=White+River+Valley+Overlook+Badlands+National+Park+SD">White River Valley Overlook</a></b> — Badlands National Park, Interior
+<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=White+River+Valley+Overlook+Badlands+National+Park+SD">White River Valley Overlook</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Overlook / Loop Road panorama — One of Kelley &amp; Carl&#x27;s favorite Badlands overlooks on their Dakotas road trip — the White River Valley Overlook on the Sage Creek Rim / Loop Road side of the park.</li>
 </ul>
@@ -7233,7 +7568,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=Badlands+Loop+Road+(South+Dakota+Highway+240)+Badlands+National+Park+SD">Badlands Loop Road (South Dakota Highway 240)</a></b> — Badlands National Park, Interior
+<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Badlands+Loop+Road+(South+Dakota+Highway+240)+Badlands+National+Park+SD">Badlands Loop Road (South Dakota Highway 240)</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Scenic drive / The loop road past the park&#x27;s overlooks and short hikes — One of the most beautiful national park roads in Kelley &amp; Carl&#x27;s list: South Dakota 240, the Badlands Loop Road — &#x27;an absolutely stunning road through the otherworldly badlands with so many overlooks and short hikes&#x27;.</li>
 <li>Pin at Cedar Pass, on the Loop Road; coordinates from NPS structured data for Cedar Pass Campground on SD Hwy 240.</li>
@@ -7250,7 +7585,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunset</h5>
 <ul>
-<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Badlands+National+Park+SD">Badlands National Park</a></b> — Badlands National Park, Interior
+<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=Badlands+National+Park+SD">Badlands National Park</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Sunset — Tagged and captioned as Badlands at sunset. The video is a first-person panorama over eroded cliffs, buttes and prairie valleys as the sky turns orange, pink and yellow.</li>
 </ul>
@@ -7276,10 +7611,12 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhOBavfPM6M/">This may be the most epic road trip in the USA</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=Saddle+Pass+Trailhead+Badlands">Saddle Pass</a></b> — Badlands National Park, Interior
+<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Saddle+Pass+Trailhead+Badlands">Saddle Pass</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Sunset / Hike · Eroded badlands formations in orange light — Sunset #5 in Amory&#x27;s countdown: Saddle Pass in Badlands National Park — a short, steep climb from the trailhead on Sage Creek Rim Road up through a break in the Badlands Wall, where the eroded spires and pinnacles light up orange at sunset.</li>
 <li>Pin is the Saddle Pass Trailhead (published trailhead point); the pass overlook is a short climb up the trail.</li>
@@ -7296,13 +7633,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DMqPE6fxZP2/">3 national parks, 1 epic road trip — the Dakotas</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dgam8cuJotn/">3 National Parks, 1 Epic Road Trip!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhOBavfPM6M/">This may be the most epic road trip in the USA</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Hay+Butte+Overlook+Badlands+National+Park+SD">Hay Butte Overlook</a></b> — Badlands National Park, Interior
+<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Hay+Butte+Overlook+Badlands+National+Park+SD">Hay Butte Overlook</a></b> — Badlands National Park, Interior
 <ul>
 <li><b>Best for:</b> Viewpoint / Golden-hour overlook on the Badlands Loop Road — Kelley &amp; Carl&#x27;s Badlands photography pick: golden hour and sunset at Hay Butte Overlook — &#x27;or most other overlooks in the park honestly&#x27;. Hay Butte rises over the Sage Creek / Roberts Prairie Dog Town side of the park.</li>
 <li>Pin is the OSM Hay Butte summit point west of the Badlands Loop Road; the overlook pull-off sits below it on Sage Creek Rim Road.</li>
@@ -7322,7 +7660,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Custer State Park</h4>
 <h5>Hike · Bucket-list hike, #10 of 12</h5>
 <ul>
-<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Spires+Trail+Custer+State+Park">Cathedral Spires</a></b> — Custer State Park, Custer
+<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Spires+Trail+Custer+State+Park">Cathedral Spires</a></b> — Custer State Park, Custer
 <ul>
 <li><b>Best for:</b> Hike · Bucket-list hike, #10 of 12 — Ranked #10 in the reel&#x27;s countdown of 12 bucket-list hikes NOT in national parks: Cathedral Spires, the granite spires on the Cathedral Spires Trail in Custer State Park, South Dakota.</li>
 </ul>
@@ -7338,7 +7676,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Lake</h5>
 <ul>
-<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Sylvan+Lake+Custer+State+Park+SD">Sylvan Lake</a></b> — Custer State Park, Custer
+<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Sylvan+Lake+Custer+State+Park+SD">Sylvan Lake</a></b> — Custer State Park, Custer
 <ul>
 <li><b>Best for:</b> Lake / Granite-ringed lake by the Needles Highway — A must-see on the Custer State Park leg of Kelley &amp; Carl&#x27;s Dakotas road trip — Sylvan Lake, the jewel-box lake ringed by granite spires at the east end of the Needles Highway.</li>
 </ul>
@@ -7354,7 +7692,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Custer+State+Park+SD">Custer State Park</a></b> — Custer State Park, Custer
+<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=Custer+State+Park+SD">Custer State Park</a></b> — Custer State Park, Custer
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop 5 on @funsizewanderer&#x27;s 9-day South Dakota &amp; North Dakota road-trip loop out of Rapid City: Day 8, paired with Mount Rushmore — wildlife-loop country in the Black Hills.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -7376,7 +7714,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=Needles+Highway+Custer+State+Park+SD">Needles Highway</a></b> — Custer State Park, Custer
+<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Needles+Highway+Custer+State+Park+SD">Needles Highway</a></b> — Custer State Park, Custer
 <ul>
 <li><b>Best for:</b> Scenic drive / Tunnels and granite spires — One of Kelley &amp; Carl&#x27;s two best Custer State Park drives on their Dakotas road trip — the Needles Highway (SD-87), threading one-lane tunnels between granite needle spires.</li>
 </ul>
@@ -7389,7 +7727,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Wildlife+Loop+Road+Custer+State+Park+SD">Wildlife Loop Road</a></b> — Custer State Park, Custer
+<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Wildlife+Loop+Road+Custer+State+Park+SD">Wildlife Loop Road</a></b> — Custer State Park, Custer
 <ul>
 <li><b>Best for:</b> Scenic drive / Bison and burros on the open prairie — One of Kelley &amp; Carl&#x27;s two best Custer State Park drives on their Dakotas road trip — the 18-mile Wildlife Loop Road through the park&#x27;s southern prairie, where the bison herd, pronghorn and begging burros roam.</li>
 <li>Pin is placed at the Wildlife Station Visitor Center on Wildlife Loop Road; coordinates from the South Dakota GFP place listing (43.667275, -103.363246).</li>
@@ -7406,7 +7744,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Summit</h5>
 <ul>
-<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Black Elk Peak, Custer State Park, Custer, South Dakota">Black Elk Peak</a></b> — Custer State Park, Custer
+<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=Black Elk Peak, Custer State Park, Custer, South Dakota">Black Elk Peak</a></b> — Custer State Park, Custer
 <ul>
 <li><b>Best for:</b> Summit / Fire tower and 360 views — Amory&#x27;s #3 non-national-park hike: the 7-mile Black Elk Peak hike in Custer State Park, granite spires and a stone fire tower with 360-degree views.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/south-dakota/black-elk-peak-trail">Trail page</a></li>
@@ -7423,7 +7761,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Custer State Park (Needles Highway)</h4>
 <h5>Scenic drive · One-lane tunnel carved through granite</h5>
 <ul>
-<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=Needles+Eye+Tunnel+South+Dakota">Needles Eye Tunnel</a></b> — Custer State Park (Needles Highway), Custer
+<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Needles+Eye+Tunnel+South+Dakota">Needles Eye Tunnel</a></b> — Custer State Park (Needles Highway), Custer
 <ul>
 <li><b>Best for:</b> Scenic drive · One-lane tunnel carved through granite — The Needles Highway through Custer State Park winds between towering granite spires until the road tightens and passes through the Needles Eye Tunnel — a one-lane tunnel hand-carved through solid granite in the 1920s, one of the most photographed drives in the Black Hills. Know before you go: the tunnel is about 8&#x27;4&quot; wide and 12&#x27; tall, one vehicle at a time, and RVs/trailers should avoid the route; drive it early morning or late afternoon for fewer cars and better light, and watch for bison, pronghorn and prairie dogs nearby.</li>
 </ul>
@@ -7437,7 +7775,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Jewel Cave National Monument</h4>
 <h5>Cave</h5>
 <ul>
-<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Jewel Cave, Jewel Cave National Monument, Custer, South Dakota">Jewel Cave</a></b> — Jewel Cave National Monument, Custer
+<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=Jewel Cave, Jewel Cave National Monument, Custer, South Dakota">Jewel Cave</a></b> — Jewel Cave National Monument, Custer
 <ul>
 <li><b>Best for:</b> Cave / Bonus near Wind Cave — Amory&#x27;s bonus cave near Wind Cave: Jewel Cave, right nearby in the Black Hills.</li>
 <li>Coordinates: NPS Jewel Cave Visitor Center record (43.729848, -103.829501).</li>
@@ -7452,7 +7790,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mount Rushmore National Memorial</h4>
 <h5>Landmark</h5>
 <ul>
-<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=Avenue of Flags, Mount Rushmore National Memorial, Keystone, South Dakota">Avenue of Flags</a></b> — Mount Rushmore National Memorial, Keystone
+<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Avenue of Flags, Mount Rushmore National Memorial, Keystone, South Dakota">Avenue of Flags</a></b> — Mount Rushmore National Memorial, Keystone
 <ul>
 <li><b>Best for:</b> Landmark / Flags walkway — A Mount Rushmore must-see on Kelley &amp; Carl&#x27;s epic road trip: the Avenue of Flags leading to the Grand View Terrace.</li>
 <li>Coordinates: NPS place record, Avenue of Flags (43.876800, -103.455613).</li>
@@ -7466,7 +7804,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Rushmore+National+Memorial+SD">Mount Rushmore</a></b> — Mount Rushmore National Memorial, Keystone
+<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Mount+Rushmore+National+Memorial+SD">Mount Rushmore</a></b> — Mount Rushmore National Memorial, Keystone
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop 6 on @funsizewanderer&#x27;s 9-day South Dakota &amp; North Dakota road-trip loop out of Rapid City: Day 8, paired with Custer State Park before the Day 9 flight out of Rapid City.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -7485,7 +7823,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Trail</h5>
 <ul>
-<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Presidential Trail, Mount Rushmore National Memorial, Keystone, South Dakota">Presidential Trail</a></b> — Mount Rushmore National Memorial, Keystone
+<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Presidential Trail, Mount Rushmore National Memorial, Keystone, South Dakota">Presidential Trail</a></b> — Mount Rushmore National Memorial, Keystone
 <ul>
 <li><b>Best for:</b> Trail / Close-up sculpture views — A Mount Rushmore must-see on Kelley &amp; Carl&#x27;s epic road trip: the Presidential Trail loop beneath the carvings.</li>
 <li>Coordinates: NPS Presidential Trail place record (43.876851, -103.456366).</li>
@@ -7500,7 +7838,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Wind Cave National Park</h4>
 <h5>Hiking</h5>
 <ul>
-<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Rankin+Ridge+Interpretive+Trail+Wind+Cave+National+Park+SD">Rankin Ridge Interpretive Trail</a></b> — Wind Cave National Park, Hot Springs
+<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Rankin+Ridge+Interpretive+Trail+Wind+Cave+National+Park+SD">Rankin Ridge Interpretive Trail</a></b> — Wind Cave National Park, Hot Springs
 <ul>
 <li><b>Best for:</b> Hiking / Highest point in the park, fire tower loop — Kelley &amp; Carl&#x27;s above-ground must-do at Wind Cave on their Dakotas road trip — the Rankin Ridge Interpretive Trail, a 1-mile loop to the park&#x27;s highest point (5,013 ft) and its fire tower, with 360-degree Black Hills views.</li>
 <li>Trailhead coordinates (43.6228, -103.4859) from Hikespeak&#x27;s Rankin Ridge Trail guide; OpenStreetMap has no feature for it.</li>
@@ -7520,7 +7858,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Wind+Cave+National+Park+SD">Wind Cave National Park</a></b> — Wind Cave National Park, Hot Springs
+<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Wind+Cave+National+Park+SD">Wind Cave National Park</a></b> — Wind Cave National Park, Hot Springs
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop 4 on @funsizewanderer&#x27;s 9-day South Dakota &amp; North Dakota road-trip loop out of Rapid City: Day 7 — book a timed cave tour in advance, per her tip.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -7545,6 +7883,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhOBavfPM6M/">This may be the most epic road trip in the USA</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhMPtgph2SX/">What&#x27;s your favorite National Park cave?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -7555,7 +7896,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Amnicon Falls State Park</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Amnicon+Falls+State+Park+South+Range+WI">Amnicon Falls State Park</a></b> — Amnicon Falls State Park, South Range
+<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=Amnicon+Falls+State+Park+South+Range+WI">Amnicon Falls State Park</a></b> — Amnicon Falls State Park, South Range
 <ul>
 <li><b>Best for:</b> Waterfall / Frozen falls, covered bridge and island trail in winter — Don&#x27;t miss this gem in Wisconsin — Amnicon Falls State Park, about 7 miles east of Superior, where the Amnicon River flows through a series of waterfalls and rapids that can turn into incredible ice formations when temperatures stay below freezing. Upper Falls, Lower Falls and Snake Pit Falls are all visible from the 0.25-mile island trail, and the covered Horton Bridge is another great spot to photograph the frozen river and waterfalls. Open year-round 6 AM–11 PM; a Wisconsin State Park vehicle admission sticker is required. Visit after several consecutive days below freezing for the best frozen falls — and bring ice cleats, the rocks and boardwalks get extremely slippery.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wisconsin/amnicon-falls-and-snake-pit-falls-trail-loop">Trail page</a></li>
@@ -7571,7 +7912,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Apostle Islands National Lakeshore</h4>
 <h5>Cave</h5>
 <ul>
-<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=The Crevasse Apostle Islands National Lakeshore, Cornucopia, Wisconsin">The Crevasse</a></b> — Apostle Islands National Lakeshore, Cornucopia
+<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=The Crevasse Apostle Islands National Lakeshore, Cornucopia, Wisconsin">The Crevasse</a></b> — Apostle Islands National Lakeshore, Cornucopia
 <ul>
 <li><b>Best for:</b> Cave / Mainland sea cave — kayak or hike from Meyers Beach — The Crevasse, a well-known geological formation in the mainland sea caves at Apostle Islands National Lakeshore — a narrow dark fracture in red sandstone, 100 yards deep, best seen from the water by boat or kayak in the October color season. Cornucopia is the western gateway, 3 miles from Meyers Beach, the trailhead for hiking to the caves and the kayak launch.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wisconsin/meyers-beach-sea-cave-trail">Trail page</a></li>
@@ -7586,7 +7927,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Ice caves</h5>
 <ul>
-<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=Apostle Islands Ice Caves, Apostle Islands National Lakeshore, Bayfield, Wisconsin">Apostle Islands Ice Caves</a></b> — Apostle Islands National Lakeshore, Bayfield
+<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Apostle Islands Ice Caves, Apostle Islands National Lakeshore, Bayfield, Wisconsin">Apostle Islands Ice Caves</a></b> — Apostle Islands National Lakeshore, Bayfield
 <ul>
 <li><b>Best for:</b> Ice caves / Walk to frozen sea caves when Lake Superior freezes — #2 on her winter bucket list: plan a trip around the Apostle Islands ice caves. In summer the mainland sea caves are a kayak trip — she shows a kayak POV under massive icicles and warns it takes advanced skills — but when the lake freezes, the National Park Service opens foot access across the ice; some winters the window lasts only a day.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wisconsin/meyers-beach-sea-cave-trail?u=i">Trail page</a></li>
@@ -7603,7 +7944,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cave of the Mounds National Natural Landmark</h4>
 <h5>Cave tour · Underground formations near Madison</h5>
 <ul>
-<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Cave+of+the+Mounds+WI">Cave of the Mounds</a></b> — Cave of the Mounds National Natural Landmark, Blue Mounds
+<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Cave+of+the+Mounds+WI">Cave of the Mounds</a></b> — Cave of the Mounds National Natural Landmark, Blue Mounds
 <ul>
 <li><b>Best for:</b> Cave tour · Underground formations near Madison — A whole underground world near Madison: colorful rock formations, sparkling crystals and winding passages on guided tours offered year-round. The cave holds a steady 50°F, so bring a light jacket; it&#x27;s a great family-friendly stop even on a rainy day, and the grounds above ground are worth exploring too.</li>
 </ul>
@@ -7617,7 +7958,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Ellison Bluff County Park</h4>
 <h5>Sunset</h5>
 <ul>
-<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Ellison+Bluff+County+Park+Ellison+Bay+WI">Ellison Bluff County Park</a></b> — Ellison Bluff County Park, Ellison Bay
+<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Ellison+Bluff+County+Park+Ellison+Bay+WI">Ellison Bluff County Park</a></b> — Ellison Bluff County Park, Ellison Bay
 <ul>
 <li><b>Best for:</b> Sunset — Her #1 pick for sunset in Door County: a cliffside overlook atop a 100-foot limestone bluff above Green Bay, with a wooden observation deck and short trails through pine forest to a quiet picnic area — the sun drops over the lake from the bluff, and she calls it the spot she always recommends first to visitors.</li>
 <li>Coordinates: Door County park page exact location 45.256231,-87.10771 (2109 Ellison Bluff Rd, Ellison Bay); Mapcarta 45.25585,-87.10812 agrees.</li>
@@ -7632,7 +7973,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Milwaukee City Hall</h4>
 <h5>Landmark</h5>
 <ul>
-<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Milwaukee+City+Hall+200+E+Wells+St+Milwaukee+WI">Milwaukee City Hall</a></b> — Milwaukee City Hall, Milwaukee
+<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=Milwaukee+City+Hall+200+E+Wells+St+Milwaukee+WI">Milwaukee City Hall</a></b> — Milwaukee City Hall, Milwaukee
 <ul>
 <li><b>Best for:</b> Landmark / 1895 Flemish Renaissance city hall with an 8-story atrium — Step inside Milwaukee&#x27;s historic city hall and head to the 8th floor. Completed in 1895, it was Wisconsin&#x27;s tallest building for 78 years, until 1973. Its Flemish Renaissance architecture features approximately eight million bricks, beautiful mosaic and marble floors, and an impressive eight-story open atrium. Another fun detail: the tower&#x27;s 22,500-pound bell is named &#x27;Solomon Juneau&#x27; after Milwaukee&#x27;s first mayor. Free to explore Mon–Fri 8 AM–4:45 PM; bell tower access requires a separate scheduled tour.</li>
 <li>Coordinates: Wikipedia Milwaukee City Hall 43.0417,-87.9098 (43°02′30″N 87°54′35″W); city record 43.04175,-87.90976 agrees. Part 77 of the creator&#x27;s &#x27;100 Things to Do in Wisconsin&#x27; series.</li>
@@ -7647,7 +7988,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>New Glarus</h4>
 <h5>Town</h5>
 <ul>
-<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=New+Glarus+WI">New Glarus</a></b> — New Glarus, New Glarus
+<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=New+Glarus+WI">New Glarus</a></b> — New Glarus, New Glarus
 <ul>
 <li><b>Best for:</b> Town / America&#x27;s Little Switzerland — Swiss architecture in winter — Just 3 hrs from Chicago — America&#x27;s little Switzerland. New Glarus, Wisconsin, looks magical in the snow and holiday season, with Swiss alpine-style architecture, chalet facades, and cow statues along Main Street; 40 min from Madison. Save for a winter weekend trip.</li>
 <li>Village in Green County, founded 1845 by settlers from the Canton of Glarus, Switzerland; Swiss-German dialect and traditional holidays still observed. The reel&#x27;s bakery, taverns, and shops (Bäckerei Konditorei, Puempel&#x27;s Tavern, Kleeman&#x27;s Bar &amp; Grill) are named here only — restaurants and shops are not separate pins.</li>
@@ -7662,7 +8003,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Newport State Park</h4>
 <h5>Stargazing · Dark sky park on Door County&#x27;s quiet side</h5>
 <ul>
-<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=Newport+State+Park+Wisconsin">Newport State Park</a></b> — Newport State Park, Ellison Bay
+<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Newport+State+Park+Wisconsin">Newport State Park</a></b> — Newport State Park, Ellison Bay
 <ul>
 <li><b>Best for:</b> Stargazing · Dark sky park on Door County&#x27;s quiet side — From Midwest Living&#x27;s &#x27;20 Midwest Escapes for Epic Stargazing&#x27; — a pick for taking advantage of the longer nights to stargaze, learn astronomy, or spot the northern lights. Door County&#x27;s wilderness park on the Lake Michigan side — a designated dark sky park shown over a calm lake at night.</li>
 </ul>
@@ -7676,7 +8017,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Parfrey&#x27;s Glen State Natural Area</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Parfreys+Glen+State+Natural+Area+Merrimac+WI">Parfrey&#x27;s Glen</a></b> — Parfrey&#x27;s Glen State Natural Area, Merrimac
+<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Parfreys+Glen+State+Natural+Area+Merrimac+WI">Parfrey&#x27;s Glen</a></b> — Parfrey&#x27;s Glen State Natural Area, Merrimac
 <ul>
 <li><b>Best for:</b> Hike / Winter frozen gorge — Wisconsin&#x27;s first State Natural Area (1952) — a deep sandstone gorge in the Baraboo Hills, under a mile in, that turns into a frozen world in winter: icicles on the walls, the creek and waterfall turned to ice. The 1.7-mi out-and-back trail is moderate. Good to know: a Wisconsin State Park sticker is required, no dogs allowed, the small parking lot fills fast on weekends so come early, and bring cleats or microspikes in winter — the trail gets icy.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wisconsin/parfreys-glen">Trail page</a></li>
@@ -7692,7 +8033,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Pebble Beach</h4>
 <h5>Sunset</h5>
 <ul>
-<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Pebble+Beach+Sister+Bay+WI">Pebble Beach</a></b> — Pebble Beach, Sister Bay
+<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Pebble+Beach+Sister+Bay+WI">Pebble Beach</a></b> — Pebble Beach, Sister Bay
 <ul>
 <li><b>Best for:</b> Sunset — Her #3 pick: a small, secluded pebble shoreline in Sister Bay with clear water and smooth stones — a quieter, calmer sunset spot away from the crowds, with people wading along the shore.</li>
 <li>Coordinates: Mapcarta 45.18488,-87.15112; BeachGrade 45.1850,-87.1510 agrees.</li>
@@ -7707,7 +8048,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Peninsula State Park</h4>
 <h5>Fall colors</h5>
 <ul>
-<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Eagle+Tower+Peninsula+State+Park+Fish+Creek+WI">Eagle Tower</a></b> — Peninsula State Park, Fish Creek
+<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Eagle+Tower+Peninsula+State+Park+Fish+Creek+WI">Eagle Tower</a></b> — Peninsula State Park, Fish Creek
 <ul>
 <li><b>Best for:</b> Fall colors / View — The reel&#x27;s headline stop: add Peninsula State Park in Door County to a Wisconsin trip for Eagle Tower, reached by a long wooden elevated walkway through autumn trees to panoramic views over Green Bay and the surrounding islands — at their best in fall color. Parking, restrooms and park information are right at the tower area.</li>
 <li>The reel says the views overlook Lake Michigan; the tower actually faces Green Bay (the bay between the Door Peninsula and mainland Wisconsin), with Horseshoe Island in view. Caption puts the park about a 5-hour drive from Chicago. The rebuilt tower (opened 2021) is reached by 95-100 stairs or an 850-foot accessible canopy ramp; Wisconsin DNR lists it open May 1-Oct 31.</li>
@@ -7722,7 +8063,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Eagle+Trail+Peninsula+State+Park+Fish+Creek+WI">Eagle Trail</a></b> — Peninsula State Park, Fish Creek
+<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Eagle+Trail+Peninsula+State+Park+Fish+Creek+WI">Eagle Trail</a></b> — Peninsula State Park, Fish Creek
 <ul>
 <li><b>Best for:</b> Hike — Shown in the reel right after the tower: the trailhead sign marked &#x27;Difficult Trail&#x27; for the park&#x27;s Eagle Trail, a loop the narrator points viewers to for more scenic overlooks beyond Eagle Tower.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wisconsin/eagle-trail--2">Trail page</a></li>
@@ -7739,7 +8080,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Perrot State Park</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Bradys+Bluff+Perrot+State+Park+WI">Brady&#x27;s Bluff</a></b> — Perrot State Park, Trempealeau
+<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=Bradys+Bluff+Perrot+State+Park+WI">Brady&#x27;s Bluff</a></b> — Perrot State Park, Trempealeau
 <ul>
 <li><b>Best for:</b> Viewpoint / Mississippi River bluff overlook with a CCC stone shelter — The Midwest Guide&#x27;s &#x27;11/10 bench in Wisconsin&#x27;: the reel opens on the weathered wooden bench set into the stacked-stone wall of the CCC-built shelter at the top of Brady&#x27;s Bluff, then pans across the Mississippi River valley in full fall color. The creator never named the spot (&#x27;Where am I?!&#x27;) — commenters identified it as Perrot State Park&#x27;s Brady&#x27;s Bluff, the park&#x27;s highest point, rising nearly 460 feet above the river with views to Trempealeau Mountain and Trempealeau Bay.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wisconsin/bradys-bluff-and-riverview-trail-loop">Trail page</a></li>
@@ -7755,7 +8096,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Roaring Creek (Lost Falls Campground)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=Lost+Falls+Roaring+Creek+Black+River+Falls+WI">Lost Falls</a></b> — Roaring Creek (Lost Falls Campground), Black River Falls
+<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Lost+Falls+Roaring+Creek+Black+River+Falls+WI">Lost Falls</a></b> — Roaring Creek (Lost Falls Campground), Black River Falls
 <ul>
 <li><b>Best for:</b> Waterfall / Wade — sandstone gorge creek with little waterfalls — A secret oasis near Black River Falls — a clear creek winding through a sandstone gorge, wading through the shallow water over smooth rocks past little waterfalls. The falls don&#x27;t show up on a simple Google Maps search (listed as permanently closed); the way in is to stay at Lost Falls Campground, whose guests get access to the creek. The same stay brings tubing and kayaking down the Black River, tent/camper sites, and log cabins — the cabins book in January each year, so be fast.</li>
 <li>Lost Falls is on Roaring Creek, which enters the Black River just downstream of Lost Falls Campground. The trail to the falls is on private land — access is for registered campers (day access via a $10 guest pass from the campground office); do not trespass. Campground: N2974 E Sunnyvale Rd, Black River Falls, WI 54615; 58 acres on the lower Black River, ~50 campsites, 2 group areas, 7 log cabins; open May 1–Sept 30; rents canoes, kayaks, SUPs and tubes. The falls sit upstream of the lower Roaring Creek Falls through a slot canyon; the Roaring Creek mouth is ~44.1717,-90.9172.</li>
@@ -7770,7 +8111,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Sunset Beach Park</h4>
 <h5>Sunset</h5>
 <ul>
-<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Sunset+Beach+Park+Fish+Creek+WI">Sunset Beach Park</a></b> — Sunset Beach Park, Fish Creek
+<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Sunset+Beach+Park+Fish+Creek+WI">Sunset Beach Park</a></b> — Sunset Beach Park, Fish Creek
 <ul>
 <li><b>Best for:</b> Sunset — Her #2 pick: the sun sets straight into Green Bay here — a rocky shore and grassy bluff where people gather to watch, with vivid red and purple skies reflected on the water.</li>
 <li>Coordinates: USGS GNIS via TopoQuest 45.128878,-87.25122; Mapcarta 45.12905,-87.25163 agrees.</li>
@@ -7785,7 +8126,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Virmond County Park</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Virmond+County+Park+Mequon+WI">Virmond County Park</a></b> — Virmond County Park, Mequon
+<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Virmond+County+Park+Mequon+WI">Virmond County Park</a></b> — Virmond County Park, Mequon
 <ul>
 <li><b>Best for:</b> Viewpoint / Lake Michigan bluff overlook and beach staircase — If you love lake views, don&#x27;t skip this spot in Wisconsin. Virmond County Park in Mequon sits on 130–140-ft clay bluffs above Lake Michigan — a wooden boardwalk and staircase (227 steps) drops from the bluff-top overlook down to a quiet Lake Michigan beach, with wide, expansive views across the water under a clear sky.</li>
 <li>63-acre Ozaukee County park at 10606 N Lake Shore Dr, Mequon (open 6 AM–9 PM). The public access stairway to Lake Michigan opened Aug 18, 2023 and closes seasonally for winter maintenance; the stairway/beach point is 43.211241, -87.897443. The park also has a short 0.4-mi Virmond Nature Walk, picnic shelters, playgrounds, and tennis/volleyball courts. One of three Important Bird Areas in Ozaukee County on the Lake Michigan flyway.</li>
@@ -7800,7 +8141,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Wyalusing State Park</h4>
 <h5>Caves</h5>
 <ul>
-<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Wyalusing+State+Park+Bagley+WI">Wyalusing State Park</a></b> — Wyalusing State Park, Bagley
+<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Wyalusing+State+Park+Bagley+WI">Wyalusing State Park</a></b> — Wyalusing State Park, Bagley
 <ul>
 <li><b>Best for:</b> Caves / Stargazing — &#x27;This state park surprised us&#x27;: 14+ miles of trails with caves to explore, an astronomy center that&#x27;s perfect for stargazing, and four campgrounds on the bluffs near Bagley. Day pass $13 in-state / $16 out-of-state, per the reel.</li>
 <li>Pin is OpenStreetMap&#x27;s Wyalusing State Park point. The reel does not name the cave it films (stairs up a cliffside into a sandy-floored cave with lookout openings), so no cave name is recorded.</li>
@@ -7814,7 +8155,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Old+Immigrant+Trail+Wyalusing+State+Park+WI">Old Immigrant &amp; Bluff Loop</a></b> — Wyalusing State Park, Bagley
+<li><b>176. <a href="https://www.google.com/maps/search/?api=1&query=Old+Immigrant+Trail+Wyalusing+State+Park+WI">Old Immigrant &amp; Bluff Loop</a></b> — Wyalusing State Park, Bagley
 <ul>
 <li><b>Best for:</b> Hike — The creators&#x27; favorite trail in the park: the Old Immigrant &amp; Bluff Loop — the hike the reel films, past a natural-arch rock formation and up wooden stairs built against the cliff to a cave with sandy floors, crawl spaces, and openings that look out over the forest.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wisconsin/old-immigrant-trail-and-bluff-trail-loop">Trail page</a></li>
@@ -7831,7 +8172,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 ## Southwest Region {#southwest}
 
-**200 places · Arizona, Colorado, Nevada, New Mexico, Texas, Utah**
+**202 places · Arizona, Colorado, Nevada, New Mexico, Texas, Utah**
 
 <details><summary><b>Arizona</b> — 63 places</summary>
 <h4>Arizona-Sonora Desert Museum</h4>
@@ -7977,6 +8318,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Df6CODxvIwy/">The perfect road trip does exist</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgL85EABauq/">The Big Loop</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgnJFqGx7bG/">Arizona gems outside Phoenix and Sedona</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8016,6 +8358,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8274,6 +8618,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/reel/Df6CODxvIwy/">The perfect road trip does exist</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DhGvSH3lhvx/">Add these perfect hikes to your bucket list</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8467,6 +8812,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DglD-E2vKHa/">Save the ULTIMATE Southwest road trip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8717,6 +9064,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/Df5K0FFO__V/">5 National Park Hikes That Transcended My Expectations</a> by @amorywild (#5 in that reel)</li>
+<li><a href="https://www.instagram.com/reel/DhYB1DIOFE8/">Most people drive right by…</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8741,6 +9089,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Df6CODxvIwy/">The perfect road trip does exist</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/Dgiv23xljok/">Best hikes of 2026</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgnJFqGx7bG/">Arizona gems outside Phoenix and Sedona</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhYB1DIOFE8/">Most people drive right by…</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8785,6 +9134,10 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhYB1DIOFE8/">Most people drive right by…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8853,6 +9206,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Df6CODxvIwy/">The perfect road trip does exist</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgVqcEEBHY5/">Southwest National Park Road Trip</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgnJFqGx7bG/">Arizona gems outside Phoenix and Sedona</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -8882,6 +9236,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -9011,6 +9367,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DLVPgJKMyA3/">Sandboarding at Great Sand Dunes</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DLiEAw9MdrY/">Sandboarding the tallest dunes in North America</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DfnfXAth7Oa/">5 National Park Views Worth Turning For</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -9092,6 +9449,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -9281,7 +9640,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>Nevada</b> — 13 places</summary>
+<details><summary><b>Nevada</b> — 14 places</summary>
 <h4>Cathedral Gorge State Park</h4>
 <h5>State park</h5>
 <ul>
@@ -9326,9 +9685,23 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </details>
 </li>
 </ul>
+<h5>Favorite shot</h5>
+<ul>
+<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Serviceberry Loop, Great Basin National Park, Baker, Nevada">Serviceberry Loop</a></b> — Great Basin National Park, Baker
+<ul>
+<li><b>Best for:</b> Favorite shot / Great Basin — Amory&#x27;s favorite shot in Great Basin: the Serviceberry Loop, a 3.2-mile loop off Snake Creek Road (limited parking, no water, road closes in winter).</li>
+<li>Coordinates: NPS Serviceberry Trailhead place record (38.925065, -114.246343).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Bristlecone+&amp;+Alpine+Lakes+Trail+Great+Basin+National+Park+NV">Bristlecone &amp; Alpine Lakes Trail</a></b> — Great Basin National Park, Baker
+<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Bristlecone+&amp;+Alpine+Lakes+Trail+Great+Basin+National+Park+NV">Bristlecone &amp; Alpine Lakes Trail</a></b> — Great Basin National Park, Baker
 <ul>
 <li><b>Best for:</b> Hiking / Ancient bristlecone pines and alpine lakes — One of Kelley &amp; Carl&#x27;s favorite Great Basin hikes: the Bristlecone &amp; Alpine Lakes Trail (with the Wheeler Peak Summit Trail) climbs from the end of Wheeler Peak Scenic Drive past Stella and Teresa Lakes to groves of bristlecone pines thousands of years old.</li>
 <li>Coordinates are the published Summit Trailhead point at the end of Wheeler Peak Scenic Drive.</li>
@@ -9356,7 +9729,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Stargazing</h5>
 <ul>
-<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Great+Basin+National+Park+NV">Great Basin National Park</a></b> — Great Basin National Park, Baker
+<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Great+Basin+National+Park+NV">Great Basin National Park</a></b> — Great Basin National Park, Baker
 <ul>
 <li><b>Best for:</b> Stargazing — Ranked #6 in Adventure Family Vlog&#x27;s &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — picked as one of America&#x27;s most incredible dark-sky destinations for stargazing and Milky Way photography.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -9382,13 +9755,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgkvQwSh-VS/">Top 5 Hidden Gem National Parks</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Summit hike · Rocky 13,063-ft summit above the desert</h5>
 <ul>
-<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Wheeler+Peak+Great+Basin">Wheeler Peak</a></b> — Great Basin National Park, Baker
+<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Wheeler+Peak+Great+Basin">Wheeler Peak</a></b> — Great Basin National Park, Baker
 <ul>
 <li><b>Best for:</b> Summit hike · Rocky 13,063-ft summit above the desert — One of the ten in Ted&#x27;s &#x27;top 10 hikes after visiting 62 of 63 national parks&#x27; list. Wheeler Peak in Great Basin National Park — the rocky 13,063-ft summit, Nevada&#x27;s second-highest, climbed from the Wheeler Peak Scenic Drive.</li>
 </ul>
@@ -9414,7 +9788,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Lake Tahoe</h4>
 <h5>Beach</h5>
 <ul>
-<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Sand+Harbor+Lake+Tahoe+NV">Sand Harbor</a></b> — Lake Tahoe, Incline Village
+<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Sand+Harbor+Lake+Tahoe+NV">Sand Harbor</a></b> — Lake Tahoe, Incline Village
 <ul>
 <li><b>Best for:</b> Beach / Turquoise water and house-sized boulders — A Lake Tahoe must-see on Kelley &amp; Carl&#x27;s Reno-to-redwoods road trip — Sand Harbor, the state park beach of white sand, clear turquoise water and granite boulders.</li>
 </ul>
@@ -9433,7 +9807,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Secret+Cove+Lake+Tahoe+NV">Secret Cove</a></b> — Lake Tahoe, Incline Village
+<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Secret+Cove+Lake+Tahoe+NV">Secret Cove</a></b> — Lake Tahoe, Incline Village
 <ul>
 <li><b>Best for:</b> Beach / Secluded east-shore cove — A Lake Tahoe must-see on Kelley &amp; Carl&#x27;s Reno-to-redwoods road trip — Secret Cove, a tucked-away east-shore cove of impossibly blue water reached by a short trail from the highway.</li>
 </ul>
@@ -9451,7 +9825,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Biking &amp; walking</h5>
 <ul>
-<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Tahoe+East+Shore+Trail+Lake+Tahoe+NV">Tahoe East Shore Trail</a></b> — Lake Tahoe, Incline Village
+<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Tahoe+East+Shore+Trail+Lake+Tahoe+NV">Tahoe East Shore Trail</a></b> — Lake Tahoe, Incline Village
 <ul>
 <li><b>Best for:</b> Biking &amp; walking / Paved lakeside path past hidden coves — A Lake Tahoe must-see on Kelley &amp; Carl&#x27;s Reno-to-redwoods road trip — the Tahoe East Shore Trail, the paved path from Incline Village to Sand Harbor linking the east shore&#x27;s beaches and coves.</li>
 </ul>
@@ -9468,7 +9842,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Massacre Rim Wilderness Study Area</h4>
 <h5>Stargazing · One of the darkest skies in America</h5>
 <ul>
-<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Massacre+Rim+Nevada">Massacre Rim</a></b> — Massacre Rim Wilderness Study Area, Cedarville
+<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Massacre+Rim+Nevada">Massacre Rim</a></b> — Massacre Rim Wilderness Study Area, Cedarville
 <ul>
 <li><b>Best for:</b> Stargazing · One of the darkest skies in America — The carousel&#x27;s Nevada pick: a wilderness study area so remote that the Milky Way stretches brilliantly across the sky on clear, moonless nights — among the darkest skies left in the United States.</li>
 </ul>
@@ -9482,7 +9856,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Red Rock Canyon National Conservation Area</h4>
 <h5>Sunset</h5>
 <ul>
-<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Red+Rock+Canyon+National+Conservation+Area+NV">Red Rock Canyon National Conservation Area</a></b> — Red Rock Canyon National Conservation Area, Las Vegas
+<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Red+Rock+Canyon+National+Conservation+Area+NV">Red Rock Canyon National Conservation Area</a></b> — Red Rock Canyon National Conservation Area, Las Vegas
 <ul>
 <li><b>Best for:</b> Sunset — Caption names Red Rock Canyon, NV, with a sunset hashtag. The video pans over desert mountains at dusk under a blue-to-orange sky and says the spot is just fifteen minutes from Las Vegas — a peaceful desert contrast to the city.</li>
 <li>Caption calls it &#x27;Red Rock Canyon State Park, NV&#x27;, but the Las Vegas-area spot in the video (15 minutes from the city) is Red Rock Canyon National Conservation Area, the BLM conservation area west of Las Vegas; Red Rock Canyon State Park is a different park in California. Pin is the conservation area&#x27;s visitor center on the Scenic Loop (the Nominatim nature-reserve centroid was the alternative).</li>
@@ -9497,7 +9871,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Red Rock Canyon National Conservation Area (Calico Basin)</h4>
 <h5>Trail</h5>
 <ul>
-<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Girl+Scout+Trail+Calico+Basin+Las+Vegas+Nevada">Girl Scout Trail</a></b> — Red Rock Canyon National Conservation Area (Calico Basin), Las Vegas
+<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Girl+Scout+Trail+Calico+Basin+Las+Vegas+Nevada">Girl Scout Trail</a></b> — Red Rock Canyon National Conservation Area (Calico Basin), Las Vegas
 <ul>
 <li><b>Best for:</b> Trail / Sunset viewpoint — sandstone alcove — A short, easy connector beneath the Calico Hills — and the way to the creator&#x27;s &#x27;Hobbit&#x27;s Hole,&#x27; a red sandstone alcove with a window onto the desert valley at sunset, about a 20-minute walk from the Kraft Mountain lot.</li>
 <li>Easy 0.51-mile connector trail (0.6 mi per other sources) at the base of the Calico Hills in Calico Basin, Red Rock Canyon National Conservation Area — from the Kraft Mountain parking area south along the sandstone cliffs to the base of Guardian Angel Canyon; part of the Calico Hills Loop Trail network, linking Ash Spring, Calico Basin Trail and Kraft Mountain Loop. Pin point is the published Kraft Mountain trailhead (36.15188, -115.42805, redrockcanyonnca.com; Trailforks lists the trailhead slightly differently at 36.1572, -115.42612). THE HOBBIT&#x27;S HOLE: the reel&#x27;s subject is a natural red sandstone alcove along this trail — the creator&#x27;s nickname for it (&#x27;our nickname, so save the trail name for planning your visit&#x27;); sit inside the alcove and look out over the desert valley at sunset, pink and orange sky framed by red sandstone. About a 20-minute walk from the Kraft Mountain lot. The Calico Hills are Jurassic Aztec Sandstone — ancient windblown dunes from ~180 million years ago. Calico Basin sits outside the Red Rock Canyon Scenic Loop, so it typically needs no entrance fee or timed-entry reservation (unlike the Scenic Loop drive, Oct 1–May 31). Best October–May; dogs allowed on the trail; no restrooms at the lot; carry water and sun protection, and leave enough daylight for the return.</li>
@@ -9512,7 +9886,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Valley of Fire State Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Fire Wave, White Domes and Seven Wonders Loop, Valley of Fire State Park, Moapa Valley, Nevada">Fire Wave, White Domes and Seven Wonders Loop</a></b> — Valley of Fire State Park, Moapa Valley
+<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Fire Wave, White Domes and Seven Wonders Loop, Valley of Fire State Park, Moapa Valley, Nevada">Fire Wave, White Domes and Seven Wonders Loop</a></b> — Valley of Fire State Park, Moapa Valley
 <ul>
 <li><b>Best for:</b> Hike / Striped sandstone, slot canyon and domes — Amory’s pick for the best hike within an hour of Las Vegas: the Fire Wave, White Domes and Seven Wonders Loop in Valley of Fire State Park, about 3 mi — narrow slot canyons with tall striated sandstone walls, the wavy layered Fire Wave formation, Kaolin Wash and Pastel Canyon, and the White Domes slot — ‘like they’re from Mars’. Closed May 15-September 30 for heat.</li>
 <li>Coordinates: Fire Wave trailhead, Parking Lot #3 on White Domes Road (36.4882, -114.52875). AllTrails lists the loop at 3.2 mi, 387 ft gain; no verbatim AllTrails /trail/ URL found, so none attached.</li>
@@ -9527,7 +9901,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Valley+of+Fire+State+Park+Valley+of+Fire+State+Park+NV">Valley of Fire State Park</a></b> — Valley of Fire State Park, Moapa Valley
+<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=Valley+of+Fire+State+Park+Valley+of+Fire+State+Park+NV">Valley of Fire State Park</a></b> — Valley of Fire State Park, Moapa Valley
 <ul>
 <li><b>Best for:</b> Hiking / Red-rock scenery — A POV walkthrough introduced by on-screen text, &#x27;POV you finally made it to Valley of Fire.&#x27; It moves through narrow orange-red slot canyons, past jagged red-rock spires, and across expansive wave-like striped formations with pools and sparse desert vegetation.</li>
 </ul>
@@ -9550,7 +9924,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bandelier National Monument</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=Alcove House Trail, Bandelier National Monument, New Mexico">Alcove House Trail</a></b> — Bandelier National Monument, Los Alamos
+<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Alcove House Trail, Bandelier National Monument, New Mexico">Alcove House Trail</a></b> — Bandelier National Monument, Los Alamos
 <ul>
 <li><b>Best for:</b> Hike / Wooden-ladder climb to an Ancestral Pueblo cliff dwelling — Alcove House Trail in Bandelier — about 3 miles to a cliff dwelling 140 ft above Frijoles Canyon floor, reached by four wooden ladders and stone stairs. Once home to around 25 Ancestral Pueblo people, with a reconstructed kiva inside.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/new-mexico/alcove-house-trail">Trail page</a></li>
@@ -9566,7 +9940,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bisti/De-Na-Zin Wilderness</h4>
 <h5>Stargazing</h5>
 <ul>
-<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Bisti+De-Na-Zin+Wilderness+NM">Bisti Badlands</a></b> — Bisti/De-Na-Zin Wilderness, Farmington
+<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Bisti+De-Na-Zin+Wilderness+NM">Bisti Badlands</a></b> — Bisti/De-Na-Zin Wilderness, Farmington
 <ul>
 <li><b>Best for:</b> Stargazing — One of the 5 bonus destinations in Adventure Family Vlog&#x27;s dark-sky carousel &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — an extra dark-sky pick beyond its ranked top 10, for stargazing and Milky Way photography.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -9582,7 +9956,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Carlsbad Caverns National Park</h4>
 <h5>Cave tour</h5>
 <ul>
-<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Big+Room+Carlsbad+Caverns+National+Park+NM">Big Room</a></b> — Carlsbad Caverns National Park, Carlsbad
+<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Big+Room+Carlsbad+Caverns+National+Park+NM">Big Room</a></b> — Carlsbad Caverns National Park, Carlsbad
 <ul>
 <li><b>Best for:</b> Cave tour / One of the largest cave chambers in North America — A must-see on the Carlsbad Caverns stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the self-guided Big Room tour around a chamber nearly 4,000 feet long, the greatest-hits loop of the cave.</li>
 <li>Pin is at the Carlsbad Cavern natural entrance (surface point); the Big Room is the main self-guided chamber below.</li>
@@ -9603,13 +9977,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/C4qdducREmw/">Planning your trip to Carlsbad Caverns National Park</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C684ZUlsoqN/">NM &amp; TX national parks — must-sees overview</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/Dg8Mj9WFirS/">4 National Parks within 5 hours of each other?!</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Natural+Entrance+Trail+Carlsbad+Caverns+National+Park+NM">Natural Entrance Trail</a></b> — Carlsbad Caverns National Park, Carlsbad
+<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Natural+Entrance+Trail+Carlsbad+Caverns+National+Park+NM">Natural Entrance Trail</a></b> — Carlsbad Caverns National Park, Carlsbad
 <ul>
 <li><b>Best for:</b> Hiking / The descent into the cavern — A must-see on the Carlsbad Caverns stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — walk down the Natural Entrance Trail, switchbacking 750 feet into the earth past the bat colony&#x27;s amphitheater, rather than taking the elevator.</li>
 <li>Pin shares the Carlsbad Cavern natural entrance point from OpenStreetMap — the trail starts at the entrance.</li>
@@ -9637,7 +10012,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>National park</h5>
 <ul>
-<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Carlsbad+Caverns+National+Park+Carlsbad+Caverns+National+Park+NM">Carlsbad Caverns National Park</a></b> — Carlsbad Caverns National Park, Carlsbad
+<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=Carlsbad+Caverns+National+Park+Carlsbad+Caverns+National+Park+NM">Carlsbad Caverns National Park</a></b> — Carlsbad Caverns National Park, Carlsbad
 <ul>
 <li><b>Best for:</b> National park / Vast underground cave system — On Kelley &amp; Carl&#x27;s list of national parks you can literally see in one day — the Big Room trail covers the cave&#x27;s greatest hits in a few hours. Their Southwest awards call Carlsbad Caverns &#x27;Most Otherworldly&#x27;.</li>
 <li>Pin is the NPS-published Carlsbad Caverns Visitor Center point.</li>
@@ -9669,6 +10044,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/Dg8Mj9WFirS/">4 National Parks within 5 hours of each other?!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhMPtgph2SX/">What&#x27;s your favorite National Park cave?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -9676,7 +10053,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Gila National Forest</h4>
 <h5>Dark sky camping</h5>
 <ul>
-<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=Cosmic+Campground+Gila+National+Forest+New+Mexico">Cosmic Campground</a></b> — Gila National Forest, Glenwood
+<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Cosmic+Campground+Gila+National+Forest+New+Mexico">Cosmic Campground</a></b> — Gila National Forest, Glenwood
 <ul>
 <li><b>Best for:</b> Dark sky camping / Stargazing · Bortle 1 sanctuary — A primitive dark-sky campground in the Gila National Forest — the first International Dark Sky Sanctuary on National Forest land, with a 360° unobstructed sky at 5,364 ft. Pit toilets only, no water and no trash service: bring all the water you&#x27;ll need and pack everything out.</li>
 <li>Primitive 3.5-acre campground in the Gila National Forest, 8 miles north of Alma, NM off US-180 between mileposts 37 and 38 (brown Forest Service sign; 1.3-mi access road past a cattle guard). Designated an International Dark Sky Sanctuary in 2016 — the first on National Forest System lands and in North America; Bortle 1, among the darkest skies in the country, with the nearest significant artificial light 40+ miles away. Four concrete telescope pads, eight primitive tent sites, vault toilet, information kiosk; 14-day camping limit. Open year-round per the Forest Service page (updated Sep 25, 2026) — it had a temporary closure in Sep 2026 for shade-structure construction, so check current status before going. Coordinate is the published Forest Service point (33.47994, -108.92287; nmdarksky.org 33.47963, -108.92252 agrees within ~50 m). Elevation 5,364 ft.</li>
@@ -9691,7 +10068,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Kasha-Katuwe Tent Rocks National Monument</h4>
 <h5>Hike · Bucket-list hike, #3 of 12</h5>
 <ul>
-<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Kasha-Katuwe+Tent+Rocks+National+Monument">Kasha-Katuwe Tent Rocks</a></b> — Kasha-Katuwe Tent Rocks National Monument, Cochiti Pueblo
+<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=Kasha-Katuwe+Tent+Rocks+National+Monument">Kasha-Katuwe Tent Rocks</a></b> — Kasha-Katuwe Tent Rocks National Monument, Cochiti Pueblo
 <ul>
 <li><b>Best for:</b> Hike · Bucket-list hike, #3 of 12 — Ranked #3 in the reel&#x27;s countdown of 12 bucket-list hikes NOT in national parks: the cone-shaped tent rock formations of Kasha-Katuwe Tent Rocks National Monument, reached by a slot-canyon trail.</li>
 </ul>
@@ -9705,7 +10082,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>White Sands National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=White+Sands+Backcountry+Trail+White+Sands+National+Park+NM">White Sands Backcountry Trail</a></b> — White Sands National Park, Alamogordo
+<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=White+Sands+Backcountry+Trail+White+Sands+National+Park+NM">White Sands Backcountry Trail</a></b> — White Sands National Park, Alamogordo
 <ul>
 <li><b>Best for:</b> Hike / Marked route over the gypsum dunes on the Backcountry Camping Loop — Kelley &amp; Carl&#x27;s photography-magic pick for White Sands: &#x27;Hike White Sands Backcountry Trail (particularly at golden hour/sunset)&#x27;. Also on their most-rewarding and perfect-hikes lists — a ~2-mile marked loop over the dunes from the Backcountry Camping trailhead on Dunes Drive.</li>
 <li>Pin is the published Backcountry Camping parking lot point on Dunes Drive (the trailhead for the Backcountry Camping Loop / Backcountry Trail).</li>
@@ -9742,7 +10119,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=Alkali+Flat+Trail+White+Sands+National+Park+NM">Alkali Flat Trail</a></b> — White Sands National Park, Alamogordo
+<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Alkali+Flat+Trail+White+Sands+National+Park+NM">Alkali Flat Trail</a></b> — White Sands National Park, Alamogordo
 <ul>
 <li><b>Best for:</b> Hiking / Across the heart of the dune field — A must-see on the White Sands stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the Alkali Flat Trail, the park&#x27;s big backcountry walk across the gypsum dunes to the flat playa beyond.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/new-mexico/alkali-flat-trail">Trail page</a></li>
@@ -9766,7 +10143,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Dune+Life+Nature+Trail+White+Sands+National+Park+NM">Dune Life Nature Trail</a></b> — White Sands National Park, Alamogordo
+<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Dune+Life+Nature+Trail+White+Sands+National+Park+NM">Dune Life Nature Trail</a></b> — White Sands National Park, Alamogordo
 <ul>
 <li><b>Best for:</b> Hiking / Nature trail at the dune field&#x27;s edge — A must-see on the White Sands stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the Dune Life Nature Trail, a short loop where desert plants and animal tracks show how life survives at the edge of the dunes.</li>
 </ul>
@@ -9777,10 +10154,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DDhr1J6Rjyf/">4 national parks within 5 hours — the NM &amp; TX winter road trip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/C4jPlSiPHbO/">White Sands National Park recommendations</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/C684ZUlsoqN/">NM &amp; TX national parks — must-sees overview</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Interdune+Boardwalk+White+Sands+National+Park+NM">Interdune Boardwalk</a></b> — White Sands National Park, Alamogordo
+<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=Interdune+Boardwalk+White+Sands+National+Park+NM">Interdune Boardwalk</a></b> — White Sands National Park, Alamogordo
 <ul>
 <li><b>Best for:</b> Hiking / Accessible boardwalk between the dunes — A must-see on the White Sands stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the Interdune Boardwalk, an easy elevated stroll into the dune field with interpretive signs.</li>
 </ul>
@@ -9797,7 +10175,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>National park</h5>
 <ul>
-<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=White+Sands+National+Park+White+Sands+National+Park+NM">White Sands National Park</a></b> — White Sands National Park, Alamogordo
+<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=White+Sands+National+Park+White+Sands+National+Park+NM">White Sands National Park</a></b> — White Sands National Park, Alamogordo
 <ul>
 <li><b>Best for:</b> National park / World&#x27;s largest gypsum dune field — Kelley &amp; Carl&#x27;s Southwest park awards name White Sands &#x27;Most Unique&#x27;: the largest gypsum dunes on earth, truly unlike anything in any other national park. Their photography post sends you to the Backcountry Trail at golden hour (separate pin).</li>
 <li>Pin is the NPS-published White Sands Visitor Center GPS point on US-70.</li>
@@ -9839,6 +10217,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/Dg8Mj9WFirS/">4 National Parks within 5 hours of each other?!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -9849,7 +10229,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Ann &amp; Roy Butler Hike-and-Bike Trail</h4>
 <h5>Sunset</h5>
 <ul>
-<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=Ann+Roy+Butler+Hike+and+Bike+Trail+Austin">Ann &amp; Roy Butler Hike-and-Bike Trail</a></b> — Ann &amp; Roy Butler Hike-and-Bike Trail, Austin
+<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=Ann+Roy+Butler+Hike+and+Bike+Trail+Austin">Ann &amp; Roy Butler Hike-and-Bike Trail</a></b> — Ann &amp; Roy Butler Hike-and-Bike Trail, Austin
 <ul>
 <li><b>Best for:</b> Sunset / Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the Lady Bird Lake loop trail for a free downtown Austin skyline view at sunset from the boardwalk and Pfluger Pedestrian Bridge stretch.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/ann-and-roy-butler-hike-and-bike-trail--2">Trail page</a></li>
@@ -9865,7 +10245,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Big Bend National Park</h4>
 <h5>Canyon</h5>
 <ul>
-<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=Boquillas Canyon, Big Bend National Park, Rio Grande Village, Texas">Boquillas Canyon</a></b> — Big Bend National Park, Rio Grande Village
+<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Boquillas Canyon, Big Bend National Park, Rio Grande Village, Texas">Boquillas Canyon</a></b> — Big Bend National Park, Rio Grande Village
 <ul>
 <li><b>Best for:</b> Canyon / Rio Grande trail — A Big Bend highlight on Kelley &amp; Carl&#x27;s underrated winter road trip: Boquillas Canyon, where the Rio Grande cuts through the Sierra del Carmen limestone.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/boquillas-canyon-trail">Trail page</a></li>
@@ -9880,7 +10260,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Easy hike</h5>
 <ul>
-<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Santa+Elena+Canyon+Big+Bend+National+Park+TX">Santa Elena Canyon</a></b> — Big Bend National Park, Big Bend National Park
+<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Santa+Elena+Canyon+Big+Bend+National+Park+TX">Santa Elena Canyon</a></b> — Big Bend National Park, Big Bend National Park
 <ul>
 <li><b>Best for:</b> Easy hike — His #5 in &#x27;Top 5 Easy National Park Hikes&#x27;: a person walking the trail beside towering canyon walls and the Rio Grande river.</li>
 <li>Pin is on the Santa Elena Canyon Trail at the canyon mouth; the drive-to overlook is ~1 km east.</li>
@@ -9903,13 +10283,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgVqcEEBHY5/">Southwest National Park Road Trip</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/Dg8Mj9WFirS/">4 National Parks within 5 hours of each other?!</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Featured spot (guessing game)</h5>
 <ul>
-<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=The+Window+Trail+Big+Bend+National+Park+TX">The Window Trail</a></b> — Big Bend National Park, Chisos Basin
+<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=The+Window+Trail+Big+Bend+National+Park+TX">The Window Trail</a></b> — Big Bend National Park, Chisos Basin
 <ul>
 <li><b>Best for:</b> Featured spot (guessing game) — Third photo, correctly identified as Big Bend National Park, The Window Trail, showing a desert rocky trail.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/the-window-trail">Trail page</a></li>
@@ -9926,7 +10307,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Emory+Peak+Big+Bend+National+Park+TX">Emory Peak</a></b> — Big Bend National Park, Chisos Basin
+<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Emory+Peak+Big+Bend+National+Park+TX">Emory Peak</a></b> — Big Bend National Park, Chisos Basin
 <ul>
 <li><b>Best for:</b> Hike — Ranked #4, with expansive 360-degree mountain vistas from a rocky summit.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/emory-peak-trail">Trail page</a></li>
@@ -9944,7 +10325,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Balanced+Rock+Big+Bend+National+Park+TX">Balanced Rock</a></b> — Big Bend National Park, Big Bend National Park
+<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Balanced+Rock+Big+Bend+National+Park+TX">Balanced Rock</a></b> — Big Bend National Park, Big Bend National Park
 <ul>
 <li><b>Best for:</b> Hiking / Grapevine Hills boulder formation — A must-see on the Big Bend stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — Balanced Rock, the window-like boulder formation at the end of the Grapevine Hills Trail.</li>
 </ul>
@@ -9963,7 +10344,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Lost+Mine+Trail+Big+Bend+National+Park+TX">Lost Mine Trail</a></b> — Big Bend National Park, Big Bend National Park
+<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Lost+Mine+Trail+Big+Bend+National+Park+TX">Lost Mine Trail</a></b> — Big Bend National Park, Big Bend National Park
 <ul>
 <li><b>Best for:</b> Hiking / Chisos ridge with views into Mexico — A must-see on the Big Bend stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the Lost Mine Trail, a 4.8-mile climb in the Chisos Basin to a ridge overlooking Pine and Juniper Canyons.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/lost-mine-trail">Trail page</a></li>
@@ -9992,7 +10373,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hot spring</h5>
 <ul>
-<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Big+Bend+Hot+Springs+(Langford+Hot+Springs)+Big+Bend+National+Park+TX">Big Bend Hot Springs (Langford Hot Springs)</a></b> — Big Bend National Park, Big Bend National Park
+<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Big+Bend+Hot+Springs+(Langford+Hot+Springs)+Big+Bend+National+Park+TX">Big Bend Hot Springs (Langford Hot Springs)</a></b> — Big Bend National Park, Big Bend National Park
 <ul>
 <li><b>Best for:</b> Hot spring / 105-degree soak on the Rio Grande — One of Kelley &amp; Carl&#x27;s favorite Big Bend spots: the Langford Hot Springs, where 105°F spring water fills the old bathhouse foundation right on the Rio Grande near Rio Grande Village — a short hike from the Hot Springs trailhead.</li>
 <li>Coordinates from Wikipedia (Hot Springs, Big Bend National Park).</li>
@@ -10006,7 +10387,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Ross+Maxwell+Scenic+Drive+Big+Bend+National+Park+TX">Ross Maxwell Scenic Drive</a></b> — Big Bend National Park, Big Bend National Park
+<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Ross+Maxwell+Scenic+Drive+Big+Bend+National+Park+TX">Ross Maxwell Scenic Drive</a></b> — Big Bend National Park, Big Bend National Park
 <ul>
 <li><b>Best for:</b> Scenic drive / Big Bend&#x27;s west-side park road — The Ross Maxwell Scenic Drive is one of Kelley &amp; Carl&#x27;s favorite Big Bend experiences — the 30-mile paved road down the park&#x27;s west side to Santa Elena Canyon, past Sotol Vista, Castolon and the Burro Mesa pouroffs.</li>
 <li>Pin sits at Sotol Vista Overlook (mile 8), the drive&#x27;s signature viewpoint — coordinates from the NPS place record.</li>
@@ -10024,7 +10405,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunset</h5>
 <ul>
-<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Sotol+Vista+Overlook+Big+Bend+National+Park+TX">Sotol Vista Overlook</a></b> — Big Bend National Park, Big Bend National Park
+<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=Sotol+Vista+Overlook+Big+Bend+National+Park+TX">Sotol Vista Overlook</a></b> — Big Bend National Park, Big Bend National Park
 <ul>
 <li><b>Best for:</b> Sunset / High panorama over western Big Bend from Ross Maxwell Drive — One of Kelley &amp; Carl&#x27;s epic national park sunset spots: Sotol Vista Overlook, right off the Ross Maxwell Scenic Drive in Big Bend, with the whole western side of the park — and Santa Elena Canyon in the distance — spread out below.</li>
 <li>Coordinates from the NPS place record for Sotol Vista Overlook.</li>
@@ -10038,7 +10419,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Top national park</h5>
 <ul>
-<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=Big+Bend+National+Park+TX">Big Bend National Park</a></b> — Big Bend National Park, Terlingua
+<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Big+Bend+National+Park+TX">Big Bend National Park</a></b> — Big Bend National Park, Terlingua
 <ul>
 <li><b>Best for:</b> Top national park — Ranked #20 in his top national parks, shown with rocky canyons, Window Trail views and desert landscapes.</li>
 </ul>
@@ -10074,6 +10455,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/Dg8Mj9WFirS/">4 National Parks within 5 hours of each other?!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -10081,7 +10465,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Big Bend Ranch State Park</h4>
 <h5>Stargazing · Vast desert with minimal light pollution</h5>
 <ul>
-<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Big+Bend+Ranch+State+Park+TX">Big Bend Ranch State Park</a></b> — Big Bend Ranch State Park, Presidio
+<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Big+Bend+Ranch+State+Park+TX">Big Bend Ranch State Park</a></b> — Big Bend Ranch State Park, Presidio
 <ul>
 <li><b>Best for:</b> Stargazing · Vast desert with minimal light pollution — The carousel&#x27;s Texas pick: the sprawling state park west of Big Bend National Park, where vast desert landscapes and minimal light pollution create extraordinary stargazing.</li>
 </ul>
@@ -10095,7 +10479,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Buffalo Bayou Park</h4>
 <h5>Skyline view</h5>
 <ul>
-<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Buffalo+Bayou+Park+Houston">Buffalo Bayou Park</a></b> — Buffalo Bayou Park, Houston
+<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Buffalo+Bayou+Park+Houston">Buffalo Bayou Park</a></b> — Buffalo Bayou Park, Houston
 <ul>
 <li><b>Best for:</b> Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the bayou-side park for a free downtown Houston skyline view from the Eleanor Tinsley Park lawn.</li>
 <li>160-acre park along Buffalo Bayou (Shepherd Dr to Sabine St), 1800 Allen Pkwy, Houston, TX 77019. Pin marks the Eleanor Tinsley Park section (18-3600 Allen Pkwy), the park&#x27;s classic skyline-view lawn; the park also holds the Cistern (ticketed tours), Johnny Steele Dog Park and a skate park. Free, open 6:00 AM–11:00 PM. Coordinates: Eleanor Tinsley Park listing (29.761671, -95.378052); park-wide listings give 29.76100, -95.38400 (aroundus) and 29.763076, -95.376148 (buffalobayou.org).</li>
@@ -10110,7 +10494,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Caddo Lake State Park</h4>
 <h5>Lake</h5>
 <ul>
-<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Caddo+Lake+State+Park+Texas">Caddo Lake</a></b> — Caddo Lake State Park, Karnack
+<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Caddo+Lake+State+Park+Texas">Caddo Lake</a></b> — Caddo Lake State Park, Karnack
 <ul>
 <li><b>Best for:</b> Lake / Paddling · Cypress swamp — A maze of bayous and sloughs under ancient bald cypress draped in Spanish moss — paddle 50+ miles of marked water trails through one of the South&#x27;s most otherworldly swamps.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/caddo-lake-state-park-pine-ridge-and-caddo-forest-loop">Trail page</a></li>
@@ -10126,7 +10510,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Caprock Canyons State Park &amp; Trailway</h4>
 <h5>State park</h5>
 <ul>
-<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Caprock+Canyons+State+Park+Texas">Caprock Canyons State Park</a></b> — Caprock Canyons State Park &amp; Trailway, Quitaque
+<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Caprock+Canyons+State+Park+Texas">Caprock Canyons State Park</a></b> — Caprock Canyons State Park &amp; Trailway, Quitaque
 <ul>
 <li><b>Best for:</b> State park / Hiking · Red-rock canyons and bison — Red-rock canyons on the edge of the Llano Estacado with free-roaming bison, prairie dog towns, 90+ miles of trails and the 64-mile Trailway through the bat-filled Clarity Tunnel.</li>
 <li>About 15,300 acres in Briscoe County, roughly 100 miles southeast of Amarillo; 3.5 miles north of SH 86 in Quitaque on FM 1065. Home to the official Texas State Bison Herd, which roams free, plus prairie dog towns. The Haynes Ridge Overlook Trail (2.3 mi, very challenging, 600-ft ascent) is the park&#x27;s most popular hike, climbing to its highest ground; the 64-mile Caprock Canyons Trailway (abandoned rail line) runs through the Clarity Tunnel, a Mexican free-tailed bat colony. $5 adult entry (13+). Some of the darkest skies in Texas. Coordinate is the Wikipedia/USGS GNIS park point (34.44361, -101.05222); TPWD HQ/visitor center at 34.410296, -101.053264.</li>
@@ -10141,7 +10525,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Chalk Bluff River Resort and Park</h4>
 <h5>River beach</h5>
 <ul>
-<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Chalk+Bluff+Park+Uvalde+Texas">Chalk Bluff Park</a></b> — Chalk Bluff River Resort and Park, Uvalde
+<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Chalk+Bluff+Park+Uvalde+Texas">Chalk Bluff Park</a></b> — Chalk Bluff River Resort and Park, Uvalde
 <ul>
 <li><b>Best for:</b> River beach / Swimming · Nueces River swimming holes — A crystal-clear stretch of the spring-fed Nueces River under white limestone bluffs — swimming holes, kayaking and riverside camping about 15 miles north of Uvalde.</li>
 <li>Privately owned park and resort at 1108 Chalk Bluff Rd, about 15 miles north of Uvalde on Hwy 55, with about 2 miles of frontage on the spring-fed Nueces River. White limestone bluffs up to about 300 ft rise over clear swimming holes; day passes about $15 ($20 on holiday weekends) buy river access, and the park also has RV/tent sites and cabins. Swimming, kayaking, and gemstone mining. Coordinate is the campgroundviews.com GPS (29.3629, -99.9837; the resort&#x27;s own listing 29.362983, -99.983982 agrees).</li>
@@ -10156,7 +10540,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Enchanted Rock State Natural Area</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Enchanted+Rock+State+Natural+Area+Texas">Enchanted Rock</a></b> — Enchanted Rock State Natural Area, Fredericksburg
+<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Enchanted+Rock+State+Natural+Area+Texas">Enchanted Rock</a></b> — Enchanted Rock State Natural Area, Fredericksburg
 <ul>
 <li><b>Best for:</b> Hike / Summit · Pink granite dome — A billion-year-old pink granite dome rising 425 feet over the Hill Country — climb the Summit Trail for 360° views, then stay for some of Texas&#x27;s darkest skies.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/enchanted-rock-summit-trail">Trail page</a></li>
@@ -10172,7 +10556,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Guadalupe Mountains National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Hall+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Hall+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hike — Ranked #5, a narrow, steep-walled canyon with layered rock formations and boulder scrambling.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/devils-hall">Trail page</a></li>
@@ -10189,7 +10573,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Devils+Hall+Trail+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Devils+Hall+Trail+Guadalupe+Mountains+National+Park+TX">Devil&#x27;s Hall Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hiking / Narrow limestone hall at the head of Pine Springs Canyon — Part 2 of Kelley &amp; Carl&#x27;s epic-hikes series: the Devil&#x27;s Hall Trail in Guadalupe Mountains — 3.8 miles round trip with 603 feet of gain, the back half bouldering up the Pine Springs Canyon wash to a narrow limestone hall with 50-foot walls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/devils-hall">Trail page</a></li>
@@ -10216,7 +10600,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=McKittrick+Canyon+Trail+Guadalupe+Mountains+National+Park+TX">McKittrick Canyon Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=McKittrick+Canyon+Trail+Guadalupe+Mountains+National+Park+TX">McKittrick Canyon Trail</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hiking / Desert canyon famous for fall color — A must-see on the Guadalupe Mountains stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the McKittrick Canyon Trail, called the most beautiful spot in Texas, where maples turn red and gold each fall inside a desert canyon.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/mckittrick-canyon-trail">Trail page</a></li>
@@ -10240,7 +10624,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Salt+Basin+Dunes+Guadalupe+Mountains+National+Park+TX">Salt Basin Dunes</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Salt+Basin+Dunes+Guadalupe+Mountains+National+Park+TX">Salt Basin Dunes</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Hiking / Remote gypsum dunes on the park&#x27;s west side — Kelley &amp; Carl&#x27;s Guadalupe Mountains tip on their New Mexico &amp; Texas road trip: drive out to the remote western region of the park to watch sunset at the Salt Basin Dunes, a small white gypsum dune field few visitors ever see.</li>
 <li>Pin is the Salt Basin Dunes trailhead.</li>
@@ -10261,7 +10645,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>National park</h5>
 <ul>
-<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Mountains+National+Park+Guadalupe+Mountains+National+Park+TX">Guadalupe Mountains National Park</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Mountains+National+Park+Guadalupe+Mountains+National+Park+TX">Guadalupe Mountains National Park</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> National park / Highest peak in Texas and Permian reef geology — On Kelley &amp; Carl&#x27;s ultimate underrated-parks list — their favorite experiences here are the Guadalupe Peak Trail and Devils Hall Trail (the peak has its own pin). Their Southwest awards call Guadalupe Mountains &#x27;Most Peaceful&#x27;.</li>
 <li>Pin is the NPS-published Pine Springs Visitor Center point.</li>
@@ -10289,13 +10673,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgkvQwSh-VS/">Top 5 Hidden Gem National Parks</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/Dg8Mj9WFirS/">4 National Parks within 5 hours of each other?!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=El+Capitan+Guadalupe+Mountains+National+Park+TX">El Capitan</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=El+Capitan+Guadalupe+Mountains+National+Park+TX">El Capitan</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> Overlook / The park&#x27;s signature limestone cliff — A must-see on the Guadalupe Mountains stop of Kelley &amp; Carl&#x27;s New Mexico &amp; Texas road trip — the El Capitan viewpoints, taking in the sheer cliff that serves as the park&#x27;s landmark from the highway.</li>
 </ul>
@@ -10316,7 +10702,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>View</h5>
 <ul>
-<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Peak+Guadalupe+Mountains+National+Park+TX">Guadalupe Peak</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
+<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Guadalupe+Peak+Guadalupe+Mountains+National+Park+TX">Guadalupe Peak</a></b> — Guadalupe Mountains National Park, Guadalupe Mountains
 <ul>
 <li><b>Best for:</b> View — Ranked #5 for views, shown with its summit marker and sweeping desert mountain vistas.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/guadalupe-peak-texas-highpoint-trail">Trail page</a></li>
@@ -10344,6 +10730,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/Dg8Mj9WFirS/">4 National Parks within 5 hours of each other?!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -10351,7 +10738,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Longhorn Cavern State Park</h4>
 <h5>Cave</h5>
 <ul>
-<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=Longhorn+Cavern+State+Park+Texas">Longhorn Cavern State Park</a></b> — Longhorn Cavern State Park, Burnet
+<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Longhorn+Cavern+State+Park+Texas">Longhorn Cavern State Park</a></b> — Longhorn Cavern State Park, Burnet
 <ul>
 <li><b>Best for:</b> Cave / Guided tour · Underground cavern — A guided walk 130 feet down into a constant 68°F cavern — crystal formations, a dog-shaped rock, and a past life as a 1920s speakeasy and dance hall.</li>
 <li>645-acre park in Burnet County at 6211 Park Rd 4 S, about 6 miles west and 6 miles south of Burnet off US-281. National Natural Landmark (1971). The cave was formed by an underground river; guided Walking Tour about 1.25 miles / 90 minutes and a Wild Cave Tour descend about 130 ft into a constant 68°F cavern. History includes Native American use, Civil War gunpowder, outlaw hideouts, a 1920s speakeasy and dance hall, and a Cold War fallout shelter. Admission about $29; tours hourly (weekdays from 11 AM, weekends from 10 AM); gemstone mining, cafe and gift shop on site; closed Dec 24–25. Coordinate is the TPWD-published HQ point (30.684441, -98.35097; Wikipedia 30.68472, -98.35083 agrees).</li>
@@ -10366,7 +10753,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Monahans Sandhills State Park</h4>
 <h5>Dunes</h5>
 <ul>
-<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Monahans+Sandhills+State+Park+Texas">Monahans Sandhills State Park</a></b> — Monahans Sandhills State Park, Monahans
+<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=Monahans+Sandhills+State+Park+Texas">Monahans Sandhills State Park</a></b> — Monahans Sandhills State Park, Monahans
 <ul>
 <li><b>Best for:</b> Dunes / Sandboarding · Sahara-like sand dunes — A 3,840-acre field of active Sahara-like dunes in West Texas — climb the tallest dune, rent a sand disc and slide down, camp at the dune&#x27;s edge.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/monahans-sand-dunes-loop">Trail page</a></li>
@@ -10382,7 +10769,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Palo Duro Canyon State Park</h4>
 <h5>State park</h5>
 <ul>
-<li><b>130. <a href="https://www.google.com/maps/search/?api=1&query=Palo+Duro+Canyon+State+Park+Texas">Palo Duro Canyon State Park</a></b> — Palo Duro Canyon State Park, Canyon
+<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=Palo+Duro+Canyon+State+Park+Texas">Palo Duro Canyon State Park</a></b> — Palo Duro Canyon State Park, Canyon
 <ul>
 <li><b>Best for:</b> State park / Hiking · The Grand Canyon of Texas — The second-largest canyon in the US — a 120-mile red-rock gorge called the Grand Canyon of Texas, hiked best on the Lighthouse Trail to the park&#x27;s iconic 300-ft rock formation.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/texas/the-lighthouse-trail">Trail page</a></li>
@@ -10398,7 +10785,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>South Padre Island</h4>
 <h5>Beach</h5>
 <ul>
-<li><b>131. <a href="https://www.google.com/maps/search/?api=1&query=South+Padre+Island+Texas">South Padre Island</a></b> — South Padre Island, South Padre Island
+<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=South+Padre+Island+Texas">South Padre Island</a></b> — South Padre Island, South Padre Island
 <ul>
 <li><b>Best for:</b> Beach / Island town · Gulf beaches — Texas&#x27;s southernmost beach town on a Gulf barrier island — wide sandy beaches, clear turquoise water, dolphin watches, kiteboarding and fishing at the tip of the state.</li>
 <li>Resort town (pop. about 2,700) on a barrier island at the southern tip of Texas, Cameron County. Town limits run about 6 miles from Isla Blanca Park in the south to north of Wharf St; the only mainland access is the Queen Isabella Causeway from Port Isabel, about 25 miles from Brownsville. Clear turquoise Gulf water, wide beaches, dolphin watches, kiteboarding, deep-sea fishing, birding on Laguna Madre, and the Schlitterbahn waterpark. Coordinate is the Wikipedia town point (26.11194, -97.16972).</li>
@@ -10413,7 +10800,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>White Rock Lake Perimeter Road</h4>
 <h5>Night</h5>
 <ul>
-<li><b>132. <a href="https://www.google.com/maps/search/?api=1&query=White+Rock+Lake+Perimeter+Road+Dallas">White Rock Lake Perimeter Road</a></b> — White Rock Lake Perimeter Road, Dallas
+<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=White+Rock+Lake+Perimeter+Road+Dallas">White Rock Lake Perimeter Road</a></b> — White Rock Lake Perimeter Road, Dallas
 <ul>
 <li><b>Best for:</b> Night / Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the White Rock Lake perimeter road for a free downtown Dallas skyline view across the water at night.</li>
 <li>AMBIGUITY FLAG — the slide says only &quot;Perimeter Road&quot;. This pin uses the published east-side skyline vantage on White Rock Lake&#x27;s 9-mile perimeter road near 8300 Garland Rd, Dallas, TX 75218, looking west across the lake at downtown (Winfrey Point on the west side is the other named pull-off). A separate photography article&#x27;s &quot;Perimeter Road&quot; dirt hilltop path near I-30/Cocker Hill could not be pinned to a published point and was not used. Free; lake park, paved perimeter trail. Coordinates: OpenTravelGuide &quot;White Rock Lake Skyline&quot; (32.8302, -96.7295).</li>
@@ -10427,11 +10814,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 
-<details><summary><b>Utah</b> — 68 places</summary>
+<details><summary><b>Utah</b> — 69 places</summary>
 <h4>Arches National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>133. <a href="https://www.google.com/maps/search/?api=1&query=Delicate+Arch+Arches+National+Park+UT">Delicate Arch</a></b> — Arches National Park, Moab
+<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Delicate+Arch+Arches+National+Park+UT">Delicate Arch</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike — Ranked #3, the iconic freestanding red sandstone arch shown against a blue sky with distant snow-capped mountains.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/delicate-arch-trail">Trail page</a></li>
@@ -10458,10 +10845,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/CfWjMXpNgHN/">Moab is like no other place in the world</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Df0LtHlS8lh/">10 EPIC USA hikes you MUST do before you DIE!</a> by @ashleyemckee</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>134. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Garden+Arches+National+Park+UT">Devil&#x27;s Garden</a></b> — Arches National Park, Moab
+<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Garden+Arches+National+Park+UT">Devil&#x27;s Garden</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike — Ranked #1 unique hike, showcasing large natural arches including Landscape Arch and red rock formations.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/devils-garden-loop-trail-with-7-arches">Trail page</a></li>
@@ -10474,7 +10862,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>135. <a href="https://www.google.com/maps/search/?api=1&query=Windows+Section+and+Turret+Arch+Arches+National+Park+UT">Windows Section and Turret Arch</a></b> — Arches National Park, Moab
+<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Windows+Section+and+Turret+Arch+Arches+National+Park+UT">Windows Section and Turret Arch</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike / The densest cluster of big arches in Arches — North Window, South Window and Turret Arch — Rated 7/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes (as the &#x27;Windows &amp; Turret Arch Trail&#x27;): a short loop past the park&#x27;s biggest arches, all within a few hundred yards of the parking lot.</li>
 <li>Pin is the OSM Turret Arch point in the Windows Section of Arches National Park.</li>
@@ -10500,7 +10888,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Stargazing</h5>
 <ul>
-<li><b>136. <a href="https://www.google.com/maps/search/?api=1&query=Arches+National+Park+UT">Arches National Park</a></b> — Arches National Park, Moab
+<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Arches+National+Park+UT">Arches National Park</a></b> — Arches National Park, Moab
 <ul>
 <li><b>Best for:</b> Stargazing — Ranked #4 in Adventure Family Vlog&#x27;s &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — picked as one of America&#x27;s most incredible dark-sky destinations for stargazing and Milky Way photography. The post notes all five of Utah&#x27;s Mighty 5 national parks are designated Dark Sky Parks.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -10524,6 +10912,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DglD-E2vKHa/">Save the ULTIMATE Southwest road trip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -10531,7 +10921,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bears Ears National Monument</h4>
 <h5>Petroglyphs</h5>
 <ul>
-<li><b>137. <a href="https://www.google.com/maps/search/?api=1&query=Newspaper Rock, Bears Ears National Monument, Monticello, Utah">Newspaper Rock</a></b> — Bears Ears National Monument, Monticello
+<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Newspaper Rock, Bears Ears National Monument, Monticello, Utah">Newspaper Rock</a></b> — Bears Ears National Monument, Monticello
 <ul>
 <li><b>Best for:</b> Petroglyphs / One of the largest petroglyph panels in the US — &#x27;I just CAN&#x27;T get over these petroglyphs!&#x27; Christian films the Newspaper Rock panel — a desert-varnish Wingate sandstone face in Indian Creek Canyon (Bears Ears) covered with 650+ carvings: human figures, deer, bighorn sheep, birds, footprints, handprints and spirals, etched over roughly 2,000 years by Archaic, Basketmaker, Fremont and Pueblo peoples. It&#x27;s a short walk from the paved pullout on UT-211; you view the panel from behind a railing. &#x27;History is so fascinating to me — I just want to learn more and more.&#x27;</li>
 <li>Coordinates: Wikipedia (Newspaper Rock State Historic Monument); visitutah&#x27;s published GPS (37.988325, -109.518501) agrees. The reel&#x27;s tagged location points at Bears Ears National Monument generally; the panel itself is the state historic monument on UT-211, 28 mi NW of Monticello.</li>
@@ -10546,7 +10936,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bentonite Hills (Cow Dung Road, near the Mars Desert Research Station)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>138. <a href="https://www.google.com/maps/search/?api=1&query=Bentonite+Hills+UT">Bentonite Hills</a></b> — Bentonite Hills (Cow Dung Road, near the Mars Desert Research Station), Hanksville
+<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Bentonite+Hills+UT">Bentonite Hills</a></b> — Bentonite Hills (Cow Dung Road, near the Mars Desert Research Station), Hanksville
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #4 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: rainbow-colored hills that look like Mars, in the badlands west of Hanksville.</li>
 <li>Two Bentonite Hills areas exist: the official ones inside Capitol Reef (Cathedral Valley) and the photographed BLM hills on Cow Dung Road near the Mars Desert Research Station outside Hanksville. Both source reels point to the Hanksville/MDRS hills (the &#x27;none in a national park&#x27; list rules out the park site), so the pin uses the Cow Dung Road coordinates given by several independent guides (~38.4123, -110.7859).</li>
@@ -10570,7 +10960,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bonneville Salt Flats</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>139. <a href="https://www.google.com/maps/search/?api=1&query=Bonneville+Salt+Flats+UT">Bonneville Salt Flats</a></b> — Bonneville Salt Flats, Wendover
+<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=Bonneville+Salt+Flats+UT">Bonneville Salt Flats</a></b> — Bonneville Salt Flats, Wendover
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #8 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: endless white salt stretching to the horizon.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -10585,7 +10975,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Bryce Canyon National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>140. <a href="https://www.google.com/maps/search/?api=1&query=Fairyland+Loop+Bryce+Canyon+National+Park+UT">Fairyland Loop</a></b> — Bryce Canyon National Park, Bryce
+<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=Fairyland+Loop+Bryce+Canyon+National+Park+UT">Fairyland Loop</a></b> — Bryce Canyon National Park, Bryce
 <ul>
 <li><b>Best for:</b> Hike — Ranked #4 unique hike, featuring orange-red hoodoos, snow on the trail and views through natural rock windows.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/fairyland-loop-trail">Trail page</a></li>
@@ -10600,7 +10990,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>141. <a href="https://www.google.com/maps/search/?api=1&query=Mossy+Cave+Bryce+Canyon+National+Park+UT">Mossy Cave</a></b> — Bryce Canyon National Park, Tropic
+<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Mossy+Cave+Bryce+Canyon+National+Park+UT">Mossy Cave</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Hike / Short walk to a grotto and waterfall on the park&#x27;s east side — Rated 5/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: Mossy Cave is the short, family-friendly walk off UT-12 to a mossy grotto and the Water Canyon waterfall — the lowest-rated of their Utah picks, but the easiest stop in Bryce.</li>
 <li>Pin is the OSM Mossy Cave trailhead point off UT-12.</li>
@@ -10624,7 +11014,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>142. <a href="https://www.google.com/maps/search/?api=1&query=Navajo+Loop+and+Queens+Garden+Trail+Bryce+Canyon+National+Park+UT">Navajo Loop and Queen&#x27;s Garden Trail</a></b> — Bryce Canyon National Park, Tropic
+<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=Navajo+Loop+and+Queens+Garden+Trail+Bryce+Canyon+National+Park+UT">Navajo Loop and Queen&#x27;s Garden Trail</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Hike / The classic Bryce amphitheater loop through Wall Street and the Queen&#x27;s Garden — Rated a perfect 10/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes — the best hike in Bryce Canyon. Their photography post pairs it with sunrise at Inspiration Point: watch the hoodoos glow, then hike the loop immediately after.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/navajo-loop-and-queens-garden-trail">Trail page</a></li>
@@ -10671,7 +11061,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>143. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo+Loop+Bryce+Canyon+National+Park+UT">Peekaboo Loop</a></b> — Bryce Canyon National Park, Tropic
+<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo+Loop+Bryce+Canyon+National+Park+UT">Peekaboo Loop</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Hiking / Bryce&#x27;s hoodoo backcountry loop — On Kelley &amp; Carl&#x27;s otherworldly-parks list for Bryce Canyon: the Peekaboo Loop, a 5.5-mile roller-coaster through the densest hoodoo country in the park — the Wall of Windows and the Three Wise Men — from Bryce Point.</li>
 <li>Coordinates are the Visit Utah Bryce Point trailhead GPS.</li>
@@ -10686,7 +11076,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>144. <a href="https://www.google.com/maps/search/?api=1&query=Natural Bridge, Bryce Canyon National Park, Tropic, Utah">Natural Bridge</a></b> — Bryce Canyon National Park, Tropic
+<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Natural Bridge, Bryce Canyon National Park, Tropic, Utah">Natural Bridge</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Overlook / Natural arch viewpoint on the scenic drive — A scenic-drive stop in their perfect Bryce Canyon day: the viewpoint over the park&#x27;s great natural arch, framed in pink Claron limestone.</li>
 <li>Coordinates: USGS GNIS arch point.</li>
@@ -10699,7 +11089,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>145. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Point, Bryce Canyon National Park, Tropic, Utah">Rainbow Point</a></b> — Bryce Canyon National Park, Tropic
+<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Point, Bryce Canyon National Park, Tropic, Utah">Rainbow Point</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Overlook / Highest viewpoint in Bryce Canyon (9,115 ft) — The turnaround of their perfect Bryce Canyon day: at 9,115 feet the highest viewpoint in the park, at the end of the 18-mile scenic drive, with views across the Grand Staircase.</li>
 <li>Coordinates: published parking-lot GPS for Rainbow Point.</li>
@@ -10715,7 +11105,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunrise</h5>
 <ul>
-<li><b>146. <a href="https://www.google.com/maps/search/?api=1&query=Sunrise+Point+Bryce+Canyon+National+Park+UT">Sunrise Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
+<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Sunrise+Point+Bryce+Canyon+National+Park+UT">Sunrise Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
 <ul>
 <li><b>Best for:</b> Sunrise — Ranked #1 for sunrise in the reel, its top pick. Snow-dusted hoodoos bathed in intense golden-orange morning light.</li>
 <li>Rim overlook at the north end of the Bryce Amphitheater, start of the Queens Garden Trail.</li>
@@ -10732,13 +11122,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DCplCoyR-BN/">Sunrise Point is stunning at sunset — a Bryce insider tip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DCjmmtAROpS/">Your ultimate guide to Bryce Canyon — the one-day itinerary</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DfnIZ_bphgX/">The ULTIMATE Southwest road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Sunset</h5>
 <ul>
-<li><b>147. <a href="https://www.google.com/maps/search/?api=1&query=Sunset Point, Bryce Canyon National Park, Bryce Canyon City, Utah">Sunset Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
+<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=Sunset Point, Bryce Canyon National Park, Bryce Canyon City, Utah">Sunset Point</a></b> — Bryce Canyon National Park, Bryce Canyon City
 <ul>
 <li><b>Best for:</b> Sunset / Rim viewpoint and Navajo Loop trailhead — Named in their ultimate Southwest road trip: Bryce&#x27;s sunset-facing rim viewpoint, and the trailhead for the Navajo Loop down into the amphitheater.</li>
 <li>Coordinates: published Bryce Canyon guide GPS for the viewpoint.</li>
@@ -10755,7 +11146,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Top national park</h5>
 <ul>
-<li><b>148. <a href="https://www.google.com/maps/search/?api=1&query=Bryce+Canyon+National+Park+UT">Bryce Canyon National Park</a></b> — Bryce Canyon National Park, Tropic
+<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Bryce+Canyon+National+Park+UT">Bryce Canyon National Park</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Top national park — Ranked #19, featuring orange hoodoos at sunset and snow-dusted formations.</li>
 </ul>
@@ -10795,13 +11186,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DhGvSH3lhvx/">Add these perfect hikes to your bucket list</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>149. <a href="https://www.google.com/maps/search/?api=1&query=Inspiration+Point+Bryce+Canyon+National+Park+UT">Inspiration Point</a></b> — Bryce Canyon National Park, Tropic
+<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Inspiration+Point+Bryce+Canyon+National+Park+UT">Inspiration Point</a></b> — Bryce Canyon National Park, Tropic
 <ul>
 <li><b>Best for:</b> Viewpoint / Three-tier rim overlook over the Silent City hoodoos — First on Kelley &amp; Carl&#x27;s &#x27;high reward with little effort&#x27; overlooks list: &#x27;Probably our all time favorite national park sunrise ever. Seeing the glowing hoodoos here was pure magic!&#x27; Their photography post repeats the play: sunrise at Inspiration Point, then immediately hike the Navajo Loop.</li>
 <li>Pin is the OSM Inspiration Point parking/overlook point on the Bryce rim.</li>
@@ -10837,7 +11230,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Cannonville</h4>
 <h5>Stargazing stay</h5>
 <ul>
-<li><b>150. <a href="https://www.google.com/maps/search/?api=1&query=Clear Sky Resorts Bryce Canyon, Cannonville, Cannonville, Utah">Clear Sky Resorts Bryce Canyon</a></b> — Cannonville, Cannonville
+<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=Clear Sky Resorts Bryce Canyon, Cannonville, Cannonville, Utah">Clear Sky Resorts Bryce Canyon</a></b> — Cannonville, Cannonville
 <ul>
 <li><b>Best for:</b> Stargazing stay / Glass Sky Domes for watching the Milky Way from bed — Where Kasey &amp; Jason stayed for their Bryce Milky Way date night: a resort of glass Sky Domes in a private canyon on Scenic Byway 12, about 20 minutes from Bryce Canyon National Park — after the 3am shoot they kept watching the stars from bed.</li>
 <li>Coordinates: published resort listings agree on 37.563644, -112.034334 (855 UT-12, Cannonville, UT 84718).</li>
@@ -10852,7 +11245,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Canyonlands National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>151. <a href="https://www.google.com/maps/search/?api=1&query=Joint+Trail+Canyonlands+National+Park+UT">Joint Trail</a></b> — Canyonlands National Park, Needles District
+<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Joint+Trail+Canyonlands+National+Park+UT">Joint Trail</a></b> — Canyonlands National Park, Needles District
 <ul>
 <li><b>Best for:</b> Hike — Ranked #2 unique hike, with hikers squeezing through extremely narrow slot canyons between tall sandstone walls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/joint-trail">Trail page</a></li>
@@ -10863,10 +11256,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DdGt8sqhy8-/">Hiking — Joint Trail</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DfpQThCP9-8/">Top 5 National Park Road Trips</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>152. <a href="https://www.google.com/maps/search/?api=1&query=Mesa+Arch+Canyonlands+National+Park+UT">Mesa Arch</a></b> — Canyonlands National Park, Moab
+<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=Mesa+Arch+Canyonlands+National+Park+UT">Mesa Arch</a></b> — Canyonlands National Park, Moab
 <ul>
 <li><b>Best for:</b> Hike / Cliff-edge arch famous for sunrise glowing through its span — Rated 6/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: the short Mesa Arch trail in the Island in the Sky district — the arch frames the La Sal Mountains and glows orange from underneath at sunrise.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/mesa-arch">Trail page</a></li>
@@ -10891,7 +11285,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Solitude</h5>
 <ul>
-<li><b>153. <a href="https://www.google.com/maps/search/?api=1&query=Needles+District+Canyonlands+National+Park+UT">Needles District</a></b> — Canyonlands National Park, Needles District
+<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Needles+District+Canyonlands+National+Park+UT">Needles District</a></b> — Canyonlands National Park, Needles District
 <ul>
 <li><b>Best for:</b> Solitude — Ranked #2 for solitude, specifically the Needles District, praised for its red rock formations, narrow canyons and beautiful night skies.</li>
 </ul>
@@ -10904,7 +11298,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Underrated park</h5>
 <ul>
-<li><b>154. <a href="https://www.google.com/maps/search/?api=1&query=Canyonlands+National+Park+Canyonlands+National+Park+UT">Canyonlands National Park</a></b> — Canyonlands National Park, Moab
+<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Canyonlands+National+Park+Canyonlands+National+Park+UT">Canyonlands National Park</a></b> — Canyonlands National Park, Moab
 <ul>
 <li><b>Best for:</b> Underrated park — His #4 underrated park: vast red-rock desert vistas, layered canyons, and a person walking through narrow slot canyons.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point in the Needles district.</li>
@@ -10925,13 +11319,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DglD-E2vKHa/">Save the ULTIMATE Southwest road trip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>155. <a href="https://www.google.com/maps/search/?api=1&query=Grand+View+Point+Canyonlands+National+Park+UT">Grand View Point</a></b> — Canyonlands National Park, Moab
+<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Grand+View+Point+Canyonlands+National+Park+UT">Grand View Point</a></b> — Canyonlands National Park, Moab
 <ul>
 <li><b>Best for:</b> Viewpoint / The Island in the Sky&#x27;s grand finale — One of Kelley &amp; Carl&#x27;s best no-hike views in the Southwest: Grand View Point, the southern tip of Canyonlands&#x27; Island in the Sky mesa, where a short rim walk opens a panorama over the White Rim, Monument Basin and the Needles 2,000 feet below.</li>
 <li>Coordinates from the NPS Grand View Point Overlook place record.</li>
@@ -10951,7 +11347,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Canyonlands National Park (Island in the Sky)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>156. <a href="https://www.google.com/maps/search/?api=1&query=Green+River+Overlook+Canyonlands+National+Park+(Island+in+the+Sky)+UT">Green River Overlook</a></b> — Canyonlands National Park (Island in the Sky), Moab
+<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Green+River+Overlook+Canyonlands+National+Park+(Island+in+the+Sky)+UT">Green River Overlook</a></b> — Canyonlands National Park (Island in the Sky), Moab
 <ul>
 <li><b>Best for:</b> Viewpoint / The Green River winding through its goosenecks, from the Island in the Sky rim — A Canyonlands must-see on Kelley &amp; Carl&#x27;s ultimate Utah road trip: the Green River Overlook, where the Green River bends through white-rimmed goosenecks far below the Island in the Sky mesa — especially dramatic at sunset.</li>
 <li>Coordinates from the USGS GNIS record via TopoQuest.</li>
@@ -10968,9 +11364,23 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </li>
 </ul>
 <h4>Capitol Reef National Park</h4>
+<h5>Favorite shot</h5>
+<ul>
+<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Sunset Point, Capitol Reef National Park, Torrey, Utah">Sunset Point</a></b> — Capitol Reef National Park, Torrey
+<ul>
+<li><b>Best for:</b> Favorite shot / Capitol Reef — Amory&#x27;s favorite shot in Capitol Reef: Sunset Point, a 0.4-mile trail at the end of Panorama Point Road, best at sunset.</li>
+<li>Coordinates: parka.guide viewpoint record, Sunset Point, Capitol Reef (38.29696, -111.29427); NPS lists the 0.4 mi Sunset Point Trail.</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
 <h5>Hike</h5>
 <ul>
-<li><b>157. <a href="https://www.google.com/maps/search/?api=1&query=Cassidy+Arch+Capitol+Reef+National+Park+UT">Cassidy Arch</a></b> — Capitol Reef National Park, Fruita
+<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=Cassidy+Arch+Capitol+Reef+National+Park+UT">Cassidy Arch</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Hike — Ranked #1, a large natural red-rock arch spanning a deep canyon, shown with a lone figure standing on top of it.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/cassidy-arch-trail">Trail page</a></li>
@@ -11004,7 +11414,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>158. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Wash+Trail+Capitol+Reef+National+Park+UT">Grand Wash Trail</a></b> — Capitol Reef National Park, Fruita
+<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Wash+Trail+Capitol+Reef+National+Park+UT">Grand Wash Trail</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Hike / Canyon-floor walk through the Narrows of the Grand Wash — Rated 6/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: walk the flat canyon floor of the Grand Wash beneath towering Navajo sandstone — the AllTrails route linked here starts at this northeast (UT-24) trailhead; the wash also connects to the Cassidy Arch trailhead on the Scenic Drive side.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/grand-wash-trail-via-northeast-trailhead">Trail page</a></li>
@@ -11035,7 +11445,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>159. <a href="https://www.google.com/maps/search/?api=1&query=Hickman+Bridge+Trail+Capitol+Reef+National+Park+UT">Hickman Bridge Trail</a></b> — Capitol Reef National Park, Fruita
+<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Hickman+Bridge+Trail+Capitol+Reef+National+Park+UT">Hickman Bridge Trail</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Hike / Desert trail to a 133-foot natural bridge — Rated 7/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: the Hickman Bridge Trail climbs from the Fremont River to a huge natural bridge — Capitol Reef&#x27;s signature short hike.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/hickman-bridge-trail">Trail page</a></li>
@@ -11070,7 +11480,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>160. <a href="https://www.google.com/maps/search/?api=1&query=Panorama+Point+Capitol+Reef+National+Park+UT">Panorama Point</a></b> — Capitol Reef National Park, Fruita
+<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Panorama+Point+Capitol+Reef+National+Park+UT">Panorama Point</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Overlook / Waterpocket Fold viewpoint — A must-see on the Capitol Reef stop of Kelley &amp; Carl&#x27;s ultimate Southwest road trip — Panorama Point, the roadside overlook west of Fruita near the Goosenecks and Sunset Point.</li>
 </ul>
@@ -11085,7 +11495,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>161. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Valley+Capitol+Reef+National+Park+UT">Cathedral Valley</a></b> — Capitol Reef National Park, Fruita
+<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Cathedral+Valley+Capitol+Reef+National+Park+UT">Cathedral Valley</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Scenic drive / Remote backcountry loop of monoliths and bentonite hills (4WD) — Kelley &amp; Carl&#x27;s photography-magic pick for Capitol Reef: explore Cathedral Valley — a remote valley of towering monoliths (Temple of the Sun and Moon) reached by a high-clearance 4WD loop. River ford and rough roads; check conditions at the visitor center.</li>
 <li>Pin is the OSM Cathedral Valley locality point in Capitol Reef&#x27;s remote north district.</li>
@@ -11101,7 +11511,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Solitude</h5>
 <ul>
-<li><b>162. <a href="https://www.google.com/maps/search/?api=1&query=Capitol+Reef+National+Park+UT">Capitol Reef National Park</a></b> — Capitol Reef National Park, Fruita
+<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=Capitol+Reef+National+Park+UT">Capitol Reef National Park</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Solitude — Ranked #5 for solitude, with red rock and slot canyons and overlooks where he notes you might not see another person on longer trails.</li>
 </ul>
@@ -11125,13 +11535,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DglD-E2vKHa/">Save the ULTIMATE Southwest road trip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>163. <a href="https://www.google.com/maps/search/?api=1&query=Temple+of+the+Sun+and+Moon+Capitol+Reef+National+Park+UT">Temple of the Sun and Moon</a></b> — Capitol Reef National Park, Fruita
+<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=Temple+of+the+Sun+and+Moon+Capitol+Reef+National+Park+UT">Temple of the Sun and Moon</a></b> — Capitol Reef National Park, Fruita
 <ul>
 <li><b>Best for:</b> Viewpoint / Cathedral Valley&#x27;s twin monoliths — One of Kelley &amp; Carl&#x27;s favorite Capitol Reef spots: the Temples of the Sun and Moon, two freestanding Entrada sandstone monoliths rising from the Cathedral Valley floor — best at sunrise, reached by the Cathedral Valley loop drive.</li>
 <li>Coordinates are the Wikipedia point for the Temple of the Sun summit; the Temple of the Moon stands just south of it.</li>
@@ -11152,7 +11564,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dead Horse Point State Park</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>164. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
+<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #9 on @_wanderedsouls&#x27; Southwest winter road-trip route — shown overlooking vast canyons at twilight, next door to Canyonlands.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11178,7 +11590,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>State Park</h5>
 <ul>
-<li><b>165. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+Moab+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
+<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Dead+Horse+Point+State+Park+Moab+UT">Dead Horse Point State Park</a></b> — Dead Horse Point State Park, Moab
 <ul>
 <li><b>Best for:</b> State Park / 2,000-ft Colorado River overlook — Dead Horse Point State Park — a 2,000-ft Colorado River overlook from a 5,900-ft mesa, with a gooseneck view and Canyonlands National Park beyond.</li>
 <li>5,362 acres on a 5,900-ft mesa; overlook of the Colorado River gooseneck and Canyonlands National Park. East Rim (2 mi) + West Rim (3.5 mi) trails, ~7 mi of rim trails. $20/vehicle entry (national park passes not accepted). Kayenta + Wingate campgrounds. About 32 mi from Moab via US-191 + UT-313.</li>
@@ -11193,7 +11605,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dry Fork Slot Canyons (Grand Staircase-Escalante)</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>166. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo Gulch, Escalante, Utah">Peekaboo Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
+<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Peekaboo Gulch, Escalante, Utah">Peekaboo Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
 <ul>
 <li><b>Best for:</b> Hike / Slot canyon scramble — 15-ft slickrock climb — The first half of the Peekaboo + Spooky loop: a beautiful, playful slot canyon entered by a 15-foot scramble up slickrock with limited footholds — not beginner-friendly, and they turned back without a rope. Best done up Peekaboo first, then down Spooky. Download an offline map; never enter in rain — flash floods are a serious danger.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/peek-a-boo-and-spooky-slot-canyons">Trail page</a></li>
@@ -11208,7 +11620,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Slot canyon</h5>
 <ul>
-<li><b>167. <a href="https://www.google.com/maps/search/?api=1&query=Spooky+Gulch+Escalante+UT">Spooky Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
+<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Spooky+Gulch+Escalante+UT">Spooky Gulch</a></b> — Dry Fork Slot Canyons (Grand Staircase-Escalante), Escalante
 <ul>
 <li><b>Best for:</b> Slot canyon — Jackie&#x27;s verdict: &#x27;TOTALLY worth it.&#x27; Spooky Gulch is the ultra-narrow Dry Fork slot canyon — the trailhead even has a metal frame you must fit through to enter. Inside: twisty sandstone walls, fun downclimbs, a sketchy up-climb to a section she calls &#x27;INTO THE ARCHES&#x27;, and squeezes so tight she had to take her backpack off and turn sideways.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/peek-a-boo-and-spooky-slot-canyons">Trail page</a></li>
@@ -11225,7 +11637,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Factory Butte (Hanksville)</h4>
 <h5>Stargazing</h5>
 <ul>
-<li><b>168. <a href="https://www.google.com/maps/search/?api=1&query=Factory+Butte+UT">Factory Butte</a></b> — Factory Butte (Hanksville), Hanksville
+<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Factory+Butte+UT">Factory Butte</a></b> — Factory Butte (Hanksville), Hanksville
 <ul>
 <li><b>Best for:</b> Stargazing — One of the 5 bonus destinations in Adventure Family Vlog&#x27;s dark-sky carousel &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — an extra dark-sky pick beyond its ranked top 10, for stargazing and Milky Way photography.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -11250,7 +11662,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Factory Butte / Skyline Rim</h4>
 <h5>Overlook</h5>
 <ul>
-<li><b>169. <a href="https://www.google.com/maps/search/?api=1&query=Moonscape+Overlook+Factory+Butte+/+Skyline+Rim+UT">Moonscape Overlook</a></b> — Factory Butte / Skyline Rim, Hanksville
+<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=Moonscape+Overlook+Factory+Butte+/+Skyline+Rim+UT">Moonscape Overlook</a></b> — Factory Butte / Skyline Rim, Hanksville
 <ul>
 <li><b>Best for:</b> Overlook / Lunar badlands viewpoint (dirt road, high clearance) — A must-see on the Hanksville stop of Kelley &amp; Carl&#x27;s ultimate Southwest road trip — the Moonscape Overlook (also called Skyline View), a cliff-edge view over the gray Blue Valley badlands by Factory Butte. The stop needs dirt-road driving; they flag high-clearance 4WD for the Hanksville area.</li>
 <li>GPS coordinates as published in Moonscape Overlook visitor guides (38.4522, -110.8381); OpenStreetMap has no feature for it.</li>
@@ -11276,7 +11688,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Forrest Gump Point (US-163)</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>170. <a href="https://www.google.com/maps/search/?api=1&query=Forrest+Gump+Point+UT">Forrest Gump Point</a></b> — Forrest Gump Point (US-163), Mexican Hat
+<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Forrest+Gump+Point+UT">Forrest Gump Point</a></b> — Forrest Gump Point (US-163), Mexican Hat
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #10 on @_wanderedsouls&#x27; Southwest winter road-trip route — the iconic long, straight highway shot toward the Monument Valley buttes, made famous by Forrest Gump.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11295,7 +11707,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Goblin Valley State Park</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>171. <a href="https://www.google.com/maps/search/?api=1&query=Goblin+Valley+State+Park+UT">Goblin Valley State Park</a></b> — Goblin Valley State Park, Green River
+<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Goblin+Valley+State+Park+UT">Goblin Valley State Park</a></b> — Goblin Valley State Park, Green River
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #6 on @_wanderedsouls&#x27; Southwest winter road-trip route (Nevada → Utah → Arizona, 13 stops) — a valley of hoodoo &#x27;goblins&#x27; between Hanksville and Arches.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11311,7 +11723,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Grand Staircase-Escalante National Monument</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>172. <a href="https://www.google.com/maps/search/?api=1&query=Cosmic Ashtray, Grand Staircase-Escalante National Monument, Utah">Cosmic Ashtray</a></b> — Grand Staircase-Escalante National Monument, Escalante
+<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Cosmic Ashtray, Grand Staircase-Escalante National Monument, Utah">Cosmic Ashtray</a></b> — Grand Staircase-Escalante National Monument, Escalante
 <ul>
 <li><b>Best for:</b> Hike / Giant natural sandstone amphitheater with orange sand — A hidden hiking destination in Grand Staircase-Escalante: a natural sandstone amphitheater over 100 feet across, filled with bright orange sand and a huge central boulder, showcasing some of the oldest rock on earth — far bigger in person than it looks in photos. Two unmarked cross-country routes reach it: the south trail (~4 mi round trip, high-clearance 4x4 to the trailhead) or the north trail (~9 mi round trip). No trail markers and no cell service, so download a map first and check road conditions at the Escalante Interagency Visitors Center.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/cosmic-ashtray-trail-2">Trail page</a></li>
@@ -11326,7 +11738,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>173. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Staircase-Escalante+National+Monument+UT">Grand Staircase-Escalante National Monument</a></b> — Grand Staircase-Escalante National Monument, Escalante
+<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Staircase-Escalante+National+Monument+UT">Grand Staircase-Escalante National Monument</a></b> — Grand Staircase-Escalante National Monument, Escalante
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #1 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: endless slot canyons, waterfalls and otherworldly landscapes across a vast monument.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11342,7 +11754,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Great Salt Lake (North Arm)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>174. <a href="https://www.google.com/maps/search/?api=1&query=Spiral+Jetty+UT">Great Salt Lake — Pink Water</a></b> — Great Salt Lake (North Arm), Corinne
+<li><b>176. <a href="https://www.google.com/maps/search/?api=1&query=Spiral+Jetty+UT">Great Salt Lake — Pink Water</a></b> — Great Salt Lake (North Arm), Corinne
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #6 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: the surreal pink-hued salt water of the lake&#x27;s north arm — you have to see it to believe it. Pin at the Spiral Jetty, the classic pink-water viewpoint.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11357,7 +11769,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Hanksville</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>175. <a href="https://www.google.com/maps/search/?api=1&query=Hanksville+UT">Hanksville</a></b> — Hanksville, Hanksville
+<li><b>177. <a href="https://www.google.com/maps/search/?api=1&query=Hanksville+UT">Hanksville</a></b> — Hanksville, Hanksville
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #5 on @_wanderedsouls&#x27; Southwest winter road-trip route — the barren, otherworldly desert country around Hanksville is a stop in its own right between Capitol Reef and Goblin Valley.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11377,7 +11789,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Hell Hole Canyon</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>176. <a href="https://www.google.com/maps/search/?api=1&query=Kayenta+Falls+Ivins+UT">Kayenta Falls</a></b> — Hell Hole Canyon, Ivins
+<li><b>178. <a href="https://www.google.com/maps/search/?api=1&query=Kayenta+Falls+Ivins+UT">Kayenta Falls</a></b> — Hell Hole Canyon, Ivins
 <ul>
 <li><b>Best for:</b> Waterfall — One of Southern Utah&#x27;s rarest sights, per Mikey Loveridge: the 1,000-foot red-rock cliffs of Hell Hole Canyon near Ivins run bone dry most days, but after heavy rain three ephemeral waterfalls — Kayenta Falls — pour straight down the cliff faces in a vertical flash flood. He photographed the canyon completely dry on Nov 1, 2026, and in full flow the next day after the rain kept coming.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/hellhole-trail">Trail page</a></li>
@@ -11393,7 +11805,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Highway 128 — Colorado River Scenic Byway</h4>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>177. <a href="https://www.google.com/maps/search/?api=1&query=Highway+128+Moab+UT">Highway 128 (Upper Colorado River Scenic Byway)</a></b> — Highway 128 — Colorado River Scenic Byway, Moab
+<li><b>179. <a href="https://www.google.com/maps/search/?api=1&query=Highway+128+Moab+UT">Highway 128 (Upper Colorado River Scenic Byway)</a></b> — Highway 128 — Colorado River Scenic Byway, Moab
 <ul>
 <li><b>Best for:</b> Scenic drive — Nate&#x27;s bucket-list drive: Utah&#x27;s Highway 128, the Upper Colorado River Scenic Byway out of Moab — the road runs right along the Colorado River between towering orange cliffs. His timing tip from the caption: start about an hour and a half before official sunset.</li>
 <li>Pin sits at Fisher Towers, the best-known landmark along the SR-128 corridor (OpenStreetMap).</li>
@@ -11408,7 +11820,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Kanab Sand Caves</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>178. <a href="https://www.google.com/maps/search/?api=1&query=Kanab+Sand+Caves+UT">Kanab Sand Caves (Moqui Caverns)</a></b> — Kanab Sand Caves, Kanab
+<li><b>180. <a href="https://www.google.com/maps/search/?api=1&query=Kanab+Sand+Caves+UT">Kanab Sand Caves (Moqui Caverns)</a></b> — Kanab Sand Caves, Kanab
 <ul>
 <li><b>Best for:</b> Hike — Giselle&#x27;s Zion alternative #1: caves carved into Navajo sandstone in the 1970s to harvest sand for glassmaking — now a free, photogenic scramble right off Highway 89, about 1.2 miles round trip with parking by the highway. Her caution: the scramble up can get a little scary; don&#x27;t be afraid to turn back.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/sand-caves--2">Trail page</a></li>
@@ -11424,7 +11836,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Kanarra Falls (Kanarra Creek Canyon)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>179. <a href="https://www.google.com/maps/search/?api=1&query=Kanarra+Falls+UT">Kanarra Falls</a></b> — Kanarra Falls (Kanarra Creek Canyon), Kanarraville
+<li><b>181. <a href="https://www.google.com/maps/search/?api=1&query=Kanarra+Falls+UT">Kanarra Falls</a></b> — Kanarra Falls (Kanarra Creek Canyon), Kanarraville
 <ul>
 <li><b>Best for:</b> Waterfall — Giselle&#x27;s Zion alternative #4 — her favorite of the five: a permitted slot-canyon waterfall hike, about 3.8 miles out and back with creek crossings the whole way and a ladder climb in the canyon. Permits sell out 1–2 weeks ahead in summer, so book early — and rent the waders unless you want numb feet for an hour afterwards.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/kanarra-falls">Trail page</a></li>
@@ -11440,7 +11852,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Long Dong Silver (Hanksville)</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>180. <a href="https://www.google.com/maps/search/?api=1&query=Long+Dong+Silver+UT">Long Dong Silver</a></b> — Long Dong Silver (Hanksville), Hanksville
+<li><b>182. <a href="https://www.google.com/maps/search/?api=1&query=Long+Dong+Silver+UT">Long Dong Silver</a></b> — Long Dong Silver (Hanksville), Hanksville
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #2 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: a bizarre rock spire that looks like another planet, rising from the desert near Hanksville.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11456,7 +11868,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Manti-La Sal National Forest</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>181. <a href="https://www.google.com/maps/search/?api=1&query=Maple+Canyon+Loop+Trail+Utah">Maple Canyon Loop Trail</a></b> — Manti-La Sal National Forest, Moroni
+<li><b>183. <a href="https://www.google.com/maps/search/?api=1&query=Maple+Canyon+Loop+Trail+Utah">Maple Canyon Loop Trail</a></b> — Manti-La Sal National Forest, Moroni
 <ul>
 <li><b>Best for:</b> Hike / Fall colors · Conglomerate cliffs, arch, ladder and cave — A hiker&#x27;s playground in Central Utah — a 2.9-mile loop through towering cobble-conglomerate cliffs with rock pinnacles, a massive cave, a natural arch, a wooden ladder and stairs, and views upon views, best in fall when the maples turn.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/maple-canyon-loop-trail--3">Trail page</a></li>
@@ -11472,7 +11884,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Marlboro Point</h4>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>182. <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Point+Moab+UT">Marlboro Point</a></b> — Marlboro Point, Moab
+<li><b>184. <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Point+Moab+UT">Marlboro Point</a></b> — Marlboro Point, Moab
 <ul>
 <li><b>Best for:</b> Viewpoint — Ranked #9 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: a hidden desert overlook with incredible canyon views, out in the Moab backcountry between Canyonlands and Dead Horse Point.</li>
 <li>Coordinates from the Marlboro Point place record (Grand County, UT); reached by dirt roads off UT-313, high-clearance 4x4 for the last stretch.</li>
@@ -11487,7 +11899,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Moab</h4>
 <h5>Town</h5>
 <ul>
-<li><b>183. <a href="https://www.google.com/maps/search/?api=1&query=Moab, Moab, Moab, Utah">Moab</a></b> — Moab, Moab
+<li><b>185. <a href="https://www.google.com/maps/search/?api=1&query=Moab, Moab, Moab, Utah">Moab</a></b> — Moab, Moab
 <ul>
 <li><b>Best for:</b> Town / Arches and Canyonlands gateway — Stop 5 on Kelley &amp; Carl&#x27;s ultimate Southwest road trip: Moab, the gateway town for Arches and Canyonlands National Parks plus Dead Horse Point State Park.</li>
 <li>Coordinates: Wikipedia, Moab, Utah (38.5725, -109.54972).</li>
@@ -11502,7 +11914,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Monument Valley Navajo Tribal Park</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>184. <a href="https://www.google.com/maps/search/?api=1&query=Monument+Valley+Navajo+Tribal+Park+UT">Monument Valley</a></b> — Monument Valley Navajo Tribal Park, Oljato-Monument Valley
+<li><b>186. <a href="https://www.google.com/maps/search/?api=1&query=Monument+Valley+Navajo+Tribal+Park+UT">Monument Valley</a></b> — Monument Valley Navajo Tribal Park, Oljato-Monument Valley
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop #11 on @_wanderedsouls&#x27; Southwest winter road-trip route — the classic buttes, filmed from the road through the valley.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -11523,7 +11935,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Natural Bridges National Monument</h4>
 <h5>Stargazing</h5>
 <ul>
-<li><b>185. <a href="https://www.google.com/maps/search/?api=1&query=Natural+Bridges+National+Monument+UT">Natural Bridges National Monument</a></b> — Natural Bridges National Monument, Blanding
+<li><b>187. <a href="https://www.google.com/maps/search/?api=1&query=Natural+Bridges+National+Monument+UT">Natural Bridges National Monument</a></b> — Natural Bridges National Monument, Blanding
 <ul>
 <li><b>Best for:</b> Stargazing — Ranked #7 in Adventure Family Vlog&#x27;s &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — picked as one of America&#x27;s most incredible dark-sky destinations for stargazing and Milky Way photography.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -11539,7 +11951,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Potash Road (SR-279, Moab)</h4>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>186. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Road+Moab+UT">Potash Road</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>188. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Road+Moab+UT">Potash Road</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Scenic drive — Ranked #5 in Adventure Family Vlog&#x27;s &#x27;9 Places in Utah That Look Unreal — and none are in a national park&#x27;: a jaw-dropping scenic drive along the Colorado River near Moab.</li>
 <li>Pin marks the Potash Road dinosaur tracks &amp; petroglyphs stop on SR-279 (a documented roadside stop on the drive); coordinates from the place record for that stop. The road itself runs ~17 miles along the Colorado River from US-191.</li>
@@ -11555,7 +11967,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Red Hollow Slot Canyon</h4>
 <h5>Slot canyon</h5>
 <ul>
-<li><b>187. <a href="https://www.google.com/maps/search/?api=1&query=Red+Hollow+Slot+Canyon+Orderville+UT">Red Slot Canyon (Red Hollow)</a></b> — Red Hollow Slot Canyon, Orderville
+<li><b>189. <a href="https://www.google.com/maps/search/?api=1&query=Red+Hollow+Slot+Canyon+Orderville+UT">Red Slot Canyon (Red Hollow)</a></b> — Red Hollow Slot Canyon, Orderville
 <ul>
 <li><b>Best for:</b> Slot canyon — Giselle&#x27;s Zion alternative #2: a 1.2-mile round-trip slot canyon with glowing orange and pink walls. Park at the water facility at the end of Red Hollow Drive — and note the sandy road is popular with off-roaders, so it can be soft going.</li>
 <li>The reel calls it &#x27;Red Slot Canyon in Kanab&#x27; but its own access detail — park at the water facility at the end of Red Hollow Drive — identifies it as Red Hollow Slot Canyon near Orderville. Pin is the trailhead by the water tank; coordinates from two independent trail guides (37.2709, -112.6273), not OpenStreetMap.</li>
@@ -11570,7 +11982,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Toquerville Falls (La Verkin Creek)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>188. <a href="https://www.google.com/maps/search/?api=1&query=Toquerville+Falls+UT">Toquerville Falls</a></b> — Toquerville Falls (La Verkin Creek), Toquerville
+<li><b>190. <a href="https://www.google.com/maps/search/?api=1&query=Toquerville+Falls+UT">Toquerville Falls</a></b> — Toquerville Falls (La Verkin Creek), Toquerville
 <ul>
 <li><b>Best for:</b> Waterfall — Giselle&#x27;s Zion alternative #3: no hiking required if you have a 4x4 (don&#x27;t attempt it in a normal car) — a 5.3-mile dirt road, about 45 minutes, to falls that pour over two pour-offs on La Verkin Creek: a cascade section and a clean 20-foot drop into a pool. Free BLM land, and the swimming is incredible in summer.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/toquerville-falls">Trail page</a></li>
@@ -11586,7 +11998,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Utah Highway 261</h4>
 <h5>Scenic drive · Cliffside switchbacks, desert views</h5>
 <ul>
-<li><b>189. <a href="https://www.google.com/maps/search/?api=1&query=Moki+Dugway+Utah+Highway+261">Moki Dugway</a></b> — Utah Highway 261, Mexican Hat
+<li><b>191. <a href="https://www.google.com/maps/search/?api=1&query=Moki+Dugway+Utah+Highway+261">Moki Dugway</a></b> — Utah Highway 261, Mexican Hat
 <ul>
 <li><b>Best for:</b> Scenic drive · Cliffside switchbacks, desert views — One of Utah&#x27;s most terrifying yet breathtaking roads — 3 miles of steep, unpaved switchbacks carved into the cliff face of Cedar Mesa, climbing ~1,200 feet at grades up to 11%, with dramatic drop-offs, limited guardrails, and incredible views of Valley of the Gods and Monument Valley. Free to drive.</li>
 <li>A 3-mile unpaved stretch of Utah Highway 261 in San Juan County, southeastern Utah, climbing the cliff face of Cedar Mesa in tight switchbacks at up to 11% grade, with ~1,200 ft of elevation change. Built in the 1950s by miners to haul uranium ore; now part of the Trail of the Ancients scenic byway, connecting US-163 (near Mexican Hat, ~24 mi south) with UT-95 at the top of Cedar Mesa. Not recommended for large RVs or vehicles towing trailers; drive slowly, check road conditions before visiting, and avoid it in severe weather. From the road there are sweeping views of Valley of the Gods below and Monument Valley in the distance; Muley Point overlook is a left turn at the top of the Dugway, about 5 miles on. Also spelled Mokee / Moqui Dugway. Coordinate is the published aroundus.com point for the switchback road (37.2755, -109.94004); USGS GNIS via TopoQuest lists the Moki Dugway locale at 37.27444, -109.93998, within ~10 m.</li>
@@ -11601,7 +12013,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Water Canyon (Hildale)</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>190. <a href="https://www.google.com/maps/search/?api=1&query=Water+Canyon+Hildale+UT">Water Canyon</a></b> — Water Canyon (Hildale), Hildale
+<li><b>192. <a href="https://www.google.com/maps/search/?api=1&query=Water+Canyon+Hildale+UT">Water Canyon</a></b> — Water Canyon (Hildale), Hildale
 <ul>
 <li><b>Best for:</b> Hike — Giselle&#x27;s Zion alternative #5: a 4.25-mile out-and-back hike (about 500 ft of gain) that ends up looking like a mini version of Zion&#x27;s Subway — and a pretty easy one. This is the one she says legit looks like the Subway.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/water-canyon-amp-squirrel-creek-loop">Trail page</a></li>
@@ -11617,7 +12029,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Zion National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>191. <a href="https://www.google.com/maps/search/?api=1&query=Angels+Landing+Zion+National+Park+UT">Angels Landing</a></b> — Zion National Park, Springdale
+<li><b>193. <a href="https://www.google.com/maps/search/?api=1&query=Angels+Landing+Zion+National+Park+UT">Angels Landing</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Hike — Caption names Angels Landing in Zion National Park (caption spells it &#x27;Angel&#x27;s Landing&#x27;). No media narrative was stored for this post, so this is based on the caption and tagged location only.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/angels-landing-trail">Trail page</a></li>
@@ -11671,7 +12083,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>192. <a href="https://www.google.com/maps/search/?api=1&query=Parus+Trail+Zion+National+Park+UT">Pa&#x27;rus Trail</a></b> — Zion National Park, Springdale
+<li><b>194. <a href="https://www.google.com/maps/search/?api=1&query=Parus+Trail+Zion+National+Park+UT">Pa&#x27;rus Trail</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Hike / Paved, dog-friendly riverside walk along the Virgin River — Rated 5/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes — Zion&#x27;s easy paved trail from the visitor center up the Virgin River to Canyon Junction. Low score, but it&#x27;s the park&#x27;s only dog-friendly trail and fully accessible.</li>
 <li>Pin is the NPS place-record point for the Pa&#x27;rus Trail at its south (visitor center / South Campground) end.</li>
@@ -11684,7 +12096,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>193. <a href="https://www.google.com/maps/search/?api=1&query=Scout+Lookout+Zion+National+Park+UT">Scout Lookout</a></b> — Zion National Park, Springdale
+<li><b>195. <a href="https://www.google.com/maps/search/?api=1&query=Scout+Lookout+Zion+National+Park+UT">Scout Lookout</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Hike / West Rim Trail viewpoint — the Angels Landing approach without the chains — Rated 7/10 in Kelley &amp; Carl&#x27;s honest ratings for Utah national park hikes: Scout Lookout is the West Rim Trail&#x27;s big viewpoint at the top of Walter&#x27;s Wiggles — as far as you can go toward Angels Landing without the permit-only chains section.</li>
 <li>Pin is the OSM Scout Lookout viewpoint point on the West Rim Trail.</li>
@@ -11699,7 +12111,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>194. <a href="https://www.google.com/maps/search/?api=1&query=Subway+Trail+Zion+National+Park+UT">Subway Trail</a></b> — Zion National Park, Zion National Park
+<li><b>196. <a href="https://www.google.com/maps/search/?api=1&query=Subway+Trail+Zion+National+Park+UT">Subway Trail</a></b> — Zion National Park, Zion National Park
 <ul>
 <li><b>Best for:</b> Hike — His #4 hike: the Subway Trail in Zion National Park, described as requiring a permit and featuring a unique cave-like canyon with waterfalls and stream crossings.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/the-subway-trail">Trail page</a></li>
@@ -11710,10 +12122,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Ddpitf0BMb-/">Top 5 National Park Hikes</a> by @amorywild (#4 in that reel)</li>
 <li><a href="https://www.instagram.com/reel/DfpQThCP9-8/">Top 5 National Park Road Trips</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>195. <a href="https://www.google.com/maps/search/?api=1&query=The+Narrows+Zion+National+Park+UT">The Narrows</a></b> — Zion National Park, Zion Canyon
+<li><b>197. <a href="https://www.google.com/maps/search/?api=1&query=The+Narrows+Zion+National+Park+UT">The Narrows</a></b> — Zion National Park, Zion Canyon
 <ul>
 <li><b>Best for:</b> Hike — Ranked #4, a 10.5-mile round trip wading the Virgin River in cold water. He went in June during snowmelt and used a dry bib wetsuit.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/utah/zion-narrows-trail-to-imlay-temple-and-big-spring">Trail page</a></li>
@@ -11747,7 +12160,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>196. <a href="https://www.google.com/maps/search/?api=1&query=Zion-Mount+Carmel+Highway+Zion+National+Park+UT">Zion-Mount Carmel Highway</a></b> — Zion National Park, Springdale
+<li><b>198. <a href="https://www.google.com/maps/search/?api=1&query=Zion-Mount+Carmel+Highway+Zion+National+Park+UT">Zion-Mount Carmel Highway</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Scenic drive / Historic highway and mile-long tunnel — Kelley &amp; Carl&#x27;s Zion stop on the ultimate Southwest road trip includes driving the Zion-Mount Carmel Highway — the switchbacks and 1.1-mile tunnel through the park&#x27;s east side.</li>
 <li>Pin is at the Zion-Mount Carmel Tunnel.</li>
@@ -11759,7 +12172,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>197. <a href="https://www.google.com/maps/search/?api=1&query=Zion–Mount Carmel Tunnel, Zion National Park, Springdale, Utah">Zion–Mount Carmel Tunnel</a></b> — Zion National Park, Springdale
+<li><b>199. <a href="https://www.google.com/maps/search/?api=1&query=Zion–Mount Carmel Tunnel, Zion National Park, Springdale, Utah">Zion–Mount Carmel Tunnel</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Scenic drive / 1.1-mile 1930 tunnel on the Zion–Mount Carmel Highway — Their &#x27;11/10 national park entrance&#x27;: entering Zion through the less-crowded East Entrance, the drive through the 1.1-mile 1930 tunnel bursts out into the red cliffs of Zion Canyon. Also featured in part 1 of their bucket-list USA roads series.</li>
 <li>Coordinates: National Parks Atlas (tunnel point).</li>
@@ -11777,7 +12190,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunrise</h5>
 <ul>
-<li><b>198. <a href="https://www.google.com/maps/search/?api=1&query=Canyon+Overlook+Trail+Zion+National+Park+UT">Canyon Overlook</a></b> — Zion National Park, Springdale
+<li><b>200. <a href="https://www.google.com/maps/search/?api=1&query=Canyon+Overlook+Trail+Zion+National+Park+UT">Canyon Overlook</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Sunrise — Ranked #3 for sunrise in the reel. Massive red rock cliffs glow bright orange as the sun hits Zion Canyon.</li>
 <li>End of the 1-mile Canyon Overlook Trail, just east of the Zion-Mount Carmel Tunnel.</li>
@@ -11800,7 +12213,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Top national park</h5>
 <ul>
-<li><b>199. <a href="https://www.google.com/maps/search/?api=1&query=Zion+National+Park+Zion+National+Park+UT">Zion National Park</a></b> — Zion National Park, Springdale
+<li><b>201. <a href="https://www.google.com/maps/search/?api=1&query=Zion+National+Park+Zion+National+Park+UT">Zion National Park</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> Top national park — His #7 national park: Zion, shown with narrow slot canyons and hikers wading through water.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point.</li>
@@ -11829,13 +12242,16 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>View</h5>
 <ul>
-<li><b>200. <a href="https://www.google.com/maps/search/?api=1&query=Zion+Canyon+Zion+National+Park+UT">Zion Canyon</a></b> — Zion National Park, Springdale
+<li><b>202. <a href="https://www.google.com/maps/search/?api=1&query=Zion+Canyon+Zion+National+Park+UT">Zion Canyon</a></b> — Zion National Park, Springdale
 <ul>
 <li><b>Best for:</b> View — A static scenic shot of Zion Canyon: the Virgin River (name inferred from the location) flowing between massive orange-and-white striated cliffs in warm early-morning or late-afternoon light, posted as a calm, meditative nature scene.</li>
 </ul>
@@ -11854,13 +12270,27 @@ title: Reel Places — Locations from Instagram Reels, by Region
 
 ## Mountain West Region {#mountain-west}
 
-**127 places · Colorado, Idaho, Montana, Utah, Wyoming**
+**129 places · Colorado, Idaho, Montana, Utah, Wyoming**
 
-<details><summary><b>Colorado</b> — 49 places</summary>
+<details><summary><b>Colorado</b> — 51 places</summary>
 <h4>Black Canyon of the Gunnison National Park</h4>
+<h5>Favorite shot</h5>
+<ul>
+<li><b>1. <a href="https://www.google.com/maps/search/?api=1&query=Gunnison Point, Black Canyon of the Gunnison National Park, Montrose, Colorado">Gunnison Point</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<ul>
+<li><b>Best for:</b> Favorite shot / Black Canyon — Amory&#x27;s favorite shot in Black Canyon of the Gunnison: Gunnison Point on the South Rim behind the visitor center.</li>
+<li>Coordinates: USGS GNIS ID 1795269 via published record, Gunnison Point (38.55499, -107.68658).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>1. <a href="https://www.google.com/maps/search/?api=1&query=Warner+Point+Black+Canyon+of+the+Gunnison+National+Park+CO">Warner Point</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>2. <a href="https://www.google.com/maps/search/?api=1&query=Warner+Point+Black+Canyon+of+the+Gunnison+National+Park+CO">Warner Point</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Hiking / South Rim trail to the canyon&#x27;s high point — Rated 3/10 in Kelley &amp; Carl&#x27;s Colorado hike ratings — their lowest score of the set: the Warner Point Nature Trail on Black Canyon&#x27;s South Rim, an easy walk through pinyon and juniper to the park&#x27;s highest point at 8,289 feet.</li>
 <li>Coordinates are the Mapcarta/OSM scenic-viewpoint point.</li>
@@ -11875,7 +12305,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>2. <a href="https://www.google.com/maps/search/?api=1&query=Cedar+Point+Overlook+Black+Canyon+of+the+Gunnison+National+Park+CO">Cedar Point Overlook</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>3. <a href="https://www.google.com/maps/search/?api=1&query=Cedar+Point+Overlook+Black+Canyon+of+the+Gunnison+National+Park+CO">Cedar Point Overlook</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Overlook / South Rim viewpoint — A Black Canyon highlight on Kelley &amp; Carl&#x27;s Colorado road trip — Cedar Point, a short South Rim walk to a straight-down view of the Gunnison River.</li>
 </ul>
@@ -11886,7 +12316,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>3. <a href="https://www.google.com/maps/search/?api=1&query=Dragon+Point+Black+Canyon+of+the+Gunnison+National+Park+CO">Dragon Point</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>4. <a href="https://www.google.com/maps/search/?api=1&query=Dragon+Point+Black+Canyon+of+the+Gunnison+National+Park+CO">Dragon Point</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Overlook / Sunset viewpoint — Kelley &amp; Carl&#x27;s Black Canyon pick on their Colorado road trip is sunset at Dragon Point — named for the dragon-shaped pegmatite dike crawling across the opposite wall.</li>
 </ul>
@@ -11909,7 +12339,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>4. <a href="https://www.google.com/maps/search/?api=1&query=Painted+Wall+Overlook+Black+Canyon+of+the+Gunnison+National+Park+CO">Painted Wall Overlook</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>5. <a href="https://www.google.com/maps/search/?api=1&query=Painted+Wall+Overlook+Black+Canyon+of+the+Gunnison+National+Park+CO">Painted Wall Overlook</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Overlook / Colorado&#x27;s tallest cliff face — A Black Canyon highlight on Kelley &amp; Carl&#x27;s Colorado road trip — the Painted Wall, a 2,250-foot cliff streaked with pink pegmatite, the tallest cliff in Colorado.</li>
 </ul>
@@ -11928,7 +12358,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>5. <a href="https://www.google.com/maps/search/?api=1&query=Sunset+View+Overlook+Black+Canyon+of+the+Gunnison+National+Park+CO">Sunset View Overlook</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>6. <a href="https://www.google.com/maps/search/?api=1&query=Sunset+View+Overlook+Black+Canyon+of+the+Gunnison+National+Park+CO">Sunset View Overlook</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Overlook / West-facing South Rim viewpoint — Rated 5/10 in Kelley &amp; Carl&#x27;s Colorado hike ratings (as the &#x27;Sunset View Trail&#x27;): Sunset View, the west-facing South Rim overlook on Black Canyon of the Gunnison&#x27;s South Rim Drive, living up to its name at the end of the day.</li>
 <li>Coordinates from Mapcarta, corroborated by the NPS dark-sky survey record.</li>
@@ -11940,7 +12370,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>6. <a href="https://www.google.com/maps/search/?api=1&query=Tomichi+Point+Black+Canyon+of+the+Gunnison+National+Park+CO">Tomichi Point</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>7. <a href="https://www.google.com/maps/search/?api=1&query=Tomichi+Point+Black+Canyon+of+the+Gunnison+National+Park+CO">Tomichi Point</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Overlook / First South Rim viewpoint — A Black Canyon highlight on Kelley &amp; Carl&#x27;s Colorado road trip — Tomichi Point, the first overlook inside the South Rim entrance.</li>
 </ul>
@@ -11958,7 +12388,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>7. <a href="https://www.google.com/maps/search/?api=1&query=East Portal Road, Black Canyon of the Gunnison National Park, Montrose, Colorado">East Portal Road</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>8. <a href="https://www.google.com/maps/search/?api=1&query=East Portal Road, Black Canyon of the Gunnison National Park, Montrose, Colorado">East Portal Road</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Scenic drive / Steep descent to the Gunnison River — The Black Canyon stop on Kelley &amp; Carl’s Colorado road trip: East Portal Road, the steep (up to 16% grade) paved road with hairpin turns that drops from the South Rim to the Gunnison River at the East Portal — the only drive in the park down to the river, closed in winter, no vehicles over 22 ft.</li>
 <li>Coordinates: Gunnison East Portal place record (38.524139, -107.64995), at the river end of the road.</li>
@@ -11972,7 +12402,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>8. <a href="https://www.google.com/maps/search/?api=1&query=Black+Canyon+of+the+Gunnison+National+Park+CO">Black Canyon of the Gunnison National Park</a></b> — Black Canyon of the Gunnison National Park, Montrose
+<li><b>9. <a href="https://www.google.com/maps/search/?api=1&query=Black+Canyon+of+the+Gunnison+National+Park+CO">Black Canyon of the Gunnison National Park</a></b> — Black Canyon of the Gunnison National Park, Montrose
 <ul>
 <li><b>Best for:</b> Viewpoint — Jalene and Seth&#x27;s hidden-gem pick: massive canyon views with hardly any crowds — and you don&#x27;t have to hike miles to get them. Most overlooks along the South Rim are a short walk from where you park, some only a few minutes. Their verdict after visiting parks across the country in their van: seriously surprising, and a do-not-skip on a Colorado road trip.</li>
 <li>Park-level entry; the reel showcases the South Rim overlooks generally rather than one named viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -11998,6 +12428,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -12005,7 +12437,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Crested Butte</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>9. <a href="https://www.google.com/maps/search/?api=1&query=Lower Loop Trail, Crested Butte, Crested Butte, Colorado">Lower Loop Trail</a></b> — Crested Butte, Crested Butte
+<li><b>10. <a href="https://www.google.com/maps/search/?api=1&query=Lower Loop Trail, Crested Butte, Crested Butte, Colorado">Lower Loop Trail</a></b> — Crested Butte, Crested Butte
 <ul>
 <li><b>Best for:</b> Hike / Easy wildflower loop by the Slate River — The Crested Butte wildflower pick on Kelley &amp; Carl’s Colorado road trip: the Lower Loop, an easy ~7-mi loop through meadows and aspen groves along the Slate River, best for wildflowers in June/July — the closest trail system to town, also open to mountain bikes.</li>
 <li>Coordinates: trailhead parking on Peanut Lake Road, off the west end of Butte Ave in Crested Butte (38.87431, -106.99229).</li>
@@ -12019,7 +12451,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>10. <a href="https://www.google.com/maps/search/?api=1&query=Snodgrass+Trail+Crested+Butte+CO">Snodgrass Trail</a></b> — Crested Butte, Crested Butte
+<li><b>11. <a href="https://www.google.com/maps/search/?api=1&query=Snodgrass+Trail+Crested+Butte+CO">Snodgrass Trail</a></b> — Crested Butte, Crested Butte
 <ul>
 <li><b>Best for:</b> Hiking / Wildflower trail under Mount Crested Butte — One of Kelley &amp; Carl&#x27;s two favorite wildflower trails in Crested Butte on their Colorado road trip — the Snodgrass Trail, rolling through aspen and meadows in June and July (their other pick, the Lower Loop, has no pin).</li>
 <li>Pin is the Snodgrass Trailhead point from OpenStreetMap.</li>
@@ -12039,7 +12471,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Denver Museum of Nature &amp; Science</h4>
 <h5>Skyline view</h5>
 <ul>
-<li><b>11. <a href="https://www.google.com/maps/search/?api=1&query=Denver+Museum+of+Nature+and+Science+Denver">Denver Museum of Nature &amp; Science</a></b> — Denver Museum of Nature &amp; Science, Denver
+<li><b>12. <a href="https://www.google.com/maps/search/?api=1&query=Denver+Museum+of+Nature+and+Science+Denver">Denver Museum of Nature &amp; Science</a></b> — Denver Museum of Nature &amp; Science, Denver
 <ul>
 <li><b>Best for:</b> Skyline view — From @hewandersusa&#x27;s &quot;The best free skyline views&quot; — the City Park museum hill for a free downtown Denver skyline view (with the Front Range behind) from the museum grounds.</li>
 <li>NAME CORRECTION — the slide reads &quot;Denver Museum of Science &amp; Nature&quot; (words transposed); the official name is Denver Museum of Nature &amp; Science, 2001 Colorado Blvd, Denver, CO 80205 (dmns.org). Museum entry is ticketed (9 AM–5 PM, Fri–Sat to 9 PM); the free viewpoint is the museum grounds / City Park west side, not the galleries. Free parking in the museum lot. Coordinates: dmns.org listing (39.747526, -104.942811).</li>
@@ -12054,7 +12486,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Glenwood Canyon</h4>
 <h5>Hike · Bucket-list hike, #4 of 12</h5>
 <ul>
-<li><b>12. <a href="https://www.google.com/maps/search/?api=1&query=Hanging+Lake+Colorado">Hanging Lake</a></b> — Glenwood Canyon, Glenwood Springs
+<li><b>13. <a href="https://www.google.com/maps/search/?api=1&query=Hanging+Lake+Colorado">Hanging Lake</a></b> — Glenwood Canyon, Glenwood Springs
 <ul>
 <li><b>Best for:</b> Hike · Bucket-list hike, #4 of 12 — Ranked #4 in the reel&#x27;s countdown of 12 bucket-list hikes NOT in national parks: Hanging Lake, the turquoise travertine lake on a cliffside in Glenwood Canyon, reached by a steep climb from the Colorado River.</li>
 </ul>
@@ -12068,7 +12500,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Great Sand Dunes National Park</h4>
 <h5>Creek</h5>
 <ul>
-<li><b>13. <a href="https://www.google.com/maps/search/?api=1&query=Medano Creek, Great Sand Dunes National Park, Mosca, Colorado">Medano Creek</a></b> — Great Sand Dunes National Park, Mosca
+<li><b>14. <a href="https://www.google.com/maps/search/?api=1&query=Medano Creek, Great Sand Dunes National Park, Mosca, Colorado">Medano Creek</a></b> — Great Sand Dunes National Park, Mosca
 <ul>
 <li><b>Best for:</b> Creek / Seasonal surge-flow stream at the dunes — The Great Sand Dunes stop on Kelley &amp; Carl’s Colorado road trip: Medano Creek, the shallow seasonal stream at the base of the dunes that visitors wade across to reach the sand — flowing in pulses (surge flow) in late spring and early summer, gone by midsummer — paired here with sandboarding and sand sledding on the dunes.</li>
 <li>Coordinates: Wikipedia, Great Sand Dunes National Park and Preserve (37.7329, -105.5121) — the Medano Creek crossing at the main dunes parking area.</li>
@@ -12082,7 +12514,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Stargazing</h5>
 <ul>
-<li><b>14. <a href="https://www.google.com/maps/search/?api=1&query=Great+Sand+Dunes+National+Park+CO">Great Sand Dunes National Park</a></b> — Great Sand Dunes National Park, Mosca
+<li><b>15. <a href="https://www.google.com/maps/search/?api=1&query=Great+Sand+Dunes+National+Park+CO">Great Sand Dunes National Park</a></b> — Great Sand Dunes National Park, Mosca
 <ul>
 <li><b>Best for:</b> Stargazing — Ranked #9 in Adventure Family Vlog&#x27;s &#x27;10 Places in America Where the Night Sky Doesn&#x27;t Look Real&#x27; — picked as one of America&#x27;s most incredible dark-sky destinations for stargazing and Milky Way photography.</li>
 <li>Park-level entry from the dark-sky carousel, which names the place as a whole rather than a specific viewpoint. Coordinates verified against OpenStreetMap.</li>
@@ -12109,13 +12541,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>15. <a href="https://www.google.com/maps/search/?api=1&query=Great+Sand+Dunes+Oasis+Great+Sand+Dunes+National+Park+CO">Great Sand Dunes Oasis</a></b> — Great Sand Dunes National Park, Mosca
+<li><b>16. <a href="https://www.google.com/maps/search/?api=1&query=Great+Sand+Dunes+Oasis+Great+Sand+Dunes+National+Park+CO">Great Sand Dunes Oasis</a></b> — Great Sand Dunes National Park, Mosca
 <ul>
 <li><b>Best for:</b> Viewpoint / Golden-hour dune views from the park entrance — This viewpoint isn&#x27;t technically inside the park, but Kelley &amp; Carl recommend waiting for golden hour right before sunset at the Great Sand Dunes Oasis to see the golden light wash across the dunes.</li>
 <li>Coordinates from the Good Sam listing for Great Sand Dunes Oasis (7800 Hwy 150, Mosca).</li>
@@ -12133,7 +12567,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Ice Lake Basin (San Juan Mountains)</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>16. <a href="https://www.google.com/maps/search/?api=1&query=Ice+Lake+Basin+Trail+Silverton+CO">Ice Lake Basin</a></b> — Ice Lake Basin (San Juan Mountains), Silverton
+<li><b>17. <a href="https://www.google.com/maps/search/?api=1&query=Ice+Lake+Basin+Trail+Silverton+CO">Ice Lake Basin</a></b> — Ice Lake Basin (San Juan Mountains), Silverton
 <ul>
 <li><b>Best for:</b> Hike — Calvin&#x27;s pick: the Ice Lake Basin Trail outside Silverton, Colorado — the San Juan Mountains&#x27; famous alpine basin of electric-blue lakes (Ice Lake and Island Lake) ringed by 13,000-foot peaks.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/ice-lake-basin-trail">Trail page</a></li>
@@ -12154,7 +12588,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Manitou Incline</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>17. <a href="https://www.google.com/maps/search/?api=1&query=Manitou+Incline+Manitou+Springs+CO">Manitou Incline</a></b> — Manitou Incline, Manitou Springs
+<li><b>18. <a href="https://www.google.com/maps/search/?api=1&query=Manitou+Incline+Manitou+Springs+CO">Manitou Incline</a></b> — Manitou Incline, Manitou Springs
 <ul>
 <li><b>Best for:</b> Hike — Joe Ferrucci and his friend Jordan set out to climb the Manitou Incline, billed on-screen as the tallest staircase in the United States. Jordan grinds his way up the relentless steps to the summit; Joe&#x27;s own &#x27;halfway through&#x27; update is filmed from a bar stool. A comedy bit, but an honest preview of how steep this climb is.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/the-manitou-incline">Trail page</a></li>
@@ -12170,7 +12604,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Maroon Bells Scenic Area</h4>
 <h5>Scenic</h5>
 <ul>
-<li><b>18. <a href="https://www.google.com/maps/search/?api=1&query=Maroon+Bells+Colorado">Maroon Bells</a></b> — Maroon Bells Scenic Area, Aspen
+<li><b>19. <a href="https://www.google.com/maps/search/?api=1&query=Maroon+Bells+Colorado">Maroon Bells</a></b> — Maroon Bells Scenic Area, Aspen
 <ul>
 <li><b>Best for:</b> Scenic / Hike · Jagged peaks and golden aspens over Maroon Lake — One of the stops in Ted&#x27;s serene bucket-list montage &#x27;Places in the USA you need to visit before you die.&#x27; The jagged Maroon Creek peaks with golden aspens — North and South Maroon Peaks reflected in Maroon Lake, the most photographed mountains in Colorado (shuttle/reservation access from Aspen in season).</li>
 <li>Pin is the Maroon Bells shuttle stop at Maroon Lake (OSM point).</li>
@@ -12185,7 +12619,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mesa Verde National Park</h4>
 <h5>Cliff dwelling</h5>
 <ul>
-<li><b>19. <a href="https://www.google.com/maps/search/?api=1&query=Long House, Mesa Verde National Park, Mesa Verde National Park, Colorado">Long House</a></b> — Mesa Verde National Park, Mesa Verde National Park
+<li><b>20. <a href="https://www.google.com/maps/search/?api=1&query=Long House, Mesa Verde National Park, Mesa Verde National Park, Colorado">Long House</a></b> — Mesa Verde National Park, Mesa Verde National Park
 <ul>
 <li><b>Best for:</b> Cliff dwelling / Ranger-led tour — The quieter Wetherill Mesa side of Mesa Verde: Long House, the park&#x27;s second-largest cliff dwelling, worth a third day in Kelley &amp; Carl&#x27;s guide.</li>
 <li>Coordinates: Recreation.gov Long House tour GPS (37.187222, -108.537944); ~150 rooms, 21 kivas.</li>
@@ -12196,7 +12630,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>20. <a href="https://www.google.com/maps/search/?api=1&query=Spruce+Tree+House+Mesa+Verde+National+Park+CO">Spruce Tree House</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>21. <a href="https://www.google.com/maps/search/?api=1&query=Spruce+Tree+House+Mesa+Verde+National+Park+CO">Spruce Tree House</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Cliff dwelling / Best-preserved dwelling, viewed from the museum — A Mesa Verde highlight on Kelley &amp; Carl&#x27;s Colorado road trip — Spruce Tree House, the park&#x27;s best-preserved cliff dwelling, seen from the viewpoint by the Chapin Mesa museum.</li>
 </ul>
@@ -12214,7 +12648,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Cliff dwellings</h5>
 <ul>
-<li><b>21. <a href="https://www.google.com/maps/search/?api=1&query=Balcony+House+Mesa+Verde+National+Park+CO">Balcony House</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>22. <a href="https://www.google.com/maps/search/?api=1&query=Balcony+House+Mesa+Verde+National+Park+CO">Balcony House</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Cliff dwellings — Lindsay &amp; Ryan&#x27;s other favorite Mesa Verde dwelling tour (ranger-guided, booked through Recreation.gov) — Balcony House, the park&#x27;s most adventurous dwelling visit, reached by ladders and a tunnel crawl.</li>
 <li>Coordinates from published park references — the dwelling is not a mapped OpenStreetMap feature.</li>
@@ -12237,7 +12671,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>22. <a href="https://www.google.com/maps/search/?api=1&query=Cliff+Palace+Mesa+Verde+National+Park+CO">Cliff Palace</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>23. <a href="https://www.google.com/maps/search/?api=1&query=Cliff+Palace+Mesa+Verde+National+Park+CO">Cliff Palace</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Cliff dwellings — The largest cliff dwelling in North America — and one of the two Mesa Verde dwellings Lindsay &amp; Ryan loved exploring on a ranger-guided tour (booked through Recreation.gov to get up close).</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -12260,10 +12694,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgLJmCzPcRP/">4 National Parks, 1 epic Colorado road trip</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhO2GgcvzTr/">A truly unique national park experience</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>23. <a href="https://www.google.com/maps/search/?api=1&query=Mesa+Verde+National+Park+CO">Mesa Verde National Park</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>24. <a href="https://www.google.com/maps/search/?api=1&query=Mesa+Verde+National+Park+CO">Mesa Verde National Park</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Cliff dwellings — Lindsay &amp; Ryan: &#x27;There&#x27;s nowhere else on earth quite like this national park&#x27; — step back in time and explore the incredible cliff dwellings built by the Ancestral Pueblo people. Their plan: stay at Morefield Campground as the home base inside the park, start at the Visitor &amp; Research Center to learn the history and plan the visit, book ranger-guided tours through Recreation.gov to get up close to the dwellings (they loved Cliff Palace and Balcony House), and grab fry bread at Soda Point after a day of exploring.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -12287,13 +12722,15 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhO2GgcvzTr/">A truly unique national park experience</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>24. <a href="https://www.google.com/maps/search/?api=1&query=Petroglyph Point Trail, Mesa Verde National Park, Mesa Verde, Colorado">Petroglyph Point Trail</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>25. <a href="https://www.google.com/maps/search/?api=1&query=Petroglyph Point Trail, Mesa Verde National Park, Mesa Verde, Colorado">Petroglyph Point Trail</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Hike / Petroglyph panel — Kelley &amp; Carl&#x27;s Mesa Verde hike pick: a 2.4-mi round-trip loop from Spruce Tree House Overlook, squeezing between boulders and down stone staircases to a large petroglyph panel at 1.4 mi — the only trail in the park where you can see petroglyphs (NPS).</li>
 <li>Coordinates: Wikivoyage, Mesa Verde National Park (37.1718, -108.4942). Trailhead at Spruce Tree House Overlook, by the Chapin Mesa Museum (NPS).</li>
@@ -12308,7 +12745,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Overlook</h5>
 <ul>
-<li><b>25. <a href="https://www.google.com/maps/search/?api=1&query=Cliff Palace Overlook, Mesa Verde National Park, Mesa Verde National Park, Colorado">Cliff Palace Overlook</a></b> — Mesa Verde National Park, Mesa Verde National Park
+<li><b>26. <a href="https://www.google.com/maps/search/?api=1&query=Cliff Palace Overlook, Mesa Verde National Park, Mesa Verde National Park, Colorado">Cliff Palace Overlook</a></b> — Mesa Verde National Park, Mesa Verde National Park
 <ul>
 <li><b>Best for:</b> Overlook / Cliff Palace view — A Mesa Verde must-see overlook in Kelley &amp; Carl&#x27;s guide: Cliff Palace Overlook.</li>
 <li>Coordinates: NPS place record, Cliff Palace Overlook (37.166894, -108.473690).</li>
@@ -12319,7 +12756,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>26. <a href="https://www.google.com/maps/search/?api=1&query=Navajo Canyon View, Mesa Verde National Park, Mesa Verde National Park, Colorado">Navajo Canyon View</a></b> — Mesa Verde National Park, Mesa Verde National Park
+<li><b>27. <a href="https://www.google.com/maps/search/?api=1&query=Navajo Canyon View, Mesa Verde National Park, Mesa Verde National Park, Colorado">Navajo Canyon View</a></b> — Mesa Verde National Park, Mesa Verde National Park
 <ul>
 <li><b>Best for:</b> Overlook / Canyon view — A Mesa Verde must-see overlook in Kelley &amp; Carl&#x27;s guide: Navajo Canyon View.</li>
 <li>Coordinates: NPS place record, Navajo Canyon View (37.166951, -108.492779).</li>
@@ -12330,7 +12767,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>27. <a href="https://www.google.com/maps/search/?api=1&query=Park+Point+Overlook+Mesa+Verde+National+Park+CO">Park Point Overlook</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>28. <a href="https://www.google.com/maps/search/?api=1&query=Park+Point+Overlook+Mesa+Verde+National+Park+CO">Park Point Overlook</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Overlook / The park&#x27;s highest point at 8,572 ft — A Mesa Verde highlight on Kelley &amp; Carl&#x27;s Colorado road trip — Park Point Overlook, the highest point in the park, where the fire lookout takes in four states on a clear day.</li>
 <li>Pin is the Park Point Road turnout point from OpenStreetMap, at the overlook.</li>
@@ -12348,7 +12785,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>28. <a href="https://www.google.com/maps/search/?api=1&query=Spruce Tree House Overlook, Mesa Verde National Park, Mesa Verde National Park, Colorado">Spruce Tree House Overlook</a></b> — Mesa Verde National Park, Mesa Verde National Park
+<li><b>29. <a href="https://www.google.com/maps/search/?api=1&query=Spruce Tree House Overlook, Mesa Verde National Park, Mesa Verde National Park, Colorado">Spruce Tree House Overlook</a></b> — Mesa Verde National Park, Mesa Verde National Park
 <ul>
 <li><b>Best for:</b> Overlook / Spruce Tree House view — A Mesa Verde must-see overlook in Kelley &amp; Carl&#x27;s guide: Spruce Tree Overlook above Spruce Tree House.</li>
 <li>Coordinates: NPS place record, Spruce Tree House Overlook (37.184282, -108.488209).</li>
@@ -12362,7 +12799,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>29. <a href="https://www.google.com/maps/search/?api=1&query=Mesa Top Loop Road, Mesa Verde National Park, Colorado">Mesa Top Loop Road</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>30. <a href="https://www.google.com/maps/search/?api=1&query=Mesa Top Loop Road, Mesa Verde National Park, Colorado">Mesa Top Loop Road</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Scenic drive / 6-mile mesa-top ruins loop — The 6-mile self-guided driving loop on Chapin Mesa — a tour through 700 years of Mesa Verde history, with short paved walks to twelve mesa-top sites and overlooks of the cliff dwellings, including Square Tower House Overlook and Sun Temple. Open 8 AM to sunset.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/mesa-top-loop-road">Trail page</a></li>
@@ -12377,7 +12814,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Trail</h5>
 <ul>
-<li><b>30. <a href="https://www.google.com/maps/search/?api=1&query=Point Lookout Trail, Mesa Verde National Park, Mesa Verde National Park, Colorado">Point Lookout Trail</a></b> — Mesa Verde National Park, Mesa Verde National Park
+<li><b>31. <a href="https://www.google.com/maps/search/?api=1&query=Point Lookout Trail, Mesa Verde National Park, Mesa Verde National Park, Colorado">Point Lookout Trail</a></b> — Mesa Verde National Park, Mesa Verde National Park
 <ul>
 <li><b>Best for:</b> Trail / Park entrance views — A Mesa Verde hike in Kelley &amp; Carl&#x27;s guide, listed as the Mesa Verde Point Lookout Trail.</li>
 <li>Coordinates: NPS place record, Point Lookout Trail (37.307111, -108.420124).</li>
@@ -12391,7 +12828,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>31. <a href="https://www.google.com/maps/search/?api=1&query=Soda Canyon Overlook, Mesa Verde National Park, Mesa Verde, Colorado">Soda Canyon Overlook</a></b> — Mesa Verde National Park, Mesa Verde
+<li><b>32. <a href="https://www.google.com/maps/search/?api=1&query=Soda Canyon Overlook, Mesa Verde National Park, Mesa Verde, Colorado">Soda Canyon Overlook</a></b> — Mesa Verde National Park, Mesa Verde
 <ul>
 <li><b>Best for:</b> Viewpoint / Balcony House views — Kelley &amp; Carl&#x27;s Mesa Verde hike pick: an easy 1.2-mi round-trip trail off Cliff Palace Loop through pinyon-juniper forest to three overlooks with views of Balcony House and other cliff dwellings across Soda Canyon (NPS).</li>
 <li>Coordinates: NPS place record for Soda Canyon Overlook Trail (37.166284, -108.463418).</li>
@@ -12407,7 +12844,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Million Dollar Highway (Ouray to Silverton)</h4>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>32. <a href="https://www.google.com/maps/search/?api=1&query=Million+Dollar+Highway+Colorado">Million Dollar Highway (US-550)</a></b> — Million Dollar Highway (Ouray to Silverton), Ouray
+<li><b>33. <a href="https://www.google.com/maps/search/?api=1&query=Million+Dollar+Highway+Colorado">Million Dollar Highway (US-550)</a></b> — Million Dollar Highway (Ouray to Silverton), Ouray
 <ul>
 <li><b>Best for:</b> Scenic drive — American Travel Archives&#x27; &#x27;you will NOT believe this road&#x27; drive: the Million Dollar Highway (US-550) from Ouray to Silverton — 25 miles through the San Juan Mountains famous for steep cliffs, tight switchbacks and few guardrails. Stop at Red Mountain Pass for the classic overlook; autumn is the best time, when golden aspens contrast with the red and gray rock. Their tips: drive it in good morning light, take your time at the pull-offs, and think twice in an RV. Ouray and Silverton bookend it with hot springs and silver-mining history.</li>
 <li>Pin is at Red Mountain Pass, the highway&#x27;s classic overlook (OpenStreetMap).</li>
@@ -12430,7 +12867,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>33. <a href="https://www.google.com/maps/search/?api=1&query=Molas+Pass+Million+Dollar+Highway+(Ouray+to+Silverton)+CO">Molas Pass</a></b> — Million Dollar Highway (Ouray to Silverton), Silverton
+<li><b>34. <a href="https://www.google.com/maps/search/?api=1&query=Molas+Pass+Million+Dollar+Highway+(Ouray+to+Silverton)+CO">Molas Pass</a></b> — Million Dollar Highway (Ouray to Silverton), Silverton
 <ul>
 <li><b>Best for:</b> Scenic drive / 10,910-foot pass on the Million Dollar Highway — A stop on Kelley &amp; Carl&#x27;s beyond-Denver Colorado tour: Molas Pass, the 10,910-foot summit of the Million Dollar Highway (US-550) between Silverton and Durango, with Molas Lake and the Grenadier Range spread out below.</li>
 </ul>
@@ -12444,7 +12881,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Mount Sneffels Wilderness</h4>
 <h5>Hike · Three turquoise alpine lakes below Mt. Sneffels</h5>
 <ul>
-<li><b>34. <a href="https://www.google.com/maps/search/?api=1&query=Blue+Lakes+Trail+Ridgway+Colorado">Blue Lakes Trail</a></b> — Mount Sneffels Wilderness, Ridgway
+<li><b>35. <a href="https://www.google.com/maps/search/?api=1&query=Blue+Lakes+Trail+Ridgway+Colorado">Blue Lakes Trail</a></b> — Mount Sneffels Wilderness, Ridgway
 <ul>
 <li><b>Best for:</b> Hike · Three turquoise alpine lakes below Mt. Sneffels — Listed at 10 miles in the reel: three stacked turquoise lakes — Lower, Middle and Upper Blue — in a glacial basin beneath 14,150-foot Mount Sneffels in the San Juan Mountains.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/lower-middle-and-upper-blue-lakes">Trail page</a></li>
@@ -12461,7 +12898,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Pike National Forest (Rampart Range)</h4>
 <h5>Hike · Staffed fire lookout tower with 100-mile views</h5>
 <ul>
-<li><b>35. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Head+Lookout+Colorado">Devil&#x27;s Head Lookout</a></b> — Pike National Forest (Rampart Range), Sedalia
+<li><b>36. <a href="https://www.google.com/maps/search/?api=1&query=Devil&#x27;s+Head+Lookout+Colorado">Devil&#x27;s Head Lookout</a></b> — Pike National Forest (Rampart Range), Sedalia
 <ul>
 <li><b>Best for:</b> Hike · Staffed fire lookout tower with 100-mile views — Listed at 3 miles in the reel: the climb to the Devil&#x27;s Head Lookout, the only Forest Service fire tower in Colorado still staffed — 143 stairs to the cab at 9,749 feet and views for 100 miles in every direction.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/devil-s-head-lookout-trail--2">Trail page</a></li>
@@ -12476,7 +12913,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Rattlesnake Canyon</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>36. <a href="https://www.google.com/maps/search/?api=1&query=Rattlesnake+Canyon+Fruita+CO">Rattlesnake Canyon</a></b> — Rattlesnake Canyon, Fruita
+<li><b>37. <a href="https://www.google.com/maps/search/?api=1&query=Rattlesnake+Canyon+Fruita+CO">Rattlesnake Canyon</a></b> — Rattlesnake Canyon, Fruita
 <ul>
 <li><b>Best for:</b> Hike / Second-largest arch concentration in the US — Rattlesnake Canyon in the McInnis Canyons National Conservation Area — the second-largest arch concentration in the US: 9 major arches, ~35 total, in a remote desert canyon.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/rattlesnake-arches-upper-trail-loop">Trail page</a></li>
@@ -12490,9 +12927,23 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </li>
 </ul>
 <h4>Rocky Mountain National Park</h4>
+<h5>Favorite shot</h5>
+<ul>
+<li><b>38. <a href="https://www.google.com/maps/search/?api=1&query=North Inlet Trail, Rocky Mountain National Park, Grand Lake, Colorado">North Inlet Trail</a></b> — Rocky Mountain National Park, Grand Lake
+<ul>
+<li><b>Best for:</b> Favorite shot / Rocky Mountain — Amory&#x27;s favorite shot in Rocky Mountain: the North Inlet Trail from Grand Lake, about 11.5 miles toward Flattop Mountain; backcountry camping needs a permit.</li>
+<li>Coordinates: North Inlet Trailhead, Places/NPS listing, Grand Lake (40.256579, -105.814518).</li>
+</ul>
+<details><summary>🎬 Sources</summary>
+<ul>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+</ul>
+</details>
+</li>
+</ul>
 <h5>Hike</h5>
 <ul>
-<li><b>37. <a href="https://www.google.com/maps/search/?api=1&query=Dream Lake, Rocky Mountain National Park, Colorado">Dream Lake</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>39. <a href="https://www.google.com/maps/search/?api=1&query=Dream Lake, Rocky Mountain National Park, Colorado">Dream Lake</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Hike / Snow-covered alpine lake under Hallett Peak — Dream Lake in Rocky Mountain National Park — a 2-mile hike from the Bear Lake trailhead, past lily-pad Nymph Lake, to a high alpine lake at 9,905 ft beneath Hallett Peak and Flattop Mountain.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/dream-lake-trail">Trail page</a></li>
@@ -12507,7 +12958,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>38. <a href="https://www.google.com/maps/search/?api=1&query=Forest Canyon Overlook, Rocky Mountain National Park, Estes Park, Colorado">Forest Canyon Overlook</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>40. <a href="https://www.google.com/maps/search/?api=1&query=Forest Canyon Overlook, Rocky Mountain National Park, Estes Park, Colorado">Forest Canyon Overlook</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Forest Canyon gorge — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: the 11,716-ft viewpoint with a short paved path to a platform over the deep, glacier-cut Forest Canyon gorge, the Big Thompson River far below (NPS).</li>
 <li>Coordinates: NPS place record (40.395871, -105.713673).</li>
@@ -12518,7 +12969,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>39. <a href="https://www.google.com/maps/search/?api=1&query=Gore Range Overlook, Rocky Mountain National Park, Estes Park, Colorado">Gore Range Overlook</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>41. <a href="https://www.google.com/maps/search/?api=1&query=Gore Range Overlook, Rocky Mountain National Park, Estes Park, Colorado">Gore Range Overlook</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Gore Range panorama — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: the high pullout with a short paved path to sweeping tundra views of the Gore Range, Never Summer peaks and Longs Peak.</li>
 <li>Coordinates: Rocky Mountain National Park place record (40.432665, -105.768351).</li>
@@ -12529,7 +12980,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>40. <a href="https://www.google.com/maps/search/?api=1&query=Lava Cliffs, Rocky Mountain National Park, Estes Park, Colorado">Lava Cliffs</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>42. <a href="https://www.google.com/maps/search/?api=1&query=Lava Cliffs, Rocky Mountain National Park, Estes Park, Colorado">Lava Cliffs</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Volcanic cliffs — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: the 12,000-ft volcanic viewpoint on the tundra, with dark volcanic cliffs and a small icy lake below (NPS).</li>
 <li>Coordinates: NPS place record (40.424696, -105.753396).</li>
@@ -12540,7 +12991,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>41. <a href="https://www.google.com/maps/search/?api=1&query=Many Parks Curve, Rocky Mountain National Park, Estes Park, Colorado">Many Parks Curve</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>43. <a href="https://www.google.com/maps/search/?api=1&query=Many Parks Curve, Rocky Mountain National Park, Estes Park, Colorado">Many Parks Curve</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Moraine Park and Longs Peak — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: the hairpin pullout at 9,640 ft with panoramic views over Moraine Park, Upper Beaver Meadows and Horseshoe Park, with Deer Mountain and Longs Peak behind them (NPS).</li>
 <li>Coordinates: NPS place record (40.387767, -105.632697).</li>
@@ -12551,7 +13002,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>42. <a href="https://www.google.com/maps/search/?api=1&query=Medicine Bow Curve, Rocky Mountain National Park, Estes Park, Colorado">Medicine Bow Curve</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>44. <a href="https://www.google.com/maps/search/?api=1&query=Medicine Bow Curve, Rocky Mountain National Park, Estes Park, Colorado">Medicine Bow Curve</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Medicine Bow Range — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: the 11,660-ft curve just past the Alpine Visitor Center, looking out over the Medicine Bow Range.</li>
 <li>Coordinates: place record (40.447218, -105.7541).</li>
@@ -12562,7 +13013,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>43. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Curve, Rocky Mountain National Park, Estes Park, Colorado">Rainbow Curve</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>45. <a href="https://www.google.com/maps/search/?api=1&query=Rainbow Curve, Rocky Mountain National Park, Estes Park, Colorado">Rainbow Curve</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Rainbows after storms — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: the overlook at 10,829 ft where the alpine and subalpine meet, looking over Horseshoe Park, Deer Mountain, the Alluvial Fan and the Mummy Range — rainbows often appear here after storms (NPS).</li>
 <li>Coordinates: NPS place record (40.400432, -105.663633).</li>
@@ -12573,7 +13024,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>44. <a href="https://www.google.com/maps/search/?api=1&query=Rock Cut, Rocky Mountain National Park, Estes Park, Colorado">Rock Cut</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>46. <a href="https://www.google.com/maps/search/?api=1&query=Rock Cut, Rocky Mountain National Park, Estes Park, Colorado">Rock Cut</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Tundra Communities Trail — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: one of the highest overlooks in the park at 12,110 ft, where the road was blasted through the ridge — trailhead for the paved Tundra Communities Trail across the alpine tundra (NPS).</li>
 <li>Coordinates: NPS place record (40.41071, -105.730685).</li>
@@ -12587,7 +13038,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Visitor center</h5>
 <ul>
-<li><b>45. <a href="https://www.google.com/maps/search/?api=1&query=Alpine Visitor Center, Rocky Mountain National Park, Estes Park, Colorado">Alpine Visitor Center</a></b> — Rocky Mountain National Park, Estes Park
+<li><b>47. <a href="https://www.google.com/maps/search/?api=1&query=Alpine Visitor Center, Rocky Mountain National Park, Estes Park, Colorado">Alpine Visitor Center</a></b> — Rocky Mountain National Park, Estes Park
 <ul>
 <li><b>Best for:</b> Visitor center / Highest in the NPS — A must-see stop on Kelley &amp; Carl&#x27;s Trail Ridge Road drive: the visitor center at 11,796 ft at Fall River Pass — the highest visitor center in the National Park System — with tundra exhibits, restrooms and the Trail Ridge Store &amp; Cafe (NPS).</li>
 <li>Coordinates: NPS place record (40.440907, -105.754545).</li>
@@ -12602,7 +13053,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Royal Gorge, Cañon City depot</h4>
 <h5>Scenic train</h5>
 <ul>
-<li><b>46. <a href="https://www.google.com/maps/search/?api=1&query=Royal+Gorge+Route+Railroad+Canon+City">Royal Gorge Route Railroad</a></b> — Royal Gorge, Cañon City depot, Cañon City
+<li><b>48. <a href="https://www.google.com/maps/search/?api=1&query=Royal+Gorge+Route+Railroad+Canon+City">Royal Gorge Route Railroad</a></b> — Royal Gorge, Cañon City depot, Cañon City
 <ul>
 <li><b>Best for:</b> Scenic train / Canyon views · 1,000-ft gorge from an open-air car — Insane canyon views without hiking or driving sketchy roads: the Royal Gorge Route Railroad out of Cañon City, Colorado (~1 hr from Colorado Springs). The train runs the Arkansas River through a 1,000+ ft deep canyon with sheer granite cliffs on both sides, passing under the famous Royal Gorge Bridge — bald eagles, rafters, and dramatic rock formations along the route, with the best photo ops from the open-air car. Know before you go, per the reel: the ride is about 2 hours roundtrip and slow by design (scenery, not speed); parking is easy near the depot; there&#x27;s a full kitchen and bar on most departures; and you can pair it with Royal Gorge Bridge Park if you have extra time.</li>
 <li>Pin is the OSM station point for the Royal Gorge Route Railroad depot in Cañon City, where the ride boards.</li>
@@ -12617,7 +13068,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>San Juan Mountains</h4>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>47. <a href="https://www.google.com/maps/search/?api=1&query=Yankee+Boy+Basin+San+Juan+Mountains+CO">Yankee Boy Basin</a></b> — San Juan Mountains, Ouray
+<li><b>49. <a href="https://www.google.com/maps/search/?api=1&query=Yankee+Boy+Basin+San+Juan+Mountains+CO">Yankee Boy Basin</a></b> — San Juan Mountains, Ouray
 <ul>
 <li><b>Best for:</b> Scenic drive / Wildflower basin beneath Mount Sneffels — A stop on Kelley &amp; Carl&#x27;s beyond-Denver Colorado tour: Yankee Boy Basin above Ouray, a 4x4 shelf-road climb into a wildflower-filled cirque under 14,157-foot Mount Sneffels, past the Twin Falls and old mine ruins.</li>
 </ul>
@@ -12634,7 +13085,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Uncompahgre National Forest</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>48. <a href="https://www.google.com/maps/search/?api=1&query=Cascade Falls, Uncompahgre National Forest, Ouray, Colorado">Cascade Falls</a></b> — Uncompahgre National Forest, Ouray
+<li><b>50. <a href="https://www.google.com/maps/search/?api=1&query=Cascade Falls, Uncompahgre National Forest, Ouray, Colorado">Cascade Falls</a></b> — Uncompahgre National Forest, Ouray
 <ul>
 <li><b>Best for:</b> Waterfall / No-hike waterfall towering over Ouray — The star of their Ouray post: a multi-tiered waterfall pouring down the cliff at the east end of town, visible within five minutes of the parking lot with no hike required — &#x27;Colorado is just built different.&#x27;</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/lower-cascade-falls-trail">Trail page</a></li>
@@ -12650,7 +13101,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Zapata Falls (near Great Sand Dunes)</h4>
 <h5>Waterfall</h5>
 <ul>
-<li><b>49. <a href="https://www.google.com/maps/search/?api=1&query=Zapata+Falls+Colorado">Zapata Falls</a></b> — Zapata Falls (near Great Sand Dunes), Mosca
+<li><b>51. <a href="https://www.google.com/maps/search/?api=1&query=Zapata+Falls+Colorado">Zapata Falls</a></b> — Zapata Falls (near Great Sand Dunes), Mosca
 <ul>
 <li><b>Best for:</b> Waterfall — Amory&#x27;s #3 unique national park waterfall: Zapata Falls near Great Sand Dunes — a dramatic falls hidden inside a dark rock cavern at the foot of the Sangre de Cristo Mountains, shown as a frozen icefall in winter.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/colorado/zapata-falls-trail">Trail page</a></li>
@@ -12670,7 +13121,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>City of Rocks National Reserve</h4>
 <h5>National Reserve</h5>
 <ul>
-<li><b>50. <a href="https://www.google.com/maps/search/?api=1&query=City+of+Rocks+National+Reserve+Almo+ID">City of Rocks National Reserve</a></b> — City of Rocks National Reserve, Almo
+<li><b>52. <a href="https://www.google.com/maps/search/?api=1&query=City+of+Rocks+National+Reserve+Almo+ID">City of Rocks National Reserve</a></b> — City of Rocks National Reserve, Almo
 <ul>
 <li><b>Best for:</b> National Reserve / Granite spires and California Trail history — City of Rocks National Reserve near Almo — one of the places to explore during this grand adventure through southern Idaho: granite spires and California Trail history.</li>
 <li>NPS unit, 14,407 acres, 700+ climbing routes, 23 mi of trails, California Trail inscriptions, 64 reservable campsites. Visitor Center at 3035 Elba-Almo Rd, Almo (42.090550,-113.632616), open 8 AM-4:30 PM.</li>
@@ -12685,7 +13136,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Sawtooth Wilderness (Sawtooth National Forest)</h4>
 <h5>Hike · Bucket-list hike, #8 of 12</h5>
 <ul>
-<li><b>51. <a href="https://www.google.com/maps/search/?api=1&query=Sawtooth+Lake+Idaho">Sawtooth Lake</a></b> — Sawtooth Wilderness (Sawtooth National Forest), Stanley
+<li><b>53. <a href="https://www.google.com/maps/search/?api=1&query=Sawtooth+Lake+Idaho">Sawtooth Lake</a></b> — Sawtooth Wilderness (Sawtooth National Forest), Stanley
 <ul>
 <li><b>Best for:</b> Hike · Bucket-list hike, #8 of 12 — Ranked #8 in the reel&#x27;s countdown of 12 bucket-list hikes NOT in national parks: Sawtooth Lake, the alpine lake beneath the jagged Sawtooth peaks in Idaho&#x27;s Sawtooth Wilderness.</li>
 </ul>
@@ -12699,7 +13150,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Teepee Rocks</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>52. <a href="https://www.google.com/maps/search/?api=1&query=Teepee+Rocks+Oakley+ID">Teepee Rocks</a></b> — Teepee Rocks, Oakley
+<li><b>54. <a href="https://www.google.com/maps/search/?api=1&query=Teepee+Rocks+Oakley+ID">Teepee Rocks</a></b> — Teepee Rocks, Oakley
 <ul>
 <li><b>Best for:</b> Hike / White teepee-shaped tuff spires — One of the most unique places in Idaho — a true hidden gem tucked back in the hills of Cassia County: white, teepee-shaped tuff spires rising below Ibex Peak in the South Hills.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/idaho/teepee-rocks">Trail page</a></li>
@@ -12718,7 +13169,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Glacier National Park</h4>
 <h5>Alpine lake</h5>
 <ul>
-<li><b>53. <a href="https://www.google.com/maps/search/?api=1&query=Iceberg+Lake+Glacier+National+Park">Iceberg Lake</a></b> — Glacier National Park, Many Glacier
+<li><b>55. <a href="https://www.google.com/maps/search/?api=1&query=Iceberg+Lake+Glacier+National+Park">Iceberg Lake</a></b> — Glacier National Park, Many Glacier
 <ul>
 <li><b>Best for:</b> Alpine lake / Hike · Turquoise lake with floating icebergs — One of the ten in Ted&#x27;s &#x27;top 10 hikes after visiting 62 of 63 national parks&#x27; list. Iceberg Lake in Glacier National Park — turquoise water with icebergs floating in it year-round, in the shadow of Mount Wilbur on the Many Glacier side; ~9.6-mile out-and-back from the Swiftcurrent trailhead.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/iceberg-lake-trail--3">Trail page</a></li>
@@ -12736,7 +13187,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>54. <a href="https://www.google.com/maps/search/?api=1&query=Avalanche+Lake+Glacier+National+Park+MT">Avalanche Lake</a></b> — Glacier National Park, West Glacier
+<li><b>56. <a href="https://www.google.com/maps/search/?api=1&query=Avalanche+Lake+Glacier+National+Park+MT">Avalanche Lake</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hike — Caption and tagged location name Avalanche Lake in Glacier National Park. The video pans along a turquoise alpine lake under forested, snow-patched peaks and asks whether this is the best hike in West Glacier.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/avalanche-lake--6">Trail page</a></li>
@@ -12754,7 +13205,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>55. <a href="https://www.google.com/maps/search/?api=1&query=Glacier+National+Park+Glacier+National+Park+MT">Glacier National Park</a></b> — Glacier National Park, West Glacier
+<li><b>57. <a href="https://www.google.com/maps/search/?api=1&query=Glacier+National+Park+Glacier+National+Park+MT">Glacier National Park</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hike — His #1 for hiking, presented as the most beautiful: high-elevation views of long lakes between snow-streaked mountains and hiker footage on alpine trails.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point on the Going-to-the-Sun Road corridor.</li>
@@ -12788,10 +13239,13 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-6cXSS2Lh/">What are your favorite waterfalls?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhGY3xfhgev/">What&#x27;s your favorite place for turquoise water?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>56. <a href="https://www.google.com/maps/search/?api=1&query=Grinnell+Glacier+Trail+Glacier+National+Park+MT">Grinnell Glacier Trail</a></b> — Glacier National Park, West Glacier
+<li><b>58. <a href="https://www.google.com/maps/search/?api=1&query=Grinnell+Glacier+Trail+Glacier+National+Park+MT">Grinnell Glacier Trail</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hike / Many Glacier trail past turquoise lakes to a shrinking glacier — Rated 10/10 in Kelley &amp; Carl&#x27;s honest ratings for Montana &amp; Wyoming hikes — one of the finest trails in Glacier National Park, climbing past Grinnell Lake&#x27;s impossible turquoise water to the glacier itself. Also on their most-rewarding, perfect-hikes and photography lists.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/grinnell-glacier-trail">Trail page</a></li>
@@ -12833,7 +13287,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>57. <a href="https://www.google.com/maps/search/?api=1&query=Highline+Trail+Glacier+National+Park+MT">Highline Trail</a></b> — Glacier National Park, West Glacier
+<li><b>59. <a href="https://www.google.com/maps/search/?api=1&query=Highline+Trail+Glacier+National+Park+MT">Highline Trail</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hike / Glacier&#x27;s signature cliff-edge traverse along the Garden Wall — Rated 9/10 in Kelley &amp; Carl&#x27;s honest ratings for Montana &amp; Wyoming hikes: the Highline Trail traverses the Garden Wall from Logan Pass — wildflowers, cliff-edge ledges with a cable handhold, and constant views. Their photography post pairs it with the Garden Wall and Going-to-the-Sun Road stops.</li>
 <li>Pin is the Logan Pass trailhead/parking point (published trail-guide GPS) where the Highline Trail starts.</li>
@@ -12862,7 +13316,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>58. <a href="https://www.google.com/maps/search/?api=1&query=Mt+Henry+Trail+Glacier+National+Park+MT">Mt Henry Trail</a></b> — Glacier National Park, Glacier National Park
+<li><b>60. <a href="https://www.google.com/maps/search/?api=1&query=Mt+Henry+Trail+Glacier+National+Park+MT">Mt Henry Trail</a></b> — Glacier National Park, Glacier National Park
 <ul>
 <li><b>Best for:</b> Hike / Summit view — Caption names the Mt Henry Trail in Glacier National Park. From the summit, the camera pans across rugged snow-dusted peaks, forested valleys, and a distant turquoise lake as a hiker with trekking poles walks the exposed ridge; on-screen text reads, &#x27;On top of the world...&#x27;</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/glacier-national-park-east-side">Trail page</a></li>
@@ -12874,7 +13328,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>59. <a href="https://www.google.com/maps/search/?api=1&query=Siyeh Pass, Glacier National Park, Montana">Siyeh Pass</a></b> — Glacier National Park, St. Mary
+<li><b>61. <a href="https://www.google.com/maps/search/?api=1&query=Siyeh Pass, Glacier National Park, Montana">Siyeh Pass</a></b> — Glacier National Park, St. Mary
 <ul>
 <li><b>Best for:</b> Hike / High alpine pass through wildflower meadows — The big one: from Siyeh Bend, 2.2 miles east of Logan Pass, the trail climbs through Preston Park&#x27;s wildflower meadows to Siyeh Pass at about 8,000 feet. 8.9 miles out-and-back with about 2,100 feet of climb; continuing 5.6 more miles down to Sunrift Gorge needs a ride, and snow can close the pass.</li>
 <li>Coordinates: annestravels.net GPS list for Siyeh Pass (48.7165, -113.6256667), 8,048 ft; USGS GNIS gap point nearby (48.72064, -113.62886). Trailhead at Siyeh Bend, 2.2 mi east of Logan Pass (48.70145, -113.66959). 8.9 mi out-and-back, ~2,100 ft gain; point-to-point option continues 5.6 mi down to Sunrift Gorge (needs a ride). Snow can close the pass; check trail status first.</li>
@@ -12885,7 +13339,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>60. <a href="https://www.google.com/maps/search/?api=1&query=Sperry+Chalet+Glacier+National+Park+MT">Sperry Chalet</a></b> — Glacier National Park, West Glacier
+<li><b>62. <a href="https://www.google.com/maps/search/?api=1&query=Sperry+Chalet+Glacier+National+Park+MT">Sperry Chalet</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hike — Renata&#x27;s Glacier hike: a 5 AM start from Lake McDonald, a foggy forest climb she calls boring — until the stone Sperry Chalet appears on its cliff, a mountain goat poses nearby, and the scenery turns &#x27;INSANE&#x27;: ice formations, snowfields by a glacier, and her jaw on the floor. Dinner afterwards at the Lake McDonald lodge.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/sperry-chalet-trail">Trail page</a></li>
@@ -12897,7 +13351,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>61. <a href="https://www.google.com/maps/search/?api=1&query=Stanton+Mountain+Glacier+National+Park+MT">Stanton Mountain</a></b> — Glacier National Park, Lake McDonald
+<li><b>63. <a href="https://www.google.com/maps/search/?api=1&query=Stanton+Mountain+Glacier+National+Park+MT">Stanton Mountain</a></b> — Glacier National Park, Lake McDonald
 <ul>
 <li><b>Best for:</b> Hike — Ranked #5, an 8-mile round trip with about 4,500 feet of gain, mostly off-trail on the second half. He stopped short of the summit in snow but had views of Lake McDonald.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/stanton-mountain">Trail page</a></li>
@@ -12905,10 +13359,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/DfF8sFUPES5/">5 National Park Hikes That Tested My Limit</a> by @amorywild (#5 in that reel)</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>62. <a href="https://www.google.com/maps/search/?api=1&query=The+Garden+Wall+Glacier+National+Park+MT">The Garden Wall</a></b> — Glacier National Park, West Glacier
+<li><b>64. <a href="https://www.google.com/maps/search/?api=1&query=The+Garden+Wall+Glacier+National+Park+MT">The Garden Wall</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hike / The Continental Divide arête above the Highline Trail, up to Grinnell Glacier Overlook — On Kelley &amp; Carl&#x27;s most-rewarding-hikes list: the Garden Wall section of the Highline Trail. Their hardest-hikes list gives the full route — 15.2 miles with over 3,400 ft of gain, the best viewpoint requiring a ~1,000 ft climb in 1 mile from the Highline up to the Grinnell Glacier Overlook. Rated 10/10 in their Montana &amp; Wyoming ratings.</li>
 <li>Pin is the published Wikipedia coordinate for the Garden Wall arête along the Continental Divide north of Logan Pass.</li>
@@ -12940,7 +13395,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>63. <a href="https://www.google.com/maps/search/?api=1&query=Trail+of+the+Cedars+Glacier+National+Park+MT">Trail of the Cedars</a></b> — Glacier National Park, West Glacier
+<li><b>65. <a href="https://www.google.com/maps/search/?api=1&query=Trail+of+the+Cedars+Glacier+National+Park+MT">Trail of the Cedars</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hike / Giant trees · Old-growth cedar and hemlock loop at Avalanche Creek — Ranked #1 of the carousel&#x27;s 10 hikes among giant trees: walk beneath western redcedars and hemlocks near Avalanche Creek in Glacier National Park, Montana. The accessible boardwalk loop also passes Avalanche Gorge, where the creek squeezes through polished rock.</li>
 <li>Pin is the published Avalanche Creek / Trail of the Cedars trailhead point on Going-to-the-Sun Road (multiple trail guides agree within ~100 ft).</li>
@@ -12956,7 +13411,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>64. <a href="https://www.google.com/maps/search/?api=1&query=Cracker+Lake+Glacier+National+Park+MT">Cracker Lake</a></b> — Glacier National Park, West Glacier
+<li><b>66. <a href="https://www.google.com/maps/search/?api=1&query=Cracker+Lake+Glacier+National+Park+MT">Cracker Lake</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hiking / Milky-turquoise lake in the Many Glacier valley — One of Kelley &amp; Carl&#x27;s favorite Glacier hikes: Cracker Lake, a long day hike from Many Glacier to an impossibly milky-turquoise lake backed by Mount Siyeh and the Cracker Lake headwall, past an old mine site.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/cracker-lake-trail">Trail page</a></li>
@@ -12971,7 +13426,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>65. <a href="https://www.google.com/maps/search/?api=1&query=Hidden+Lake+Overlook+Glacier+National+Park+MT">Hidden Lake Overlook</a></b> — Glacier National Park, West Glacier
+<li><b>67. <a href="https://www.google.com/maps/search/?api=1&query=Hidden+Lake+Overlook+Glacier+National+Park+MT">Hidden Lake Overlook</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hiking / Logan Pass boardwalk to a mountain-goat overlook — One of Kelley &amp; Carl&#x27;s favorite Glacier hikes (rated 7/10 in their Montana &amp; Wyoming ratings): the Hidden Lake Overlook, a boardwalk-and-trail climb from Logan Pass through alpine meadows — mountain goat country — to the overlook above Hidden Lake and Bearhat Mountain.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/hidden-lake-overlook">Trail page</a></li>
@@ -12997,7 +13452,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>66. <a href="https://www.google.com/maps/search/?api=1&query=Ptarmigan+Tunnel+Glacier+National+Park+MT">Ptarmigan Tunnel</a></b> — Glacier National Park, West Glacier
+<li><b>68. <a href="https://www.google.com/maps/search/?api=1&query=Ptarmigan+Tunnel+Glacier+National+Park+MT">Ptarmigan Tunnel</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Hiking / A 250-foot tunnel through the Ptarmigan Wall — One of Kelley &amp; Carl&#x27;s favorite Glacier hikes: Ptarmigan Tunnel, blasted through the Ptarmigan Wall in 1930 — the trail from Many Glacier passes Ptarmigan Falls and Ptarmigan Lake, then slips through the tunnel to a cliff-edge view down the Belly River valley.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/ptarmigan-tunnel--4">Trail page</a></li>
@@ -13013,7 +13468,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Lake</h5>
 <ul>
-<li><b>67. <a href="https://www.google.com/maps/search/?api=1&query=Lake+McDonald+Glacier+National+Park+MT">Lake McDonald</a></b> — Glacier National Park, West Glacier
+<li><b>69. <a href="https://www.google.com/maps/search/?api=1&query=Lake+McDonald+Glacier+National+Park+MT">Lake McDonald</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Lake / Glacier&#x27;s largest lake — colorful pebbles and mountain reflections — Kelley &amp; Carl say no trip to Glacier is complete without a stop at Lake McDonald — they love the colorful pebbles and clear water, and they end Day 2 of their Glacier itinerary on its shore.</li>
 <li>Coordinates from Wikipedia for Lake McDonald.</li>
@@ -13031,7 +13486,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Scenic drive</h5>
 <ul>
-<li><b>68. <a href="https://www.google.com/maps/search/?api=1&query=Going-to-the-Sun+Road+Glacier+National+Park+MT">Going-to-the-Sun Road</a></b> — Glacier National Park, West Glacier
+<li><b>70. <a href="https://www.google.com/maps/search/?api=1&query=Going-to-the-Sun+Road+Glacier+National+Park+MT">Going-to-the-Sun Road</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Scenic drive — Joyce&#x27;s verdict: &#x27;Breathtaking views — definitely the most beautiful place I&#x27;ve ever been in the US.&#x27; The reel is a love letter to Glacier&#x27;s Going-to-the-Sun Road, the alpine highway over Logan Pass.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -13059,13 +13514,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DfujOFHPor1/">Turquoise water + epic mountain scenery</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Df0CEAchl4T/">5 National Park Moments I&#x27;ll NEVER Forget</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhOBavfPM6M/">This may be the most epic road trip in the USA</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>69. <a href="https://www.google.com/maps/search/?api=1&query=Jackson Glacier Overlook, Glacier National Park, West Glacier, Montana">Jackson Glacier Overlook</a></b> — Glacier National Park, West Glacier
+<li><b>71. <a href="https://www.google.com/maps/search/?api=1&query=Jackson Glacier Overlook, Glacier National Park, West Glacier, Montana">Jackson Glacier Overlook</a></b> — Glacier National Park, West Glacier
 <ul>
 <li><b>Best for:</b> Viewpoint / Glacier view from Going-to-the-Sun Road — One of the can&#x27;t-miss stops on their Going-to-the-Sun Road drive: the east-side overlook with the road&#x27;s best view of a glacier — Jackson Glacier across the St. Mary Valley.</li>
 <li>Coordinates: Mapcarta (OpenStreetMap viewpoint node).</li>
@@ -13076,7 +13532,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>70. <a href="https://www.google.com/maps/search/?api=1&query=Wild+Goose+Island+Lookout+Glacier+National+Park+MT">Wild Goose Island Lookout</a></b> — Glacier National Park, St. Mary
+<li><b>72. <a href="https://www.google.com/maps/search/?api=1&query=Wild+Goose+Island+Lookout+Glacier+National+Park+MT">Wild Goose Island Lookout</a></b> — Glacier National Park, St. Mary
 <ul>
 <li><b>Best for:</b> Viewpoint / The tiny island in St. Mary Lake — Glacier&#x27;s most photographed view — A Day 2 stop on Kelley &amp; Carl&#x27;s Glacier itinerary: the Wild Goose Island Lookout on Going-to-the-Sun Road — the classic view of the tiny island sitting in St. Mary Lake beneath the Lewis Range.</li>
 <li>Coordinates from the NPS place record for Wild Goose Island Overlook.</li>
@@ -13092,7 +13548,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>71. <a href="https://www.google.com/maps/search/?api=1&query=Hidden+Falls+Glacier+National+Park+MT">Hidden Falls (Glacier)</a></b> — Glacier National Park, Logan Pass
+<li><b>73. <a href="https://www.google.com/maps/search/?api=1&query=Hidden+Falls+Glacier+National+Park+MT">Hidden Falls (Glacier)</a></b> — Glacier National Park, Logan Pass
 <ul>
 <li><b>Best for:</b> Waterfall — Amory&#x27;s #4 unique national park waterfall: Hidden Falls in Glacier — a powerful waterfall plunging through a narrow, mossy rock gorge, with snow-capped peaks and evergreens behind it.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/grinnell-lake-trail">Trail page</a></li>
@@ -13105,7 +13561,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>72. <a href="https://www.google.com/maps/search/?api=1&query=Running Eagle Falls, Glacier National Park, Two Medicine, Montana">Running Eagle Falls</a></b> — Glacier National Park, Two Medicine
+<li><b>74. <a href="https://www.google.com/maps/search/?api=1&query=Running Eagle Falls, Glacier National Park, Two Medicine, Montana">Running Eagle Falls</a></b> — Glacier National Park, Two Medicine
 <ul>
 <li><b>Best for:</b> Waterfall / Accessible nature trail — Amory was really impressed by Running Eagle Falls in Glacier, his #4 national park for waterfalls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/running-eagle-falls-trail">Trail page</a></li>
@@ -13117,7 +13573,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>73. <a href="https://www.google.com/maps/search/?api=1&query=St. Mary Falls, Glacier National Park, Montana">St. Mary Falls</a></b> — Glacier National Park, St. Mary
+<li><b>75. <a href="https://www.google.com/maps/search/?api=1&query=St. Mary Falls, Glacier National Park, Montana">St. Mary Falls</a></b> — Glacier National Park, St. Mary
 <ul>
 <li><b>Best for:</b> Waterfall / Bright green pools below a 35-foot falls — A 35-foot waterfall pouring into bright green pools, under half a mile from the St. Mary Falls trailhead on Going-to-the-Sun Road — the first of the reel&#x27;s &#x27;two waterfalls&#x27; on the east side. Continue on to Virginia Falls for the full 3.6-mile round trip; rocks are slick.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/st-mary-and-virginia-falls-trail">Trail page</a></li>
@@ -13130,7 +13586,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>74. <a href="https://www.google.com/maps/search/?api=1&query=Virginia+Falls+Glacier+National+Park+MT">Virginia Falls</a></b> — Glacier National Park, St. Mary
+<li><b>76. <a href="https://www.google.com/maps/search/?api=1&query=Virginia+Falls+Glacier+National+Park+MT">Virginia Falls</a></b> — Glacier National Park, St. Mary
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #1 waterfall, a tall, misty waterfall in a forested valley.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/st-mary-and-virginia-falls-trail">Trail page</a></li>
@@ -13150,7 +13606,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Glacier National Park (Many Glacier)</h4>
 <h5>Hike · Easy lakeside loop in Many Glacier</h5>
 <ul>
-<li><b>75. <a href="https://www.google.com/maps/search/?api=1&query=Swiftcurrent+Lake+Trail+Glacier+National+Park+MT">Swiftcurrent Lake Trail</a></b> — Glacier National Park (Many Glacier), Babb
+<li><b>77. <a href="https://www.google.com/maps/search/?api=1&query=Swiftcurrent+Lake+Trail+Glacier+National+Park+MT">Swiftcurrent Lake Trail</a></b> — Glacier National Park (Many Glacier), Babb
 <ul>
 <li><b>Best for:</b> Hike · Easy lakeside loop in Many Glacier — The reel&#x27;s shortest pick at 2 miles: the easy nature-trail loop around Swiftcurrent Lake in Glacier&#x27;s Many Glacier valley, under Mount Wilbur and past the historic Many Glacier Hotel.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/montana/swiftcurrent-lake-nature-trail">Trail page</a></li>
@@ -13170,7 +13626,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Dinosaur National Monument</h4>
 <h5>Fossils · A building built around a wall of dinosaur bones</h5>
 <ul>
-<li><b>76. <a href="https://www.google.com/maps/search/?api=1&query=Quarry+Exhibit+Hall+Dinosaur+National+Monument">Quarry Exhibit Hall</a></b> — Dinosaur National Monument, Jensen
+<li><b>78. <a href="https://www.google.com/maps/search/?api=1&query=Quarry+Exhibit+Hall+Dinosaur+National+Monument">Quarry Exhibit Hall</a></b> — Dinosaur National Monument, Jensen
 <ul>
 <li><b>Best for:</b> Fossils · A building built around a wall of dinosaur bones — About 30 minutes east of Vernal, a shuttle takes you to the Quarry Exhibit Hall — a building constructed around the sloped rock face where a &#x27;log jam&#x27; of dinosaur bones was found in 1909. Hundreds of thousands of bones were excavated for museums around the world, but the rest were left in place, so you can see — and touch — real fossils where they were buried. You can shuttle back or hike back down for more fossils in the rock formations. The monument spans Utah and Colorado; the quarry is on the Utah side, and the creators wished they&#x27;d had time for more trails and a Green River float.</li>
 </ul>
@@ -13184,7 +13640,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>East Zion (Orderville)</h4>
 <h5>Slot canyon</h5>
 <ul>
-<li><b>77. <a href="https://www.google.com/maps/search/?api=1&query=Crimson+Canyon+East+Zion+Adventures+Orderville">Crimson Canyon</a></b> — East Zion (Orderville), Orderville
+<li><b>79. <a href="https://www.google.com/maps/search/?api=1&query=Crimson+Canyon+East+Zion+Adventures+Orderville">Crimson Canyon</a></b> — East Zion (Orderville), Orderville
 <ul>
 <li><b>Best for:</b> Slot canyon / Guided tour · Antelope-style canyon without the crowds — The reel&#x27;s pitch: people pay hundreds to visit Antelope Canyon, but almost no one knows about this slot canyon near Zion — towering red sandstone walls (100+ ft high, 6–10 ft wide), winding passageways and incredible photo opportunities WITHOUT the crowds. The catch, stated honestly in the reel: Crimson Canyon itself has no entrance fee, but you can&#x27;t access it independently because the route crosses private property — you book a guided tour with a company that has permission. They booked East Zion Adventures and loved it: a ~2-hour trip, UTV ride into the backcountry from Orderville, then a guided hike with short climbs (obstacles up to ~10 ft).</li>
 <li>Pin is the tour meeting point in Orderville (15 E State St — check-in at the Sinclair station coffee shop, per East Zion Adventures&#x27; listings); the canyon itself is on private land reached by UTV and has no public coordinates.</li>
@@ -13199,7 +13655,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Homestead Resort</h4>
 <h5>Hot spring · Swim inside a 55-foot limestone crater</h5>
 <ul>
-<li><b>78. <a href="https://www.google.com/maps/search/?api=1&query=Homestead+Crater+Midway+UT">Homestead Crater</a></b> — Homestead Resort, Midway
+<li><b>80. <a href="https://www.google.com/maps/search/?api=1&query=Homestead+Crater+Midway+UT">Homestead Crater</a></b> — Homestead Resort, Midway
 <ul>
 <li><b>Best for:</b> Hot spring · Swim inside a 55-foot limestone crater — A hidden underground hot spring inside a 55-foot-tall limestone crater: a naturally heated geothermal pool at 90–96°F year-round, about 65 feet deep, that you can soak, swim, snorkel or even scuba dive in. It&#x27;s at the Homestead Resort in Midway, just outside Park City, but day visitors are welcome — $30 per person (the reel notes it was $15 when filmed) for a 60-minute session with about 40 minutes in the water; life jackets are required and provided, and reservations are recommended since weekends fill up.</li>
 </ul>
@@ -13213,7 +13669,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Potash Road (SR-279, Moab)</h4>
 <h5>Arch · Tall, narrow arch visible right from the road</h5>
 <ul>
-<li><b>79. <a href="https://www.google.com/maps/search/?api=1&query=Jug+Handle+Arch+Moab">Jug Handle Arch</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Jug+Handle+Arch+Moab">Jug Handle Arch</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Arch · Tall, narrow arch visible right from the road — Stop #5 on the reel&#x27;s Highway 279 drive: Jug Handle Arch — a tall, narrow arch visible right from the road at the entrance to Long Canyon; park at the signed turn-off and look up.</li>
 <li>Pin at the Jug Handle Arch view area (milepoint-anchored to the Corona Arch trailhead OSM point; UDOT milepost 1.678 measured back from the Potash plant end of SR-279).</li>
@@ -13227,7 +13683,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Dinosaur tracks · Fossil tracksite a short walk from parking</h5>
 <ul>
-<li><b>80. <a href="https://www.google.com/maps/search/?api=1&query=Poison+Spider+Dinosaur+Tracks+Moab">Poison Spider Dinosaur Tracks</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Poison+Spider+Dinosaur+Tracks+Moab">Poison Spider Dinosaur Tracks</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Dinosaur tracks · Fossil tracksite a short walk from parking — Stop #2 on the reel&#x27;s Highway 279 drive: the Poison Spider tracksite — real three-toed Jurassic dinosaur tracks on rock slabs, a short walk from the trailhead parking; viewing tubes in the BLM area line up on a series of fossilized tracks and a petroglyph panel.</li>
 <li>Pin at the Poison Spider trailhead parking, byway mile ~5.9 (milepoint-anchored to the Corona Arch trailhead OSM point).</li>
@@ -13241,7 +13697,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>81. <a href="https://www.google.com/maps/search/?api=1&query=Corona+Arch+Trailhead+Moab">Corona Arch</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Corona+Arch+Trailhead+Moab">Corona Arch</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Hike / Arch · Massive freestanding arch, ladder + cable section — Stop #4 on the reel&#x27;s Highway 279 drive: Corona Arch — a massive freestanding arch (140 by 105 ft, also called Little Rainbow Bridge) on a 3-mile round-trip hike with a short ladder and cable section; the trail also passes Bowtie Arch.</li>
 <li>Pin is the Corona Arch Trailhead (the OSM-listed trailhead point); the arch is at the end of the ~1.5-mile trail.</li>
@@ -13257,7 +13713,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Rock art · Ancient petroglyphs at a marked roadside pullout</h5>
 <ul>
-<li><b>82. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Road+Petroglyphs+Moab">Potash Road Petroglyph Panel</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Road+Petroglyphs+Moab">Potash Road Petroglyph Panel</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Rock art · Ancient petroglyphs at a marked roadside pullout — Stop #1 on the reel&#x27;s Highway 279 drive: an ancient petroglyph panel right along the road, with a marked pullout so you can see the rock art without hiking — dozens of carvings (bighorn sheep, hunters, spirals) on the varnished cliff, with BLM interpretive signs.</li>
 <li>Pin at byway mile ~5.0, the &#x27;Indian Writing&#x27; pullout (milepoint-anchored to the Corona Arch trailhead OSM point).</li>
@@ -13271,7 +13727,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Rock climbing</h5>
 <ul>
-<li><b>83. <a href="https://www.google.com/maps/search/?api=1&query=Wall+Street+Potash+Road+Moab">Wall Street (Potash Road)</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Wall+Street+Potash+Road+Moab">Wall Street (Potash Road)</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Rock climbing / Scenic drive · Sheer sandstone walls at the pavement — Stop #3 on the reel&#x27;s Highway 279 drive: &#x27;Wall Street&#x27; — sheer sandstone walls rising right next to the pavement where you can watch climbers in action. It&#x27;s Moab&#x27;s most famous roadside climbing zone, a thousand-foot wall running alongside the Colorado River gorge.</li>
 <li>Pin at byway mile ~4.3, where Wall Street begins (milepoint-anchored to the Corona Arch trailhead OSM point).</li>
@@ -13285,7 +13741,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint · Bright blue evaporation ponds at the end of the route</h5>
 <ul>
-<li><b>84. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Evaporation+Ponds+Moab">Potash Evaporation Ponds</a></b> — Potash Road (SR-279, Moab), Moab
+<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Potash+Evaporation+Ponds+Moab">Potash Evaporation Ponds</a></b> — Potash Road (SR-279, Moab), Moab
 <ul>
 <li><b>Best for:</b> Viewpoint · Bright blue evaporation ponds at the end of the route — Stop #6 on the reel&#x27;s Highway 279 drive: the Potash Ponds — bright blue evaporation ponds near the end of the route, best seen from above (they&#x27;re the Intrepid Potash mine&#x27;s solar evaporation ponds; the paved road ends further on and the route continues on dirt toward Thelma &amp; Louise Point and the Shafer Trail into Canyonlands).</li>
 </ul>
@@ -13302,7 +13758,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Devils Tower National Monument</h4>
 <h5>Road trip stop</h5>
 <ul>
-<li><b>85. <a href="https://www.google.com/maps/search/?api=1&query=Devils+Tower+National+Monument+WY">Devils Tower National Monument</a></b> — Devils Tower National Monument, Hulett
+<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Devils+Tower+National+Monument+WY">Devils Tower National Monument</a></b> — Devils Tower National Monument, Hulett
 <ul>
 <li><b>Best for:</b> Road trip stop — Stop 3 on @funsizewanderer&#x27;s 9-day South Dakota &amp; North Dakota road-trip loop out of Rapid City: Day 6 — treated as its own stop on the transfer back to the Black Hills.</li>
 <li>Coordinates verified against OpenStreetMap.</li>
@@ -13319,7 +13775,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Grand Teton National Park</h4>
 <h5>Hike</h5>
 <ul>
-<li><b>86. <a href="https://www.google.com/maps/search/?api=1&query=Cascade+Canyon+Trail+Grand+Teton">Cascade Canyon</a></b> — Grand Teton National Park, Moose
+<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Cascade+Canyon+Trail+Grand+Teton">Cascade Canyon</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Hike / Canyon · River valley under the towering Tetons — One of the ten in Ted&#x27;s &#x27;top 10 hikes after visiting 62 of 63 national parks&#x27; list. Cascade Canyon in Grand Teton — a river valley running straight into the towering Teton wall, reached by the Jenny Lake boat shuttle or the Jenny Lake loop.</li>
 </ul>
@@ -13340,7 +13796,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>87. <a href="https://www.google.com/maps/search/?api=1&query=Delta+Lake+Grand+Teton+National+Park+WY">Delta Lake</a></b> — Grand Teton National Park, Moose
+<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Delta+Lake+Grand+Teton+National+Park+WY">Delta Lake</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Hike / Off-trail scramble to a milky-turquoise glacial lake under the Grand Teton — Rated 9/10 in Kelley &amp; Carl&#x27;s Montana &amp; Wyoming ratings. Their hardest-hikes list: 8 miles with 2,300 ft of gain, and about a mile of unmaintained trail — loose rocks and dirt, unsteady and extremely steep — to reach the milky turquoise lake beneath the Grand Teton.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/delta-lake-via-lupine-meadows-access">Trail page</a></li>
@@ -13379,7 +13835,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>88. <a href="https://www.google.com/maps/search/?api=1&query=Inspiration+Point+Grand+Teton+National+Park+WY">Inspiration Point</a></b> — Grand Teton National Park, Moose
+<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Inspiration+Point+Grand+Teton+National+Park+WY">Inspiration Point</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Hiking / Jenny Lake&#x27;s west-shore overlook — Rated 6/10 in Kelley &amp; Carl&#x27;s Montana &amp; Wyoming hike ratings: Inspiration Point, the rocky perch 7,200 feet up above Jenny Lake&#x27;s west shore, reached by the Jenny Lake boat shuttle and the Hidden Falls trail (not the Bryce Canyon or Anacapa overlooks of the same name).</li>
 <li>Coordinates from the NPS place record.</li>
@@ -13391,7 +13847,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>89. <a href="https://www.google.com/maps/search/?api=1&query=Phelps+Lake+Grand+Teton+National+Park+WY">Phelps Lake</a></b> — Grand Teton National Park, Moose
+<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Phelps+Lake+Grand+Teton+National+Park+WY">Phelps Lake</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Hiking / Alpine lake below Death Canyon, with a jumping rock — One of Kelley &amp; Carl&#x27;s favorite Grand Teton hikes in their Teton-vs-Yellowstone reel: Phelps Lake, a deep-blue glacial lake at the mouth of Death Canyon — famous for its shoreline jumping rock — reached from the Laurance S. Rockefeller Preserve or Death Canyon trailheads.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/phelps-lake-via-valley-trail">Trail page</a></li>
@@ -13401,10 +13857,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/reel/DXpDrAkD8Bu/">Why we prefer Grand Teton over Yellowstone</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DMnVvO2Mh4q/">The perfect 2-day Grand Teton itinerary</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>90. <a href="https://www.google.com/maps/search/?api=1&query=Taggart+Lake+Grand+Teton+National+Park+WY">Taggart Lake</a></b> — Grand Teton National Park, Moose
+<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=Taggart+Lake+Grand+Teton+National+Park+WY">Taggart Lake</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Hiking / Mirror lake under the Teton Range — On Kelley &amp; Carl&#x27;s mountain-lovers list for Grand Teton: Taggart Lake, an easy 3-mile round trip to a glassy lake reflecting the Cathedral Group — one of the park&#x27;s best short hikes.</li>
 <li>Coordinates are the NPS Taggart Lake Trailhead place record.</li>
@@ -13423,7 +13880,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Sunrise</h5>
 <ul>
-<li><b>91. <a href="https://www.google.com/maps/search/?api=1&query=Blacktail Ponds Overlook, Grand Teton National Park, Moose, Wyoming">Blacktail Ponds Overlook</a></b> — Grand Teton National Park, Moose
+<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Blacktail Ponds Overlook, Grand Teton National Park, Moose, Wyoming">Blacktail Ponds Overlook</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Sunrise / Teton reflections over the Snake River ponds — A sunrise pick in their two-day Grand Teton itinerary: the pullout above Blacktail Ponds, where the Snake River oxbows mirror the Tetons and moose feed at dawn.</li>
 <li>Coordinates: USGS GNIS feature point.</li>
@@ -13441,7 +13898,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Trailhead</h5>
 <ul>
-<li><b>92. <a href="https://www.google.com/maps/search/?api=1&query=Lupine Meadows, Grand Teton National Park, Moose, Wyoming">Lupine Meadows</a></b> — Grand Teton National Park, Moose
+<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Lupine Meadows, Grand Teton National Park, Moose, Wyoming">Lupine Meadows</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Trailhead / Delta Lake and Grand Teton climbs — Kelley &amp; Carl&#x27;s Grand Teton parking tip: catch sunrise at an overlook, then find a spot at Jenny Lake or Lupine Meadows — the busy trailhead for Delta Lake, Surprise and Amphitheater Lakes, and the Grand Teton climb.</li>
 <li>Coordinates: NPS place record (43.734655, -110.741513).</li>
@@ -13455,7 +13912,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>View</h5>
 <ul>
-<li><b>93. <a href="https://www.google.com/maps/search/?api=1&query=Jenny+Lake+Grand+Teton+National+Park+WY">Jenny Lake</a></b> — Grand Teton National Park, Jenny Lake
+<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Jenny+Lake+Grand+Teton+National+Park+WY">Jenny Lake</a></b> — Grand Teton National Park, Jenny Lake
 <ul>
 <li><b>Best for:</b> View — Ranked #1 for views, highlighted by the clear lake reflecting the snow-capped Teton peaks.</li>
 </ul>
@@ -13473,7 +13930,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>94. <a href="https://www.google.com/maps/search/?api=1&query=Mormon+Row+Grand+Teton+National+Park+WY">Mormon Row</a></b> — Grand Teton National Park, Moose
+<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Mormon+Row+Grand+Teton+National+Park+WY">Mormon Row</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Viewpoint / Historic homestead barns beneath the Tetons — Kelley &amp; Carl&#x27;s Grand Teton photography pick pairs sunrise at Schwabacher Landing with Mormon Row — the historic Mormon homestead barns (including the famous T.A. Moulton Barn) lined up beneath the Teton Range.</li>
 <li>Pin is the OSM Mormon Row road point through the historic district on Antelope Flats.</li>
@@ -13490,7 +13947,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>95. <a href="https://www.google.com/maps/search/?api=1&query=Oxbow+Bend+Grand+Teton+National+Park+WY">Oxbow Bend</a></b> — Grand Teton National Park, Moose
+<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=Oxbow+Bend+Grand+Teton+National+Park+WY">Oxbow Bend</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Viewpoint / Mount Moran reflected in the Snake River — A must-see on Kelley &amp; Carl&#x27;s Great American West road trip: Oxbow Bend, where the Snake River slows into a mirror for Mount Moran — a sunrise favorite and a reliable spot for moose, pelicans and trumpeter swans.</li>
 <li>Coordinates from the Oxbow Bend place record.</li>
@@ -13506,7 +13963,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>96. <a href="https://www.google.com/maps/search/?api=1&query=Schwabacher+Landing+Grand+Teton+National+Park+WY">Schwabacher Landing</a></b> — Grand Teton National Park, Moose
+<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Schwabacher+Landing+Grand+Teton+National+Park+WY">Schwabacher Landing</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Viewpoint / Snake River reflection of the Teton Range — On Kelley &amp; Carl&#x27;s &#x27;high reward with little effort&#x27; overlooks list: &#x27;so incredibly magical at sunrise! Just be aware, this is very popular at sunrise so you will not be alone.&#x27; Their photography post also names Schwabacher Landing as a Grand Teton sunrise spot.</li>
 <li>Pin is the OSM Schwabacher Landing parking point on US-191.</li>
@@ -13533,7 +13990,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>97. <a href="https://www.google.com/maps/search/?api=1&query=Snake River Overlook, Grand Teton National Park, Moose, Wyoming">Snake River Overlook</a></b> — Grand Teton National Park, Moose
+<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=Snake River Overlook, Grand Teton National Park, Moose, Wyoming">Snake River Overlook</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Viewpoint / Ansel Adams&#x27; Tetons and Snake River vantage — On their Grand Teton viewpoint list: the turnout where Ansel Adams shot &#x27;The Tetons and the Snake River&#x27; in 1942 — the same river bend, now framed by grown-in trees.</li>
 <li>Coordinates: parksandtrips published GPS for the overlook.</li>
@@ -13548,7 +14005,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>98. <a href="https://www.google.com/maps/search/?api=1&query=Hidden+Falls+Grand+Teton+National+Park+WY">Hidden Falls</a></b> — Grand Teton National Park, Jenny Lake
+<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=Hidden+Falls+Grand+Teton+National+Park+WY">Hidden Falls</a></b> — Grand Teton National Park, Jenny Lake
 <ul>
 <li><b>Best for:</b> Waterfall — Ranked #4 waterfall, a powerful cascade surrounded by evergreen trees and rocky terrain.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/hidden-falls-trail--2">Trail page</a></li>
@@ -13569,7 +14026,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Wildlife</h5>
 <ul>
-<li><b>99. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Teton+National+Park+Grand+Teton+National+Park+WY">Grand Teton National Park</a></b> — Grand Teton National Park, Moose
+<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Teton+National+Park+Grand+Teton+National+Park+WY">Grand Teton National Park</a></b> — Grand Teton National Park, Moose
 <ul>
 <li><b>Best for:</b> Wildlife — His #5 in &#x27;My Top 5 National Parks For Wildlife Viewing&#x27;: a moose grazing by a roadside fence, a porcupine in brush, and a herd of bison in an open field.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point near the park&#x27;s centre.</li>
@@ -13601,6 +14058,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhOBavfPM6M/">This may be the most epic road trip in the USA</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -13608,7 +14068,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <h4>Yellowstone National Park</h4>
 <h5>Geyser</h5>
 <ul>
-<li><b>100. <a href="https://www.google.com/maps/search/?api=1&query=Grotto+Geyser+Yellowstone+National+Park+WY">Grotto Geyser</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Grotto+Geyser+Yellowstone+National+Park+WY">Grotto Geyser</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Geyser — Day 1: Grotto Geyser, on the same Upper Geyser Basin walk as Old Faithful and Morning Glory Pool.</li>
 </ul>
@@ -13618,7 +14078,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>101. <a href="https://www.google.com/maps/search/?api=1&query=Old+Faithful+Yellowstone+National+Park+WY">Old Faithful</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=Old+Faithful+Yellowstone+National+Park+WY">Old Faithful</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Geyser — Day 1 of his 6-day Yellowstone recap: the south entrance, then Old Faithful erupting in the Upper Geyser Basin.</li>
 <li>Pin is the Old Faithful Inn point: Nominatim resolves &#x27;Old Faithful&#x27; to the visitor complex, ~250 m from the geyser cone.</li>
@@ -13639,7 +14099,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Geyser basin</h5>
 <ul>
-<li><b>102. <a href="https://www.google.com/maps/search/?api=1&query=Norris+Geyser+Basin+Yellowstone+National+Park+WY">Norris Geyser Basin</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=Norris+Geyser+Basin+Yellowstone+National+Park+WY">Norris Geyser Basin</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Geyser basin — Day 3: Norris Geyser Basin, visited with Artists Paint Pots and Gibbon Falls.</li>
 <li>Pin is the basin&#x27;s attraction point by the Norris Museum area.</li>
@@ -13652,7 +14112,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>103. <a href="https://www.google.com/maps/search/?api=1&query=West+Thumb+Geyser+Basin+Yellowstone+National+Park+WY">West Thumb Geyser Basin</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=West+Thumb+Geyser+Basin+Yellowstone+National+Park+WY">West Thumb Geyser Basin</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Geyser basin — Day 5: West Thumb Geyser Basin on the shore of Yellowstone Lake.</li>
 </ul>
@@ -13670,7 +14130,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hike</h5>
 <ul>
-<li><b>104. <a href="https://www.google.com/maps/search/?api=1&query=Avalanche Peak Trail, Yellowstone National Park, Yellowstone National Park, Wyoming">Avalanche Peak Trail</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Avalanche Peak Trail, Yellowstone National Park, Yellowstone National Park, Wyoming">Avalanche Peak Trail</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Hike / Strenuous summit over Yellowstone Lake — Named among the other Yellowstone areas to check out with more time: the Avalanche Peak Trail, a steep 2,100-ft climb in 2.1 mi from the Eleanor Lake pullout to a 10,562-ft summit over Yellowstone Lake (NPS).</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/avalanche-peak">Trail page</a></li>
@@ -13682,7 +14142,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>105. <a href="https://www.google.com/maps/search/?api=1&query=Bunsen+Peak+Yellowstone+National+Park+WY">Bunsen Peak</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Bunsen+Peak+Yellowstone+National+Park+WY">Bunsen Peak</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Hike / Summit — Day 4: a hike up Bunsen Peak for mountain views, on the Mammoth Hot Springs day.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/bunsen-peak">Trail page</a></li>
@@ -13696,7 +14156,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hiking</h5>
 <ul>
-<li><b>106. <a href="https://www.google.com/maps/search/?api=1&query=Upper+Geyser+Basin+Yellowstone+National+Park+WY">Upper Geyser Basin</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Upper+Geyser+Basin+Yellowstone+National+Park+WY">Upper Geyser Basin</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Hiking / Old Faithful and the world&#x27;s densest geyser field — Kelley &amp; Carl&#x27;s favorite Yellowstone hike: the Upper Geyser Basin — a 3.2-mile, nearly flat boardwalk-and-trail loop past Old Faithful, Grand Geyser, Riverside Geyser and Morning Glory Pool through the largest concentration of geysers on Earth.</li>
 </ul>
@@ -13714,7 +14174,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Hot spring</h5>
 <ul>
-<li><b>107. <a href="https://www.google.com/maps/search/?api=1&query=Artists+Paint+Pots+Yellowstone+National+Park+WY">Artists Paint Pots</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Artists+Paint+Pots+Yellowstone+National+Park+WY">Artists Paint Pots</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Hot spring — Day 3: Artists Paint Pots, on the Norris / Gibbon Falls day of the trip.</li>
 <li>Park signage and OSM spell the name &#x27;Artists Paintpots&#x27; (one word); the candidate&#x27;s spelling is kept.</li>
@@ -13725,7 +14185,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>108. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Prismatic+Spring+Yellowstone+National+Park+WY">Grand Prismatic Spring</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Grand+Prismatic+Spring+Yellowstone+National+Park+WY">Grand Prismatic Spring</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Hot spring / View — Day 2: Grand Prismatic Spring seen from both ground level and the overlook.</li>
 </ul>
@@ -13746,7 +14206,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>109. <a href="https://www.google.com/maps/search/?api=1&query=Mammoth+Hot+Springs+Yellowstone+National+Park+WY">Mammoth Hot Springs</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Mammoth+Hot+Springs+Yellowstone+National+Park+WY">Mammoth Hot Springs</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Hot spring / Terraces — Day 4: the Mammoth Hot Springs terraces; the day also brought three grizzly bears grazing.</li>
 </ul>
@@ -13759,7 +14219,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>110. <a href="https://www.google.com/maps/search/?api=1&query=Morning+Glory+Pool+Yellowstone+National+Park+WY">Morning Glory Pool</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Morning+Glory+Pool+Yellowstone+National+Park+WY">Morning Glory Pool</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Hot spring — Day 1: Morning Glory Pool, visited on the Upper Geyser Basin loop with Old Faithful and Grotto Geyser.</li>
 </ul>
@@ -13779,7 +14239,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Lake</h5>
 <ul>
-<li><b>111. <a href="https://www.google.com/maps/search/?api=1&query=Clear Lake, Yellowstone National Park, Canyon Village, Wyoming">Clear Lake</a></b> — Yellowstone National Park, Canyon Village
+<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Clear Lake, Yellowstone National Park, Canyon Village, Wyoming">Clear Lake</a></b> — Yellowstone National Park, Canyon Village
 <ul>
 <li><b>Best for:</b> Lake / Coyote watching — Where Amory saw a coyote in Yellowstone: the Clear Lake trail.</li>
 <li>Coordinates: USGS GNIS Clear Lake, Park County (44.71360, -110.47973).</li>
@@ -13790,7 +14250,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>112. <a href="https://www.google.com/maps/search/?api=1&query=Trout+Lake+Yellowstone+National+Park+WY">Trout Lake</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=Trout+Lake+Yellowstone+National+Park+WY">Trout Lake</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Lake / Hike — Day 6: Trout Lake, hiked on the Lamar Valley day.</li>
 <li>The Trout Lake by Pebble Creek in the park&#x27;s northeast, verified inside the park boundary — several other Wyoming Trout Lakes exist and were rejected by a park-bounded search.</li>
@@ -13799,10 +14259,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/reel/DeMSJA-BRoo/">Everything We Did in Yellowstone — 6-Day Trip Recap</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhDochghdNG/">What animals have you seen in Yellowstone?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>113. <a href="https://www.google.com/maps/search/?api=1&query=Yellowstone+Lake+Yellowstone+National+Park+WY">Yellowstone Lake</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Yellowstone+Lake+Yellowstone+National+Park+WY">Yellowstone Lake</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Lake / View — Day 5: Yellowstone Lake, visited with West Thumb Geyser Basin and the Mud Volcano area.</li>
 </ul>
@@ -13817,7 +14278,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Thermal area</h5>
 <ul>
-<li><b>114. <a href="https://www.google.com/maps/search/?api=1&query=Mud+Volcano+Yellowstone+National+Park+WY">Mud Volcano</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Mud+Volcano+Yellowstone+National+Park+WY">Mud Volcano</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Thermal area — Day 5: the steaming Mud Volcano thermal area.</li>
 </ul>
@@ -13830,7 +14291,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>View</h5>
 <ul>
-<li><b>115. <a href="https://www.google.com/maps/search/?api=1&query=Artist+Point+Yellowstone+National+Park+WY">Artist Point</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Artist+Point+Yellowstone+National+Park+WY">Artist Point</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> View / Waterfall — His #2 viewpoint: the Lower Falls of the Yellowstone River cascading through the colorful canyon.</li>
 </ul>
@@ -13845,13 +14306,14 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DPCRIpqCdVu/">10 of the best national park waterfalls</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DM5eFh2sswZ/">How to see Yellowstone in just one day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DMvJSKosIei/">One day in Yellowstone — and yes, Old Faithful is overrated</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
 </ul>
 <h5>Viewpoint</h5>
 <ul>
-<li><b>116. <a href="https://www.google.com/maps/search/?api=1&query=Grand Canyon of the Yellowstone, Yellowstone National Park, Yellowstone National Park, Wyoming">Grand Canyon of the Yellowstone</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Grand Canyon of the Yellowstone, Yellowstone National Park, Yellowstone National Park, Wyoming">Grand Canyon of the Yellowstone</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Viewpoint / Lower Falls and yellow canyon walls — Stop 1 on Kelley &amp; Carl&#x27;s 1-day Yellowstone itinerary: the morning view of the Grand Canyon of the Yellowstone, with the river and the 308-ft Lower Falls from the canyon rims.</li>
 <li>Coordinates: Wikipedia, Artist Point (44.72111, -110.47944) — the classic south-rim viewpoint over the canyon and Lower Falls.</li>
@@ -13866,7 +14328,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Waterfall</h5>
 <ul>
-<li><b>117. <a href="https://www.google.com/maps/search/?api=1&query=Fairy+Falls+Yellowstone+National+Park+WY">Fairy Falls</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Fairy+Falls+Yellowstone+National+Park+WY">Fairy Falls</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Waterfall — Day 2: Fairy Falls, hiked on the same outing as the Grand Prismatic Spring overlook.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/fairy-falls--4">Trail page</a></li>
@@ -13879,7 +14341,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>118. <a href="https://www.google.com/maps/search/?api=1&query=Firehole+Falls+Yellowstone+National+Park+WY">Firehole Falls</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Firehole+Falls+Yellowstone+National+Park+WY">Firehole Falls</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Waterfall — Day 1: Firehole Falls, after the geyser basin, on a day that also featured bison including a calf.</li>
 </ul>
@@ -13890,7 +14352,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>119. <a href="https://www.google.com/maps/search/?api=1&query=Gibbon+Falls+Yellowstone+National+Park+WY">Gibbon Falls</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Gibbon+Falls+Yellowstone+National+Park+WY">Gibbon Falls</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Waterfall — Day 3: Gibbon Falls, roadside falls visited with Norris Geyser Basin and Artists Paint Pots.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/gibbon-falls">Trail page</a></li>
@@ -13902,7 +14364,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>120. <a href="https://www.google.com/maps/search/?api=1&query=Lower+Yellowstone+Falls+Yellowstone+National+Park+WY">Lower Yellowstone Falls</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Lower+Yellowstone+Falls+Yellowstone+National+Park+WY">Lower Yellowstone Falls</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Waterfall — His #3 waterfall: Lower Yellowstone Falls, shown plunging into the Grand Canyon of the Yellowstone between colorful canyon walls.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/brink-of-the-lower-falls">Trail page</a></li>
@@ -13921,7 +14383,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>121. <a href="https://www.google.com/maps/search/?api=1&query=Undine+Falls+Yellowstone+National+Park+WY">Undine Falls</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Undine+Falls+Yellowstone+National+Park+WY">Undine Falls</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Waterfall — Day 6: Undine Falls, on the final day that also brought a black bear near the roadside.</li>
 <li>🥾 AllTrails: <a href="https://www.alltrails.com/trail/us/wyoming/upper-and-lower-undine-falls">Trail page</a></li>
@@ -13933,7 +14395,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>122. <a href="https://www.google.com/maps/search/?api=1&query=Upper Yellowstone Falls, Yellowstone National Park, Canyon Village, Wyoming">Upper Yellowstone Falls</a></b> — Yellowstone National Park, Canyon Village
+<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Upper Yellowstone Falls, Yellowstone National Park, Canyon Village, Wyoming">Upper Yellowstone Falls</a></b> — Yellowstone National Park, Canyon Village
 <ul>
 <li><b>Best for:</b> Waterfall / Canyon brink — The 109-foot Upper Falls in Amory&#x27;s #3 national park for waterfalls, Yellowstone.</li>
 <li>Coordinates: Wikipedia list of Yellowstone waterfalls, Upper Falls (44.71278, -110.49944).</li>
@@ -13944,7 +14406,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>123. <a href="https://www.google.com/maps/search/?api=1&query=Wraith Falls, Yellowstone National Park, Mammoth Hot Springs, Wyoming">Wraith Falls</a></b> — Yellowstone National Park, Mammoth Hot Springs
+<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Wraith Falls, Yellowstone National Park, Mammoth Hot Springs, Wyoming">Wraith Falls</a></b> — Yellowstone National Park, Mammoth Hot Springs
 <ul>
 <li><b>Best for:</b> Waterfall / Short hike — One of Amory&#x27;s Yellowstone waterfalls in his #3 national park for waterfalls.</li>
 <li>Coordinates: Wikipedia list of Yellowstone waterfalls, Wraith Falls (44.93722, -110.62361).</li>
@@ -13958,7 +14420,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 <h5>Wildlife</h5>
 <ul>
-<li><b>124. <a href="https://www.google.com/maps/search/?api=1&query=Hayden+Valley+Yellowstone+National+Park+WY">Hayden Valley</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=Hayden+Valley+Yellowstone+National+Park+WY">Hayden Valley</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Wildlife / Premier Yellowstone valley for bears, bison and river wildlife — Hayden Valley is one of the must-sees in Kelley &amp; Carl&#x27;s best-water parks feature on Yellowstone — and the valley where they photographed the grizzly in their Dakotas–Wyoming–Montana wildlife post.</li>
 <li>Coordinates from the USGS GNIS record via TopoQuest.</li>
@@ -13975,7 +14437,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>125. <a href="https://www.google.com/maps/search/?api=1&query=Lamar+Valley+Yellowstone+National+Park+WY">Lamar Valley</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Lamar+Valley+Yellowstone+National+Park+WY">Lamar Valley</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Wildlife — Day 6: Lamar Valley, where distant wolves were spotted — the wildlife finale of the trip.</li>
 <li>Pin is OSM&#x27;s Lamar Valley locality point in the valley&#x27;s eastern half.</li>
@@ -13991,10 +14453,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgY3MlavZv7/">When you only have 1 day in Yellowstone</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhOBavfPM6M/">This may be the most epic road trip in the USA</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhDochghdNG/">What animals have you seen in Yellowstone?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
-<li><b>126. <a href="https://www.google.com/maps/search/?api=1&query=LeHardy+Rapids+Yellowstone+National+Park+WY">LeHardy Rapids</a></b> — Yellowstone National Park, Yellowstone National Park
+<li><b>128. <a href="https://www.google.com/maps/search/?api=1&query=LeHardy+Rapids+Yellowstone+National+Park+WY">LeHardy Rapids</a></b> — Yellowstone National Park, Yellowstone National Park
 <ul>
 <li><b>Best for:</b> Wildlife / Rapids — Day 5: LeHardy Rapids, where he watched harlequin ducks in the rapids.</li>
 </ul>
@@ -14005,7 +14468,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 </ul>
 </details>
 </li>
-<li><b>127. <a href="https://www.google.com/maps/search/?api=1&query=Yellowstone+National+Park+Yellowstone+National+Park+WY">Yellowstone National Park</a></b> — Yellowstone National Park, Gardiner
+<li><b>129. <a href="https://www.google.com/maps/search/?api=1&query=Yellowstone+National+Park+Yellowstone+National+Park+WY">Yellowstone National Park</a></b> — Yellowstone National Park, Gardiner
 <ul>
 <li><b>Best for:</b> Wildlife — His #1 for wildlife, described as the most diverse: bison including a calf, an elk grazing, multiple grizzly bears foraging, distant wolves in a meadow, a pronghorn antelope, bighorn sheep by a road, a marmot on rocks, harlequin ducks in rapids, and a black bear crossing pavement.</li>
 <li>Park-level pin is the park&#x27;s Nominatim point near the Canyon area.</li>
@@ -14039,6 +14502,10 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg-6cXSS2Lh/">What are your favorite waterfalls?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhDochghdNG/">What animals have you seen in Yellowstone?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhJKxOcBKtV/">Bear things…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -14521,6 +14988,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -14556,6 +15025,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Df5K0FFO__V/">5 National Park Hikes That Transcended My Expectations</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgY0PFVP1NN/">The least visited national park in California?!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -14774,6 +15244,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgeHUtIhCdB/">7 iconic hikes in Death Valley</a> by @gwynandami</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -15480,6 +15953,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/De9cpsdpbBx/">5 National Park Sunrises That Blew My Mind</a> by @amorywild (#5 in that reel)</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -15567,6 +16041,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Df-nZW-B5lV/">Top 5 National Parks For Kids</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/Dgf8ucLln42/">Save for your winter National Park adventures!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/p/DgnVmNQlnwd/">After Visiting ALL 18 National Parks in the Southwest, Here&#x27;s Our Awards</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -15661,6 +16138,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/DepK7AbMgFF/">Guess the National Park game — Ella Falls</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -15732,6 +16210,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg0eKPgPGG3/">Can I pet that dawg?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -15871,6 +16351,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DfseAkVCdgn/">The Ultimate List of Underrated US National Parks</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -15952,6 +16433,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -16491,6 +16973,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhMPtgph2SX/">What&#x27;s your favorite National Park cave?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -16756,6 +17241,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -16958,6 +17444,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg6GZU8PI6k/">Feeling small next to the largest trees in the world</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -16979,6 +17467,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6GZU8PI6k/">Feeling small next to the largest trees in the world</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -17211,6 +17700,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Ddpitf0BMb-/">Top 5 National Park Hikes</a> by @amorywild (#3 in that reel)</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgfgpk4BQ_N/">Our 3 Day Yosemite Hiking Itinerary</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -17322,6 +17812,10 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-6cXSS2Lh/">What are your favorite waterfalls?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -17677,6 +18171,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/p/DgJSQ57G7_d/">Ranking the states with the best waterfalls in the USA</a> by @hewandersusa</li>
 <li><a href="https://www.instagram.com/reel/Dgfgpk4BQ_N/">Our 3 Day Yosemite Hiking Itinerary</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg-6cXSS2Lh/">What are your favorite waterfalls?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -17930,6 +18425,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/p/DgspKMBFtzy/">US National Parks You Can Literally See In One Day</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-rAb0vpfZ/">One of the best US Road Trips</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -18593,6 +19089,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg-6cXSS2Lh/">What are your favorite waterfalls?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhGY3xfhgev/">What&#x27;s your favorite place for turquoise water?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -18958,6 +19456,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg2nZbBvZka/">One of the most beautiful US Road Trips</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhGY3xfhgev/">What&#x27;s your favorite place for turquoise water?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -18972,6 +19473,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DerSq5htCWS/">My Top 5 Awe-Inspiring National Park Hikes</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Ddpitf0BMb-/">Top 5 National Park Hikes</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DfpQThCP9-8/">Top 5 National Park Road Trips</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19222,6 +19724,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/reel/De1w6B2hSzz/">5 National Park Hikes That Blew My Mind</a> by @amorywild (#3 in that reel)</li>
 <li><a href="https://www.instagram.com/reel/DfpQThCP9-8/">Top 5 National Park Road Trips</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19332,6 +19835,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg2nZbBvZka/">One of the most beautiful US Road Trips</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19363,6 +19871,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/DgK1tuyqcp-/">Where I would go in Washington State — a local&#x27;s list</a> by @betweenthepine</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19687,6 +20196,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg0bXp9hDBG/">Have you or would you?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19715,6 +20227,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg2zfVevBvi/">Share with who you want to visit Alaska with!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19730,6 +20244,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/DfnfXAth7Oa/">5 National Park Views Worth Turning For</a> by @amorywild (#1 in that reel)</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19757,6 +20272,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19822,6 +20339,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dg2zfVevBvi/">Share with who you want to visit Alaska with!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg52CKUvHJ3/">ALL THE DETAILS</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO8l-lhf2P/">The last 3 got me…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19838,6 +20358,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <ul>
 <li><a href="https://www.instagram.com/p/DgdF_AxFiJp/">December is when Alaska bear trips are won</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg52CKUvHJ3/">ALL THE DETAILS</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhbRk_vPCD-/">Promise we&#x27;ll go to Alaska for the bears someday?</a> by @kelleyandcarlsadventures</li>
 </ul>
 </details>
 </li>
@@ -19885,6 +20406,11 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO8l-lhf2P/">The last 3 got me…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhbRk_vPCD-/">Promise we&#x27;ll go to Alaska for the bears someday?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -19987,6 +20513,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/Dg2zfVevBvi/">Share with who you want to visit Alaska with!</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20060,6 +20588,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhO83sWP0lC/">Share with the animal lover in your life</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhGY3xfhgev/">What&#x27;s your favorite place for turquoise water?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20107,6 +20637,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg_wdoLP9US/">Talk about incredibly underrated national parks</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20121,6 +20653,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/p/De0Uuigv9sW/">Save these places for Lake Clark National Park!</a> by @funsizewanderer</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20156,6 +20690,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DfV4abJNf5o/">How To Visit All 8 Alaskan National Parks</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgc-T1oh7Vt/">Our route to visit all 64 National Parks in 325 days, Part 2</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhVWbrrpEHi/">Where have you seen bears this year?</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20502,6 +21038,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgydLYLPBjS/">Share with who you want to visit Alaska with!</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/Dg6EeASvinf/">How many national parks did you visit in 2026?</a> by @kelleyandcarlsadventures</li>
 <li><a href="https://www.instagram.com/reel/DhDvbj-v-Bz/">Do you agree or disagree?</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/p/DhYaEENlu-z/">Nothing better than a national park road trip</a> by @kelleyandcarlsadventures</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20532,6 +21071,9 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg8JJ5pSVSw/">How to visit American Samoa and Hawaii&#x27;s National Parks in 1 trip…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20577,6 +21119,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg8JJ5pSVSw/">How to visit American Samoa and Hawaii&#x27;s National Parks in 1 trip…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20830,6 +21374,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgS4xFMBS7R/">Did you count?</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg8JJ5pSVSw/">How to visit American Samoa and Hawaii&#x27;s National Parks in 1 trip…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/DhdFPWetyiN/">Comment with a National Park picture you took</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20844,6 +21390,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/DerSq5htCWS/">My Top 5 Awe-Inspiring National Park Hikes</a> by @amorywild (#5 in that reel)</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20862,6 +21409,7 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <details><summary>🎬 Sources</summary>
 <ul>
 <li><a href="https://www.instagram.com/reel/DgBJ_cjh2Fw/">My Top 5 Unique National Park Experiences</a> by @amorywild (#3 in that reel)</li>
+<li><a href="https://www.instagram.com/reel/DhRsJuohJGm/">Did I miss any? I didn&#x27;t count.</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -20884,6 +21432,8 @@ title: Reel Places — Locations from Instagram Reels, by Region
 <li><a href="https://www.instagram.com/reel/DgagC8mhpLL/">Our route to visit all 64 National Parks in 325 days, Part 1</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dgnwe35Sao1/">The Best National Parks for Viewing Every Animal</a> by @amorywild</li>
 <li><a href="https://www.instagram.com/reel/Dg5j-Ath5S1/">Now THESE are the best…</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhau_BkhaqR/">Do you agree? Here are my criteria</a> by @amorywild</li>
+<li><a href="https://www.instagram.com/reel/Dhf1t0zhJbo/">Do you agree? What would you change?</a> by @amorywild</li>
 </ul>
 </details>
 </li>
@@ -23570,6 +24120,34 @@ title: Reel Places — Locations from Instagram Reels, by Region
   - What the reel recommends: Top 5 national park caves: #5 Bear Gulch and Balconies at Pinnacles, #4 Lehman Cave, #3 Wind Cave (Jewel Cave bonus nearby), #2 Mammoth Cave, #1 Carlsbad Caverns.
 - **[The last 3 got me…](https://www.instagram.com/reel/DhO8l-lhf2P/)** — @amorywild · 2 places · Theme: How many bears at Brooks Falls, Katmai
   - What the reel recommends: How many bears at Brooks Falls in Katmai — dozens fishing the river during the salmon run, the last three up a tree.
+- **[A truly unique national park experience](https://www.instagram.com/reel/DhTcw2kvk9_/)** — @kelleyandcarlsadventures · 11 places · Theme: Mesa Verde National Park guide (repost)
+  - What the reel recommends: Exact repost of the Dec 21 Mesa Verde guide: Ancestral Puebloan cliff dwellings, Cliff Palace and Balcony House ranger tours, must-see overlooks, 1-2 days.
+- **[Spanish moss & live oaks well over 100 years old](https://www.instagram.com/reel/DhWDzqLPuQW/)** — @kelleyandcarlsadventures · 1 places · Theme: Wormsloe State Historic Site, Savannah
+  - What the reel recommends: Wormsloe State Historic Site outside Savannah: Spanish moss and live oaks well over 100 years old along the entrance drive.
+- **[Nothing better than a national park road trip](https://www.instagram.com/p/DhYaEENlu-z/)** — @kelleyandcarlsadventures · 42 places · Theme: National park road trips by month
+  - What the reel recommends: National park road trips by month, January through December, grouping 42 parks into seasonal road trips.
+- **[Promise we'll go to Alaska for the bears someday?](https://www.instagram.com/reel/DhbRk_vPCD-/)** — @kelleyandcarlsadventures · 2 places · Theme: Katmai National Park bears and Brooks Camp guide
+  - What the reel recommends: Katmai bears guide: fly Anchorage to King Salmon, then float plane to Brooks Camp for the viewing platforms.
+- **[The most epic Southeast USA road trip](https://www.instagram.com/reel/Dhdiqu3Pxq4/)** — @kelleyandcarlsadventures · 21 places · Theme: Southeast USA road trip must-sees
+  - What the reel recommends: The most epic Southeast USA road trip: St. Augustine, Savannah, Charleston, Wilmington, Cape Lookout and the Outer Banks, with must-sees at each stop.
+- **[Just trying to take advantage while we can](https://www.instagram.com/reel/Dhd3lapP7Kl/)** — @kelleyandcarlsadventures · 0 places · Theme: Work-life montage (no named places)
+  - What the reel recommends: A work-life montage of their travels. No named places.
+- **[The oldest city is in Florida?!](https://www.instagram.com/reel/DhgBgIpPr4m/)** — @kelleyandcarlsadventures · 5 places · Theme: St. Augustine, Florida guide
+  - What the reel recommends: St. Augustine, Florida, the oldest city: favorite spots including Flagler College, the Lightner Museum, Castillo de San Marcos, Memorial Presbyterian Church and the Plaza de la Constitución.
+- **[Did I miss any? I didn't count.](https://www.instagram.com/reel/DhRsJuohJGm/)** — @amorywild · 56 places · Theme: Favorite shot in all 64 national parks
+  - What the reel recommends: Amory's favorite shot in all 64 national parks, with the labeled spot in each; on-screen labels for about 10 parks were not recovered.
+- **[Have you been to Grayson Highlands?](https://www.instagram.com/reel/DhTIH3DBbGV/)** — @amorywild · 2 places · Theme: Wild ponies at Grayson Highlands
+  - What the reel recommends: Wild ponies at Grayson Highlands, Virginia, on Wilburn Ridge via the Appalachian Trail.
+- **[Where have you seen bears this year?](https://www.instagram.com/reel/DhVWbrrpEHi/)** — @amorywild · 17 places · Theme: Every national park we saw bears in
+  - What the reel recommends: Every national park Amory saw bears in: Yosemite, Grand Teton, Yellowstone, Glacier, Olympic, Katmai, Glacier Bay, Lake Clark and the Smokies, with the trails and spots named.
+- **[Most people drive right by…](https://www.instagram.com/reel/DhYB1DIOFE8/)** — @amorywild · 3 places · Theme: Best hike in Petrified Forest National Park
+  - What the reel recommends: Best hike in Petrified Forest: the Historic Blue Forest Trail, 2.7 miles; add the Blue Mesa Trail for an extra mile.
+- **[Do you agree? Here are my criteria](https://www.instagram.com/reel/Dhau_BkhaqR/)** — @amorywild · 64 places · Theme: Ranking all 64 US national parks
+  - What the reel recommends: Amory ranks all 64 US national parks, Yellowstone #1; #48 read as Indiana Dunes (the only park otherwise missing).
+- **[Comment with a National Park picture you took](https://www.instagram.com/reel/DhdFPWetyiN/)** — @amorywild · 10 places · Theme: Guess the National Park game
+  - What the reel recommends: Guess the National Park photo quiz: Biscayne, Katmai, Kenai Fjords, Glacier, Pinnacles, American Samoa, Olympic, Denali, Haleakala and Joshua Tree.
+- **[Do you agree? What would you change?](https://www.instagram.com/reel/Dhf1t0zhJbo/)** — @amorywild · 12 places · Theme: Best national park for every month
+  - What the reel recommends: The best national park for every month, January Big Bend through December Everglades.
 
 ## How this page is updated {#how-this-page-is-updated}
 
